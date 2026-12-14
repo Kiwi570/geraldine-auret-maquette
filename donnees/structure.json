@@ -1,0 +1,11 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Géraldine Auret",
+  "jobTitle": { "fr": "Artiste peintre contemporaine" },
+  "url": "https://geraldine-auret-maquette.vercel.app/",
+  "email": "contact@auret.fr",
+  "address": { "@type": "PostalAddress", "addressLocality": "Montpellier", "addressCountry": "FR" },
+  "sameAs": ["https://www.instagram.com/geraldineauret", "https://fr-fr.facebook.com/geraldine.auret"],
+  "description": { "fr": "Peintre abstraite installée à Montpellier : abstraction gestuelle, mouvement, résonance et lumière, en bleu outremer et noir." }
+}

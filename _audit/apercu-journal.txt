@@ -1,0 +1,19 @@
+Aperçu de / · dossier /home/claude/geraldine-auret-maquette/_audit/apercu
+  ordinateur : intro 3 s, défilement 19.2 s, voile vers /oeuvres · accueil-ordinateur.mp4 (2076 Ko)
+  telephone : intro 2.9 s, défilement 20 s, voile vers /oeuvres · accueil-telephone.mp4 (816 Ko)
+  planche.jpg
+  ordinateur : premier écran, 29 % bouge seul en 2 s, 0 % réagit à la souris
+  telephone : premier écran, 36 % bouge seul en 2 s
+  ordinateur : au milieu du moment, 0 % de l’écran change tout seul en 2 s, 0 % au geste (0 bouton(s) touché(s), un balayage), 0 % après 4 s sans bouger
+  ordinateur : le moment occupe 99 % de l’écran, scène de 5,3 écran(s), en place pendant le défilement, 23 % de l’écran change du début à la fin
+  téléphone : au milieu du moment, 0 % de l’écran change tout seul en 2 s, 1 % au geste (0 bouton(s) touché(s), un balayage), 0 % après 4 s sans bouger
+  téléphone : le moment occupe 100 % de l’écran, scène de 5,1 écran(s), en place pendant le défilement, 29 % de l’écran change du début à la fin
+  petit téléphone (320×568) : au milieu du moment, 0 % de l’écran change tout seul en 2 s, 1 % au geste (0 bouton(s) touché(s), un balayage), 0 % après 4 s sans bouger
+  petit téléphone (320×568) : le moment occupe 100 % de l’écran, scène de 5,1 écran(s), en place pendant le défilement, 15 % de l’écran change du début à la fin
+  ordinateur : accueil de 13 écrans de défilement, scènes épinglées comprises · aucun écran presque vide sur 24
+  telephone : accueil de 14.1 écrans de défilement, scènes épinglées comprises · aucun écran presque vide sur 25
+  images-ordinateur.jpg, images-telephone.jpg (le film en mosaïque), vides.json, moment.json
+  ordinateur : sur le moment, le film s’arrête, balaie au pointeur, touche 0 bouton(s), puis attend 4 s
+  telephone : sur le moment, le film s’arrête, balaie au doigt, touche 0 bouton(s), puis attend 4 s
+  Les trois questions du moment, à vérifier sur le film du TÉLÉPHONE : occupe-t-il l’écran ? avance-t-il comme la direction l’annonce (au défilement, à la main ou tout seul) ? la phrase « Le visiteur voit ou essaie… Il comprend… Il peut ensuite… » est-elle vraie ?
+  À regarder soi-même avant de l’envoyer, à côté de la planche des favorites (_suivi/favoris.jpg) : l’accueil est-il à leur niveau, sans leur ressembler ?

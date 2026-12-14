@@ -1,0 +1,2604 @@
+{
+  "oeuvres/cosmose-4": {
+    "nom": "oeuvres/cosmose-4",
+    "source": "recu/site/cosmose-4.jpg",
+    "role": "galerie",
+    "alt": "COSMOSE #4",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9e950ad2c7377f14",
+    "ratio": "827:1125",
+    "largeurs": [
+      480,
+      827
+    ],
+    "mobile": null,
+    "cadrage": "47% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.8,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 827,
+      "height": 1125,
+      "source": [
+        827,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/cosmose-4-480.webp",
+      "oeuvres/cosmose-4-827.webp"
+    ],
+    "poids": {
+      "oeuvres/cosmose-4-480.webp": 40612,
+      "oeuvres/cosmose-4-827.webp": 98954
+    },
+    "media": "c.media({ nom: 'oeuvres/cosmose-4', alt: \"COSMOSE #4\", cadrage: '47% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '827 / 1125' })"
+  },
+  "oeuvres/cosmose-5": {
+    "nom": "oeuvres/cosmose-5",
+    "source": "recu/site/cosmose-5.jpg",
+    "role": "galerie",
+    "alt": "COSMOSE #5",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "18fc58ca18e125d0",
+    "ratio": "721:1039",
+    "largeurs": [
+      480,
+      721
+    ],
+    "mobile": null,
+    "cadrage": "48% 44%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.7,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 721,
+      "height": 1039,
+      "source": [
+        721,
+        1039
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "721 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/cosmose-5-480.webp",
+      "oeuvres/cosmose-5-721.webp"
+    ],
+    "poids": {
+      "oeuvres/cosmose-5-480.webp": 56068,
+      "oeuvres/cosmose-5-721.webp": 128022
+    },
+    "media": "c.media({ nom: 'oeuvres/cosmose-5', alt: \"COSMOSE #5\", cadrage: '48% 44%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '721 / 1039' })"
+  },
+  "oeuvres/cosmose-1": {
+    "nom": "oeuvres/cosmose-1",
+    "source": "recu/site/cosmose-1.png",
+    "role": "galerie",
+    "alt": "COSMOSE #1",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "e25994bd9a6e0731",
+    "ratio": "1458:2000",
+    "largeurs": [
+      480,
+      960,
+      1440
+    ],
+    "mobile": null,
+    "cadrage": "51% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.8,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1458,
+      "height": 2000,
+      "source": [
+        1458,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/cosmose-1-480.webp",
+      "oeuvres/cosmose-1-960.webp",
+      "oeuvres/cosmose-1-1440.webp"
+    ],
+    "poids": {
+      "oeuvres/cosmose-1-480.webp": 17696,
+      "oeuvres/cosmose-1-960.webp": 65992,
+      "oeuvres/cosmose-1-1440.webp": 134134
+    },
+    "media": "c.media({ nom: 'oeuvres/cosmose-1', alt: \"COSMOSE #1\", cadrage: '51% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1458 / 2000' })"
+  },
+  "oeuvres/cosmose-3": {
+    "nom": "oeuvres/cosmose-3",
+    "source": "recu/site/cosmose-3-acrylique-toile.png",
+    "role": "galerie",
+    "alt": "COSMOSE #3",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "d46434772046db10",
+    "ratio": "1500:2000",
+    "largeurs": [
+      480,
+      960,
+      1440
+    ],
+    "mobile": null,
+    "cadrage": "52% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/cosmose-3-480.webp",
+      "oeuvres/cosmose-3-960.webp",
+      "oeuvres/cosmose-3-1440.webp"
+    ],
+    "poids": {
+      "oeuvres/cosmose-3-480.webp": 19788,
+      "oeuvres/cosmose-3-960.webp": 98158,
+      "oeuvres/cosmose-3-1440.webp": 235084
+    },
+    "media": "c.media({ nom: 'oeuvres/cosmose-3', alt: \"COSMOSE #3\", cadrage: '52% 54%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1500 / 2000' })"
+  },
+  "oeuvres/beyond-blue": {
+    "nom": "oeuvres/beyond-blue",
+    "source": "recu/site/beyond-blue.jpg",
+    "role": "galerie",
+    "alt": "BEYOND BLUE",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e2cdd1a411bad93e",
+    "ratio": "720:925",
+    "largeurs": [
+      480,
+      720
+    ],
+    "mobile": null,
+    "cadrage": "45% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.47,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.41,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 720,
+      "height": 925,
+      "source": [
+        720,
+        925
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "720 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/beyond-blue-480.webp",
+      "oeuvres/beyond-blue-720.webp"
+    ],
+    "poids": {
+      "oeuvres/beyond-blue-480.webp": 22952,
+      "oeuvres/beyond-blue-720.webp": 48246
+    },
+    "media": "c.media({ nom: 'oeuvres/beyond-blue', alt: \"BEYOND BLUE\", cadrage: '45% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '720 / 925' })"
+  },
+  "oeuvres/noir-calme-volupte": {
+    "nom": "oeuvres/noir-calme-volupte",
+    "source": "recu/site/noir-calme-volupte-acrylique.png",
+    "role": "galerie",
+    "alt": "NOIR, CALME ET VOLUPTÉ",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "ec691bc865525d8d",
+    "ratio": "1389:2000",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 53%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.7,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1389,
+      "height": 2000,
+      "source": [
+        1389,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/noir-calme-volupte-480.webp",
+      "oeuvres/noir-calme-volupte-960.webp"
+    ],
+    "poids": {
+      "oeuvres/noir-calme-volupte-480.webp": 79998,
+      "oeuvres/noir-calme-volupte-960.webp": 272674
+    },
+    "media": "c.media({ nom: 'oeuvres/noir-calme-volupte', alt: \"NOIR, CALME ET VOLUPTÉ\", cadrage: '50% 53%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1389 / 2000' })"
+  },
+  "oeuvres/ncv-1": {
+    "nom": "oeuvres/ncv-1",
+    "source": "recu/site/tableau-peint-toile-72x52cm-2-net.png",
+    "role": "galerie",
+    "alt": "Noir, calme et volupté #1",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "55d0de211cfb6590",
+    "ratio": "793:1181",
+    "largeurs": [
+      480,
+      793
+    ],
+    "mobile": null,
+    "cadrage": "51% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 793,
+      "height": 1181,
+      "source": [
+        793,
+        1181
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/ncv-1-480.webp",
+      "oeuvres/ncv-1-793.webp"
+    ],
+    "poids": {
+      "oeuvres/ncv-1-480.webp": 42578,
+      "oeuvres/ncv-1-793.webp": 112358
+    },
+    "media": "c.media({ nom: 'oeuvres/ncv-1', alt: \"Noir, calme et volupté #1\", cadrage: '51% 51%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '793 / 1181' })"
+  },
+  "oeuvres/ncv-2": {
+    "nom": "oeuvres/ncv-2",
+    "source": "recu/site/tableau-peint-toile-72x52cm-net.png",
+    "role": "galerie",
+    "alt": "Noir, calme et volupté #2",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "358d162a498caa69",
+    "ratio": "886:1233",
+    "largeurs": [
+      480,
+      886
+    ],
+    "mobile": null,
+    "cadrage": "52% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 886,
+      "height": 1233,
+      "source": [
+        886,
+        1233
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/ncv-2-480.webp",
+      "oeuvres/ncv-2-886.webp"
+    ],
+    "poids": {
+      "oeuvres/ncv-2-480.webp": 33784,
+      "oeuvres/ncv-2-886.webp": 138602
+    },
+    "media": "c.media({ nom: 'oeuvres/ncv-2', alt: \"Noir, calme et volupté #2\", cadrage: '52% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '886 / 1233' })"
+  },
+  "oeuvres/ncv-3": {
+    "nom": "oeuvres/ncv-3",
+    "source": "recu/site/tableau-peint-toile-28x38cm-net.png",
+    "role": "galerie",
+    "alt": "Noir, calme et volupté #3",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c4d8d94ff49602b7",
+    "ratio": "918:1140",
+    "largeurs": [
+      480,
+      918
+    ],
+    "mobile": null,
+    "cadrage": "51% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.2,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 918,
+      "height": 1140,
+      "source": [
+        918,
+        1140
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/ncv-3-480.webp",
+      "oeuvres/ncv-3-918.webp"
+    ],
+    "poids": {
+      "oeuvres/ncv-3-480.webp": 29360,
+      "oeuvres/ncv-3-918.webp": 140278
+    },
+    "media": "c.media({ nom: 'oeuvres/ncv-3', alt: \"Noir, calme et volupté #3\", cadrage: '51% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '918 / 1140' })"
+  },
+  "oeuvres/encre-1": {
+    "nom": "oeuvres/encre-1",
+    "source": "recu/site/tableau-peint-papier-fineart-8.jpg",
+    "role": "galerie",
+    "alt": "Encre de Chine Noire #1",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "37c2e080f1150072",
+    "ratio": "1414:2000",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.7,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1414,
+      "height": 2000,
+      "source": [
+        1414,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/encre-1-480.webp",
+      "oeuvres/encre-1-960.webp"
+    ],
+    "poids": {
+      "oeuvres/encre-1-480.webp": 50384,
+      "oeuvres/encre-1-960.webp": 116964
+    },
+    "media": "c.media({ nom: 'oeuvres/encre-1', alt: \"Encre de Chine Noire #1\", cadrage: '50% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1414 / 2000' })"
+  },
+  "oeuvres/encre-4": {
+    "nom": "oeuvres/encre-4",
+    "source": "recu/site/tableau-peint-papier-fineart-10.jpg",
+    "role": "galerie",
+    "alt": "Encre de Chine Noire #4",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "3b99aebe14e10a5a",
+    "ratio": "1414:2000",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "39% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 73.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1414,
+      "height": 2000,
+      "source": [
+        1414,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/encre-4-480.webp",
+      "oeuvres/encre-4-960.webp"
+    ],
+    "poids": {
+      "oeuvres/encre-4-480.webp": 19952,
+      "oeuvres/encre-4-960.webp": 44738
+    },
+    "media": "c.media({ nom: 'oeuvres/encre-4', alt: \"Encre de Chine Noire #4\", cadrage: '39% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1414 / 2000' })"
+  },
+  "oeuvres/encre-6": {
+    "nom": "oeuvres/encre-6",
+    "source": "recu/site/tableau-peint-papier-fineart-9.jpg",
+    "role": "galerie",
+    "alt": "Encre de Chine Noire #6",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "63e6482e3dcf295a",
+    "ratio": "1414:2000",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "51% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.7,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1414,
+      "height": 2000,
+      "source": [
+        1414,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/encre-6-480.webp",
+      "oeuvres/encre-6-960.webp"
+    ],
+    "poids": {
+      "oeuvres/encre-6-480.webp": 27818,
+      "oeuvres/encre-6-960.webp": 63132
+    },
+    "media": "c.media({ nom: 'oeuvres/encre-6', alt: \"Encre de Chine Noire #6\", cadrage: '51% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1414 / 2000' })"
+  },
+  "oeuvres/courbe-bleue": {
+    "nom": "oeuvres/courbe-bleue",
+    "source": "recu/site/piece-bois-peinte-main-3.jpg",
+    "role": "galerie",
+    "alt": "Courbe de l'âme bleue, douelle peinte en bleu outremer et or, accrochée au mur",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "8950c92272af4769",
+    "ratio": "1617:2000",
+    "largeurs": [
+      480,
+      960,
+      1440
+    ],
+    "mobile": null,
+    "cadrage": "57% 49%",
+    "sujet": {
+      "x": 3.8,
+      "y": 0,
+      "l": 96.2,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1617,
+      "height": 2000,
+      "source": [
+        1617,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/courbe-bleue-480.webp",
+      "oeuvres/courbe-bleue-960.webp",
+      "oeuvres/courbe-bleue-1440.webp"
+    ],
+    "poids": {
+      "oeuvres/courbe-bleue-480.webp": 28654,
+      "oeuvres/courbe-bleue-960.webp": 83028,
+      "oeuvres/courbe-bleue-1440.webp": 143520
+    },
+    "media": "c.media({ nom: 'oeuvres/courbe-bleue', alt: \"Courbe de l'âme bleue, douelle peinte en bleu outremer et or, accrochée au mur\", cadrage: '57% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1617 / 2000' })"
+  },
+  "oeuvres/courbe-blanche": {
+    "nom": "oeuvres/courbe-blanche",
+    "source": "recu/site/piece-bois-peinte-main-5.png",
+    "role": "galerie",
+    "alt": "Courbe de l'âme blanche, douelle peinte en blanc et or, accrochée au mur",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b083517d9be3d124",
+    "ratio": "1024:1536",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "76% 45%",
+    "sujet": {
+      "x": 50,
+      "y": 3.1,
+      "l": 45.5,
+      "h": 93.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.8,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.13,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1024,
+      "height": 1536,
+      "source": [
+        1024,
+        1536
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/courbe-blanche-480.webp",
+      "oeuvres/courbe-blanche-960.webp"
+    ],
+    "poids": {
+      "oeuvres/courbe-blanche-480.webp": 26926,
+      "oeuvres/courbe-blanche-960.webp": 65148
+    },
+    "media": "c.media({ nom: 'oeuvres/courbe-blanche', alt: \"Courbe de l'âme blanche, douelle peinte en blanc et or, accrochée au mur\", cadrage: '76% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1024 / 1536' })"
+  },
+  "oeuvres/courbe-noire": {
+    "nom": "oeuvres/courbe-noire",
+    "source": "recu/site/piece-bois-peinte-main-4.png",
+    "role": "galerie",
+    "alt": "Courbe de l'âme noire, douelle peinte en noir et or, accrochée au mur",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "8c6aeb95bbd2b072",
+    "ratio": "1512:1801",
+    "largeurs": [
+      480,
+      960,
+      1440
+    ],
+    "mobile": null,
+    "cadrage": "51% 59%",
+    "sujet": {
+      "x": 25.9,
+      "y": 0,
+      "l": 74.1,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1512,
+      "height": 1801,
+      "source": [
+        1512,
+        1801
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/courbe-noire-480.webp",
+      "oeuvres/courbe-noire-960.webp",
+      "oeuvres/courbe-noire-1440.webp"
+    ],
+    "poids": {
+      "oeuvres/courbe-noire-480.webp": 24364,
+      "oeuvres/courbe-noire-960.webp": 76330,
+      "oeuvres/courbe-noire-1440.webp": 140020
+    },
+    "media": "c.media({ nom: 'oeuvres/courbe-noire', alt: \"Courbe de l'âme noire, douelle peinte en noir et or, accrochée au mur\", cadrage: '51% 59%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1512 / 1801' })"
+  },
+  "oeuvres/resonances": {
+    "nom": "oeuvres/resonances",
+    "source": "recu/site/resonances-3.jpg",
+    "role": "galerie",
+    "alt": "RÉSONANCES, toile noir et blanc encadrée",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "a045f0f0d0cef6a2",
+    "ratio": "1350:1800",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 56%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1350,
+      "height": 1800,
+      "source": [
+        1350,
+        1800
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/resonances-480.webp",
+      "oeuvres/resonances-960.webp"
+    ],
+    "poids": {
+      "oeuvres/resonances-480.webp": 34020,
+      "oeuvres/resonances-960.webp": 101378
+    },
+    "media": "c.media({ nom: 'oeuvres/resonances', alt: \"RÉSONANCES, toile noir et blanc encadrée\", cadrage: '50% 56%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1350 / 1800' })"
+  },
+  "oeuvres/femme-peau-bleue": {
+    "nom": "oeuvres/femme-peau-bleue",
+    "source": "recu/site/tableau-contemporain-representant-femme.jpg",
+    "role": "galerie",
+    "alt": "Tableau contemporain représentant une femme à la peau bleue, en bleu outremer sur fond blanc",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "74b046a0f6119b95",
+    "ratio": "2000:1379",
+    "largeurs": [
+      480,
+      960,
+      1440
+    ],
+    "mobile": null,
+    "cadrage": "54% 61%",
+    "sujet": {
+      "x": 0,
+      "y": 22.7,
+      "l": 100,
+      "h": 77.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.51,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1379,
+      "source": [
+        2000,
+        1379
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/femme-peau-bleue-480.webp",
+      "oeuvres/femme-peau-bleue-960.webp",
+      "oeuvres/femme-peau-bleue-1440.webp"
+    ],
+    "poids": {
+      "oeuvres/femme-peau-bleue-480.webp": 19976,
+      "oeuvres/femme-peau-bleue-960.webp": 72402,
+      "oeuvres/femme-peau-bleue-1440.webp": 149976
+    },
+    "media": "c.media({ nom: 'oeuvres/femme-peau-bleue', alt: \"Tableau contemporain représentant une femme à la peau bleue, en bleu outremer sur fond blanc\", cadrage: '54% 61%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1379' })"
+  },
+  "oeuvres/vibrations": {
+    "nom": "oeuvres/vibrations",
+    "source": "recu/site/vibrations.png",
+    "role": "galerie",
+    "alt": "VIBRATIONS",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a40b8e5e3611da5c",
+    "ratio": "1488:2000",
+    "largeurs": [
+      480,
+      960,
+      1440
+    ],
+    "mobile": null,
+    "cadrage": "59% 64%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1488,
+      "height": 2000,
+      "source": [
+        1488,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/vibrations-480.webp",
+      "oeuvres/vibrations-960.webp",
+      "oeuvres/vibrations-1440.webp"
+    ],
+    "poids": {
+      "oeuvres/vibrations-480.webp": 55502,
+      "oeuvres/vibrations-960.webp": 189586,
+      "oeuvres/vibrations-1440.webp": 286362
+    },
+    "media": "c.media({ nom: 'oeuvres/vibrations', alt: \"VIBRATIONS\", cadrage: '59% 64%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1488 / 2000' })"
+  },
+  "oeuvres/vase": {
+    "nom": "oeuvres/vase",
+    "source": "recu/site/unique-creation-antique-vase.png",
+    "role": "galerie",
+    "alt": "Vase ancien revisité en bleu outremer et or",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "b54ba949879a44d4",
+    "ratio": "1500:2000",
+    "largeurs": [
+      480,
+      960,
+      1440
+    ],
+    "mobile": null,
+    "cadrage": "48% 66%",
+    "sujet": {
+      "x": 0,
+      "y": 12.5,
+      "l": 100,
+      "h": 87.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/vase-480.webp",
+      "oeuvres/vase-960.webp",
+      "oeuvres/vase-1440.webp"
+    ],
+    "poids": {
+      "oeuvres/vase-480.webp": 36486,
+      "oeuvres/vase-960.webp": 123592,
+      "oeuvres/vase-1440.webp": 241668
+    },
+    "media": "c.media({ nom: 'oeuvres/vase', alt: \"Vase ancien revisité en bleu outremer et or\", cadrage: '48% 66%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1500 / 2000' })"
+  },
+  "oeuvres/vortex-bleu": {
+    "nom": "oeuvres/vortex-bleu",
+    "source": "recu/site/vortex-bleu.jpg",
+    "role": "galerie",
+    "alt": "VORTEX BLEU",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "5a20ace972d5985f",
+    "ratio": "2000:2000",
+    "largeurs": [
+      480,
+      960,
+      1440
+    ],
+    "mobile": null,
+    "cadrage": "42% 69%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/vortex-bleu-480.webp",
+      "oeuvres/vortex-bleu-960.webp",
+      "oeuvres/vortex-bleu-1440.webp"
+    ],
+    "poids": {
+      "oeuvres/vortex-bleu-480.webp": 44326,
+      "oeuvres/vortex-bleu-960.webp": 165970,
+      "oeuvres/vortex-bleu-1440.webp": 269472
+    },
+    "media": "c.media({ nom: 'oeuvres/vortex-bleu', alt: \"VORTEX BLEU\", cadrage: '42% 69%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 2000' })"
+  },
+  "oeuvres/femme-2": {
+    "nom": "oeuvres/femme-2",
+    "source": "recu/site/toile-fond-blanc-acrylique.png",
+    "role": "galerie",
+    "alt": "Fond blanc et bleu outremer",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "57884b62eff4926d",
+    "ratio": "2000:1414",
+    "largeurs": [
+      480,
+      960,
+      1440
+    ],
+    "mobile": null,
+    "cadrage": "41% 52%",
+    "sujet": {
+      "x": 12.5,
+      "y": 13,
+      "l": 87.5,
+      "h": 82.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1414,
+      "source": [
+        2000,
+        1414
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/femme-2-480.webp",
+      "oeuvres/femme-2-960.webp",
+      "oeuvres/femme-2-1440.webp"
+    ],
+    "poids": {
+      "oeuvres/femme-2-480.webp": 26040,
+      "oeuvres/femme-2-960.webp": 88368,
+      "oeuvres/femme-2-1440.webp": 171408
+    },
+    "media": "c.media({ nom: 'oeuvres/femme-2', alt: \"Fond blanc et bleu outremer\", cadrage: '41% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1414' })"
+  },
+  "oeuvres/resonances-2": {
+    "nom": "oeuvres/resonances-2",
+    "source": "recu/site/toile-issue-resonances-construite.png",
+    "role": "galerie",
+    "alt": "Toile issue de « Résonances »",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "11b7bf59e9cd9d51",
+    "ratio": "1514:2000",
+    "largeurs": [
+      480,
+      960,
+      1440
+    ],
+    "mobile": null,
+    "cadrage": "45% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1514,
+      "height": 2000,
+      "source": [
+        1514,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/resonances-2-480.webp",
+      "oeuvres/resonances-2-960.webp",
+      "oeuvres/resonances-2-1440.webp"
+    ],
+    "poids": {
+      "oeuvres/resonances-2-480.webp": 58180,
+      "oeuvres/resonances-2-960.webp": 247274,
+      "oeuvres/resonances-2-1440.webp": 393882
+    },
+    "media": "c.media({ nom: 'oeuvres/resonances-2', alt: \"Toile issue de « Résonances »\", cadrage: '45% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1514 / 2000' })"
+  },
+  "oeuvres/monochrome-bleu": {
+    "nom": "oeuvres/monochrome-bleu",
+    "source": "recu/site/monochrome-bleu-acrylique-toile.png",
+    "role": "galerie",
+    "alt": "Monochrome bleu",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "293ddcaf0fa8bc1f",
+    "ratio": "2000:1983",
+    "largeurs": [
+      480,
+      960,
+      1440
+    ],
+    "mobile": null,
+    "cadrage": "47% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.55,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.54,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.52,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.51,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1983,
+      "source": [
+        2000,
+        1983
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/monochrome-bleu-480.webp",
+      "oeuvres/monochrome-bleu-960.webp",
+      "oeuvres/monochrome-bleu-1440.webp"
+    ],
+    "poids": {
+      "oeuvres/monochrome-bleu-480.webp": 12466,
+      "oeuvres/monochrome-bleu-960.webp": 63036,
+      "oeuvres/monochrome-bleu-1440.webp": 222504
+    },
+    "media": "c.media({ nom: 'oeuvres/monochrome-bleu', alt: \"Monochrome bleu\", cadrage: '47% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1983' })"
+  },
+  "oeuvres/sepia": {
+    "nom": "oeuvres/sepia",
+    "source": "recu/site/toile-artistique-noire-creme.png",
+    "role": "galerie",
+    "alt": "Noire, crème et sépia",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "e8014e12e21f4962",
+    "ratio": "1498:2000",
+    "largeurs": [
+      480,
+      960,
+      1440
+    ],
+    "mobile": null,
+    "cadrage": "51% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1498,
+      "height": 2000,
+      "source": [
+        1498,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "oeuvres/sepia-480.webp",
+      "oeuvres/sepia-960.webp",
+      "oeuvres/sepia-1440.webp"
+    ],
+    "poids": {
+      "oeuvres/sepia-480.webp": 80968,
+      "oeuvres/sepia-960.webp": 278846,
+      "oeuvres/sepia-1440.webp": 484924
+    },
+    "media": "c.media({ nom: 'oeuvres/sepia', alt: \"Noire, crème et sépia\", cadrage: '51% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1498 / 2000' })"
+  },
+  "logo": {
+    "nom": "logo",
+    "source": "recu/site/logo.svg",
+    "role": "logo",
+    "alt": "Géraldine Auret",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "7d12753ea0ecf1d2",
+    "largeurs": [],
+    "fichiers": [
+      "logo.svg"
+    ],
+    "ratio": null,
+    "cadrage": null,
+    "faible": false,
+    "media": "c.media({ nom: 'logo', alt: \"Géraldine Auret\", sizes: '240px' })"
+  },
+  "artiste/portrait": {
+    "nom": "artiste/portrait",
+    "source": "recu/site/geraldine-auret-atelier-2.jpg",
+    "role": "portrait",
+    "alt": "Géraldine Auret dans son atelier, entourée de pinceaux et de toiles",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "706b16d5c5fbe45a",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1066
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 487,
+      "top": 0,
+      "width": 1066,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "artiste/portrait-480.webp",
+      "artiste/portrait-800.webp",
+      "artiste/portrait-1066.webp"
+    ],
+    "poids": {
+      "artiste/portrait-480.webp": 54890,
+      "artiste/portrait-800.webp": 116090,
+      "artiste/portrait-1066.webp": 164392
+    },
+    "media": "c.media({ nom: 'artiste/portrait', alt: \"Géraldine Auret dans son atelier, entourée de pinceaux et de toiles\", cadrage: '50% 52%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "artiste/atelier": {
+    "nom": "artiste/atelier",
+    "source": "recu/site/geraldine-auret-atelier.jpg",
+    "role": "portrait",
+    "alt": "Géraldine Auret assise au sol de l'atelier, devant une toile",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "b2e758038147d358",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1199
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 49%"
+    },
+    "cadrage": "50% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 12.5,
+      "l": 100,
+      "h": 70.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.06,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 561,
+      "top": 0,
+      "width": 1199,
+      "height": 1499,
+      "source": [
+        2000,
+        1499
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "artiste/atelier-640.webp",
+      "artiste/atelier-960.webp",
+      "artiste/atelier-1199.webp",
+      "artiste/atelier-mobile-640.webp",
+      "artiste/atelier-mobile-1080.webp"
+    ],
+    "poids": {
+      "artiste/atelier-640.webp": 22356,
+      "artiste/atelier-960.webp": 37412,
+      "artiste/atelier-1199.webp": 50054,
+      "artiste/atelier-mobile-640.webp": 22356,
+      "artiste/atelier-mobile-1080.webp": 44192
+    },
+    "media": "c.media({ nom: 'artiste/atelier', alt: \"Géraldine Auret assise au sol de l'atelier, devant une toile\", cadrage: '50% 49%', cadrageMobile: '50% 49%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "artiste/portrait-pierre": {
+    "nom": "artiste/portrait-pierre",
+    "source": "recu/site/geraldine-auret-2.jpg",
+    "role": "carte-service",
+    "alt": "Portrait en noir et blanc de Géraldine Auret devant un mur de pierre",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "4e491f7e0da7e6a5",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1000,
+      1333
+    ],
+    "mobile": null,
+    "cadrage": "50% 58%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 374,
+      "top": 0,
+      "width": 1333,
+      "height": 1000,
+      "source": [
+        2000,
+        1000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "artiste/portrait-pierre-640.webp",
+      "artiste/portrait-pierre-1000.webp",
+      "artiste/portrait-pierre-1333.webp"
+    ],
+    "poids": {
+      "artiste/portrait-pierre-640.webp": 28136,
+      "artiste/portrait-pierre-1000.webp": 50806,
+      "artiste/portrait-pierre-1333.webp": 72100
+    },
+    "media": "c.media({ nom: 'artiste/portrait-pierre', alt: \"Portrait en noir et blanc de Géraldine Auret devant un mur de pierre\", cadrage: '50% 58%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "photos/geste": {
+    "nom": "photos/geste",
+    "source": "recu/site/quand-atelier-devient-nature-4.png",
+    "role": "carte-service",
+    "alt": "Une main couverte de bleu outremer devant les vignes",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "2f006a9c298093e6",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "51% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "photos/geste-480.webp",
+      "photos/geste-800.webp",
+      "photos/geste-1200.webp"
+    ],
+    "poids": {
+      "photos/geste-480.webp": 38688,
+      "photos/geste-800.webp": 73736,
+      "photos/geste-1200.webp": 122862
+    },
+    "media": "c.media({ nom: 'photos/geste', alt: \"Une main couverte de bleu outremer devant les vignes\", cadrage: '51% 48%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "photos/intercontinental": {
+    "nom": "photos/intercontinental",
+    "source": "recu/site/tableau-intercontinental.png",
+    "role": "vignette",
+    "alt": "Géraldine Auret devant ses toiles bleues dans le hall de l'InterContinental Marseille",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "6db0b110c5e9bc0b",
+    "ratio": "3:4",
+    "largeurs": [
+      320,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "46% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 348,
+      "width": 1128,
+      "height": 1504,
+      "source": [
+        1128,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "photos/intercontinental-320.webp",
+      "photos/intercontinental-640.webp",
+      "photos/intercontinental-960.webp"
+    ],
+    "poids": {
+      "photos/intercontinental-320.webp": 17352,
+      "photos/intercontinental-640.webp": 55724,
+      "photos/intercontinental-960.webp": 105950
+    },
+    "media": "c.media({ nom: 'photos/intercontinental', alt: \"Géraldine Auret devant ses toiles bleues dans le hall de l'InterContinental Marseille\", cadrage: '46% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
+  },
+  "photos/art-de-claire": {
+    "nom": "photos/art-de-claire",
+    "source": "recu/site/exposition-chez-art-claire-5.jpg",
+    "role": "vignette",
+    "alt": "Ses toiles bleues et noires accrochées chez Art de Claire Galerie",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "79b547efdcb6dc07",
+    "ratio": "4:3",
+    "largeurs": [
+      320,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "46% 36%",
+    "sujet": {
+      "x": 0,
+      "y": 4.5,
+      "l": 100,
+      "h": 77.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.39,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.07,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "photos/art-de-claire-320.webp",
+      "photos/art-de-claire-640.webp",
+      "photos/art-de-claire-960.webp"
+    ],
+    "poids": {
+      "photos/art-de-claire-320.webp": 13148,
+      "photos/art-de-claire-640.webp": 37902,
+      "photos/art-de-claire-960.webp": 72160
+    },
+    "media": "c.media({ nom: 'photos/art-de-claire', alt: \"Ses toiles bleues et noires accrochées chez Art de Claire Galerie\", cadrage: '46% 36%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "photos/new-york": {
+    "nom": "photos/new-york",
+    "source": "recu/site/vue-exposition-geraldine-auret.png",
+    "role": "vignette",
+    "alt": "Vue de l'exposition à la Maison de l'Occitanie, New York",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9a9ad708ec7153b9",
+    "ratio": "3:4",
+    "largeurs": [
+      320,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "52% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "photos/new-york-320.webp",
+      "photos/new-york-640.webp",
+      "photos/new-york-960.webp"
+    ],
+    "poids": {
+      "photos/new-york-320.webp": 31258,
+      "photos/new-york-640.webp": 119572,
+      "photos/new-york-960.webp": 249074
+    },
+    "media": "c.media({ nom: 'photos/new-york', alt: \"Vue de l'exposition à la Maison de l'Occitanie, New York\", cadrage: '52% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
+  },
+  "photos/atelier": {
+    "nom": "photos/atelier",
+    "source": "recu/site/geraldine-auret-atelier.jpg",
+    "role": "vignette",
+    "alt": "Géraldine Auret à l'atelier",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "c80b6559fba806b0",
+    "ratio": "4:3",
+    "largeurs": [
+      320,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "58% 49%",
+    "sujet": {
+      "x": 3.1,
+      "y": 12.5,
+      "l": 96.9,
+      "h": 70.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.06,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 1,
+      "top": 0,
+      "width": 1999,
+      "height": 1499,
+      "source": [
+        2000,
+        1499
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "photos/atelier-320.webp",
+      "photos/atelier-640.webp",
+      "photos/atelier-960.webp"
+    ],
+    "poids": {
+      "photos/atelier-320.webp": 8554,
+      "photos/atelier-640.webp": 21608,
+      "photos/atelier-960.webp": 35090
+    },
+    "media": "c.media({ nom: 'photos/atelier', alt: \"Géraldine Auret à l'atelier\", cadrage: '58% 49%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/mur-ouverture": {
+    "nom": "grok/mur-ouverture",
+    "source": "recu/grok/mur-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "91b693b71159ee0f",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "93% 38%"
+    },
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.51,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.49,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.46,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/mur-ouverture-640.webp",
+      "grok/mur-ouverture-1280.webp",
+      "grok/mur-ouverture-1920.webp",
+      "grok/mur-ouverture-mobile-640.webp",
+      "grok/mur-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/mur-ouverture-640.webp": 2550,
+      "grok/mur-ouverture-1280.webp": 8134,
+      "grok/mur-ouverture-1920.webp": 18190,
+      "grok/mur-ouverture-mobile-640.webp": 5412,
+      "grok/mur-ouverture-mobile-1080.webp": 13774
+    },
+    "media": "c.media({ nom: 'grok/mur-ouverture', alt: \"\", cadrage: '50% 45%', cadrageMobile: '93% 38%', sizes: '100vw', priorite: true })"
+  },
+  "grok/pigment-outremer": {
+    "nom": "grok/pigment-outremer",
+    "source": "recu/grok/pigment-outremer.jpg",
+    "role": "section-fond",
+    "alt": "Pigment bleu outremer en poudre sur une feuille de papier",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "b5e2305951bd37e7",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 53%"
+    },
+    "cadrage": "41% 53%",
+    "sujet": {
+      "x": 31.3,
+      "y": 33.3,
+      "l": 18.8,
+      "h": 33.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.95,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.94,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.89,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.74,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "droite",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/pigment-outremer-640.webp",
+      "grok/pigment-outremer-1280.webp",
+      "grok/pigment-outremer-1920.webp",
+      "grok/pigment-outremer-mobile-640.webp",
+      "grok/pigment-outremer-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/pigment-outremer-640.webp": 8204,
+      "grok/pigment-outremer-1280.webp": 58460,
+      "grok/pigment-outremer-1920.webp": 136362,
+      "grok/pigment-outremer-mobile-640.webp": 48430,
+      "grok/pigment-outremer-mobile-1080.webp": 106006
+    },
+    "media": "c.media({ nom: 'grok/pigment-outremer', alt: \"Pigment bleu outremer en poudre sur une feuille de papier\", cadrage: '41% 53%', cadrageMobile: '50% 53%', sizes: '100vw' })"
+  },
+  "grok/papiers": {
+    "nom": "grok/papiers",
+    "source": "recu/grok/papiers.jpg",
+    "role": "section-fond",
+    "alt": "Feuilles de papier de coton aux bords frangés",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "27216485dfc02877",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 76%"
+    },
+    "cadrage": "60% 76%",
+    "sujet": {
+      "x": 37.5,
+      "y": 44.4,
+      "l": 50,
+      "h": 50
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.91,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.88,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/papiers-640.webp",
+      "grok/papiers-1280.webp",
+      "grok/papiers-1920.webp",
+      "grok/papiers-mobile-640.webp",
+      "grok/papiers-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/papiers-640.webp": 9512,
+      "grok/papiers-1280.webp": 84914,
+      "grok/papiers-1920.webp": 177468,
+      "grok/papiers-mobile-640.webp": 52402,
+      "grok/papiers-mobile-1080.webp": 118618
+    },
+    "media": "c.media({ nom: 'grok/papiers', alt: \"Feuilles de papier de coton aux bords frangés\", cadrage: '60% 76%', cadrageMobile: '50% 76%', sizes: '100vw' })"
+  },
+  "grok/cadre-vide": {
+    "nom": "grok/cadre-vide",
+    "source": "recu/grok/cadre-vide.jpg",
+    "role": "404",
+    "alt": "Un cadre vide posé contre un mur nu",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "ab2a2687713c305c",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "49% 59%"
+    },
+    "cadrage": "62% 59%",
+    "sujet": {
+      "x": 46.9,
+      "y": 27.8,
+      "l": 31.3,
+      "h": 61.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.83,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.71,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.56,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.53,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)"
+    ],
+    "fichiers": [
+      "grok/cadre-vide-640.webp",
+      "grok/cadre-vide-1280.webp",
+      "grok/cadre-vide-1600.webp",
+      "grok/cadre-vide-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/cadre-vide-640.webp": 5644,
+      "grok/cadre-vide-1280.webp": 26124,
+      "grok/cadre-vide-1600.webp": 50396,
+      "grok/cadre-vide-mobile-640.webp": 25896
+    },
+    "media": "c.media({ nom: 'grok/cadre-vide', alt: \"Un cadre vide posé contre un mur nu\", cadrage: '62% 59%', cadrageMobile: '49% 59%', sizes: '100vw', ratio: '16 / 9' })"
+  }
+}

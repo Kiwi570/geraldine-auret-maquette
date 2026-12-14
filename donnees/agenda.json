@@ -1,0 +1,142 @@
+[
+  {
+    "id": "noel-2026",
+    "accueil": true,
+    "debut": "2026-12-01",
+    "fin": "2027-01-10",
+    "dates": {
+      "fr": "Jusqu'au 10 janvier 2027"
+    },
+    "titre": {
+      "fr": "Boutique de Noël"
+    },
+    "lieu": {
+      "fr": "En ligne · livraison offerte en France métropolitaine pour certaines œuvres"
+    },
+    "type": "boutique"
+  },
+  {
+    "id": "solidart-2026",
+    "accueil": true,
+    "debut": null,
+    "fin": null,
+    "dates": {
+      "fr": "Septembre 2026"
+    },
+    "titre": {
+      "fr": "Solid'Art 2026 · stand C4"
+    },
+    "lieu": {
+      "fr": "Montpellier · salon solidaire au profit du Secours populaire"
+    },
+    "type": "salon",
+    "passe": true
+  },
+  {
+    "id": "volutes",
+    "accueil": true,
+    "debut": "2026-06-19",
+    "fin": "2026-07-04",
+    "dates": {
+      "fr": "19 juin au 4 juillet 2026"
+    },
+    "titre": {
+      "fr": "« Volutes oniriques »"
+    },
+    "lieu": {
+      "fr": "Galerie Vincent Bonduelle, Lille"
+    },
+    "type": "exposition"
+  },
+  {
+    "id": "mougins",
+    "debut": null,
+    "fin": null,
+    "dates": {
+      "fr": "En ce moment"
+    },
+    "titre": {
+      "fr": "Une sélection de toiles"
+    },
+    "lieu": {
+      "fr": "Art de Claire Galerie, Mougins"
+    },
+    "type": "galerie"
+  },
+  {
+    "id": "silence",
+    "debut": null,
+    "fin": null,
+    "dates": {
+      "fr": "En permanence"
+    },
+    "titre": {
+      "fr": "« Silence », une toile accrochée"
+    },
+    "lieu": {
+      "fr": "Fine Art Invest, 36 rue de la République, Marseille"
+    },
+    "type": "galerie"
+  },
+  {
+    "id": "solidart-2025",
+    "debut": "2025-09-19",
+    "fin": "2025-09-21",
+    "dates": {
+      "fr": "19 au 21 septembre 2025"
+    },
+    "titre": {
+      "fr": "Solid'Art 2025"
+    },
+    "lieu": {
+      "fr": "Zénith de Montpellier · 90 artistes"
+    },
+    "type": "salon"
+  },
+  {
+    "id": "beyond-blue",
+    "debut": "2025-07-03",
+    "fin": "2025-08-30",
+    "dates": {
+      "fr": "3 juillet au 30 août 2025"
+    },
+    "titre": {
+      "fr": "« Beyond Blue »"
+    },
+    "lieu": {
+      "fr": "InterContinental Marseille Hôtel-Dieu"
+    },
+    "type": "exposition"
+  },
+  {
+    "id": "new-york",
+    "debut": "2024-05-15",
+    "fin": "2024-06-15",
+    "dates": {
+      "fr": "15 mai au 15 juin 2024"
+    },
+    "titre": {
+      "fr": "Exposition personnelle"
+    },
+    "lieu": {
+      "fr": "Maison de l'Occitanie, New York · première femme artiste à y exposer seule"
+    },
+    "type": "exposition"
+  },
+  {
+    "id": "sol-payre",
+    "debut": null,
+    "fin": null,
+    "passe": true,
+    "dates": {
+      "fr": "29 avril au 7 mai"
+    },
+    "titre": {
+      "fr": "« Au cœur des caves »"
+    },
+    "lieu": {
+      "fr": "Domaine Sol Payré, Elne · série « Noir, calme et volupté »"
+    },
+    "type": "exposition"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "siteActuel": "www.domaine-du-client.fr",
+  "pagesTypes": [
+    "/",
+    "/a-propos",
+    "/banc-d-essai"
+  ],
+  "effets": [
+    "onde",
+    "points",
+    "galerie",
+    "trace"
+  ],
+  "lieuxReels": [],
+  "momentGestes": []
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "nom": "ordinateur",
+  "nombre": 1,
+  "part": 99,
+  "longueur": 5.3,
+  "epingle": true,
+  "change": 23,
+  "seul": 0,
+  "main": 0,
+  "arret": 0,
+  "gestes": {
+   "balayage": true,
+   "boutons": 0,
+   "cibles": []
+  }
+ },
+ {
+  "nom": "telephone",
+  "nombre": 1,
+  "part": 100,
+  "longueur": 5.1,
+  "epingle": true,
+  "change": 29,
+  "seul": 0,
+  "main": 1,
+  "arret": 0,
+  "gestes": {
+   "balayage": true,
+   "boutons": 0,
+   "cibles": []
+  }
+ },
+ {
+  "nom": "petit-telephone",
+  "nombre": 1,
+  "part": 100,
+  "longueur": 5.1,
+  "epingle": true,
+  "change": 15,
+  "seul": 0,
+  "main": 1,
+  "arret": 0,
+  "gestes": {
+   "balayage": true,
+   "boutons": 0,
+   "cibles": []
+  }
+ }
+]

@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>L&#39;artiste · Géraldine Auret</title>
+<meta name="description" content="Peintre abstraite installée à Montpellier : sa démarche, son parcours depuis sa première exposition à 17 ans, ses expositions de Lille à New York.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://geraldine-auret-maquette.vercel.app/artiste">
+<style>:root{--fond:#F1F3F7;--texte:#12141B;--voile-fond:#0E1016;--ouverture-fond:#0E1016;--menu-fond:#0E1016}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/albert-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Jost';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Albert Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Jost secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Albert secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F1F3F7">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Géraldine Auret">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="L&#39;artiste · Géraldine Auret">
+<meta property="og:description" content="Peintre abstraite installée à Montpellier : sa démarche, son parcours depuis sa première exposition à 17 ans, ses expositions de Lille à New York.">
+<meta property="og:url" content="https://geraldine-auret-maquette.vercel.app/artiste">
+<meta property="og:image" content="https://geraldine-auret-maquette.vercel.app/assets/partage/artiste-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Portrait de Géraldine Auret">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Géraldine Auret","jobTitle":"Artiste peintre contemporaine","url":"https://geraldine-auret-maquette.vercel.app/","email":"contact@auret.fr","address":{"@type":"PostalAddress","addressLocality":"Montpellier","addressCountry":"FR"},"sameAs":["https://www.instagram.com/geraldineauret","https://fr-fr.facebook.com/geraldine.auret"],"description":"Peintre abstraite installée à Montpellier : abstraction gestuelle, mouvement, résonance et lumière, en bleu outremer et noir."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="43" height="60"><span data-voile-libelle>L&#39;artiste</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="52" height="72" data-ouverture-objet>
+  <p class="ouverture-nom">Géraldine Auret</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Peintre · Montpellier</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Géraldine Auret" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="27" height="38"><span>Géraldine Auret</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/oeuvres" data-libelle="Œuvres">Œuvres</a></li><li><a href="/boutique" data-libelle="Boutique">Boutique</a></li><li><a href="/artiste" data-libelle="L&#39;artiste" aria-current="page">L&#39;artiste</a></li><li><a href="/actualites" data-libelle="Actualités">Actualités</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton entete-action" href="/contact?sujet=acquisition" data-libelle="Contact">Acquérir une œuvre</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/oeuvres" class="menu-lien" data-libelle="Œuvres">Œuvres</a></li><li style="--i:2"><a href="/boutique" class="menu-lien" data-libelle="Boutique">Boutique</a></li><li style="--i:3"><a href="/artiste" class="menu-lien" data-libelle="L&#39;artiste" aria-current="page">L&#39;artiste</a></li><li style="--i:4"><a href="/actualites" class="menu-lien" data-libelle="Actualités">Actualités</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton bouton--clair" href="/contact?sujet=acquisition" data-libelle="Contact">Acquérir une œuvre</a></p>
+  <p class="menu-email"><a href="mailto:contact@auret.fr">contact@auret.fr</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="a-ouverture" id="debut">
+  <div class="a-portrait" data-iris-centre>
+    <figure class="media a-portrait-media" data-prioritaire style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/artiste/atelier-mobile-640.webp 640w, /assets/images/artiste/atelier-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 46vw">
+    <img src="/assets/images/artiste/atelier-1199.webp" srcset="/assets/images/artiste/atelier-640.webp 640w, /assets/images/artiste/atelier-960.webp 960w, /assets/images/artiste/atelier-1199.webp 1199w" sizes="(max-width: 760px) 100vw, 46vw" alt="Géraldine Auret assise au sol de l&#39;atelier, devant une toile" width="1199" height="1499" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+  </div>
+  <div class="a-ouverture-texte">
+    <h1 data-anime="lignes">L&#39;artiste</h1>
+    <blockquote class="a-citation" data-anime><p>« Je peins aujourd&#39;hui avec mes émotions, l&#39;énergie de mon corps et de mon souffle. »</p></blockquote>
+    <p data-anime class="masque-ecran-bas">Peintre abstraite installée à Montpellier, Géraldine Auret explore le mouvement, la résonance et la lumière, le plus souvent en bleu outremer.</p>
+    <p class="a-actions" data-anime><a href="/contact" class="bouton" data-libelle="Contact" data-action-principale>Écrire à l&#39;artiste</a></p>
+    <p class="a-info" data-info-cle>Atelier à Montpellier · première exposition à 17 ans</p>
+  </div>
+</section>
+<section class="a-demarche" id="demarche">
+  <div class="conteneur">
+    <h2 data-anime="lignes">La démarche</h2>
+    <div class="a-demarche-grille">
+      <figure class="media a-pinceaux" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/photos/geste-1200.webp" srcset="/assets/images/photos/geste-480.webp 480w, /assets/images/photos/geste-800.webp 800w, /assets/images/photos/geste-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 34vw" alt="Une main couverte de bleu outremer devant les vignes" width="1200" height="1500" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <dl class="a-trois" data-anime="cascade">
+        <div><dt>Le geste</dt><dd>Une abstraction gestuelle et méditative : chaque toile naît d&#39;un mouvement intérieur, d&#39;une impulsion ou d&#39;une émotion.</dd></div><div><dt>Le souffle</dt><dd>La création vient de l&#39;alliance entre l&#39;artiste, la toile et les couleurs, et veut offrir au regard un espace de douceur et de respiration.</dd></div><div><dt>L&#39;outremer</dt><dd>Le bleu outremer et le noir pour couleurs ; le mouvement, la résonance et la lumière pour sujets.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+<section class="a-parcours fond-encre" id="parcours">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Le parcours</h2>
+    <ol class="frise" data-effet="frise">
+      <li class="frise-ligne" aria-hidden="true"><span></span></li>
+      <li class="frise-jalon" style="--i:1"><p class="frise-quand">L&#39;adolescence</p><p>La passion de l&#39;art, déjà.</p></li><li class="frise-jalon" style="--i:2"><p class="frise-quand">17 ans</p><p>Sa première exposition.</p></li><li class="frise-jalon" style="--i:3"><p class="frise-quand">Une vie professionnelle active</p><p>Puis le choix de la peinture.</p></li><li class="frise-jalon" style="--i:4"><p class="frise-quand">Depuis plusieurs années</p><p>Elle se consacre pleinement à la peinture, à l&#39;atelier de Montpellier.</p></li><li class="frise-jalon" style="--i:5"><p class="frise-quand">2024</p><p>Exposition personnelle à New York, à la Maison de l&#39;Occitanie : la première femme artiste à y exposer seule.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="a-expos" id="expositions">
+  <div class="conteneur a-expos-grille">
+    <h2 data-anime="lignes">Expositions</h2>
+    <div>
+      <div><h3>Expositions personnelles · 2020 à 2026</h3>
+      <ul class="a-villes" data-anime="cascade"><li>Lille</li><li>Mougins</li><li>Marseille</li><li>New York</li><li>Elne</li><li>Montpellier</li><li>Cannes</li><li>Toulouse</li></ul></div>
+      <div><h3>Salons et expositions collectives · 2021 à 2026</h3>
+      <ul class="a-salons" data-anime="cascade"><li><strong>Solid&#39;Art</strong> <span>Montpellier</span></li><li><strong>Galerie Grande</strong> <span>Tourtour</span></li><li><strong>SM&#39;Art</strong> <span>Aix-en-Provence</span></li><li><strong>ART3F</strong> <span>Marseille</span></li><li><strong>Mortiès Art Show</strong> <span>Montpellier</span></li></ul></div>
+    </div>
+  </div>
+</section>
+<section class="a-fin" id="boutique-noel">
+  <div class="conteneur a-fin-bande" data-anime="cascade">
+    <p class="a-fin-titre">La Boutique de Noël est ouverte</p>
+    <p>Encres, toiles et pièces de bois, jusqu&#39;au 10 janvier 2027.</p>
+    <a href="/boutique" class="bouton" data-libelle="Boutique">Voir la boutique</a>
+  </div>
+</section>
+</main>
+<footer class="pied fond-encre" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-nom">Géraldine Auret</p>
+      <p>Atelier à Montpellier<br><a href="mailto:contact@auret.fr">contact@auret.fr</a></p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/oeuvres" data-libelle="Œuvres">Œuvres</a></li><li><a href="/boutique" data-libelle="Boutique">Boutique</a></li><li><a href="/artiste" data-libelle="L&#39;artiste" aria-current="page">L&#39;artiste</a></li><li><a href="/actualites" data-libelle="Actualités">Actualités</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre l&#39;atelier</p>
+      <ul><li><a href="https://www.instagram.com/geraldineauret" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://fr-fr.facebook.com/geraldine.auret" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://fr.linkedin.com/in/g%C3%A9raldine-auret-5b2b75120" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité · Conditions générales de vente : à compléter</p><p>Maquette : formulaires et panier simulés, rien n&#39;est envoyé ni payé.</p><p>© Géraldine Auret</p></div>
+</footer>
+<div data-barre-fixe>
+  <a href="/boutique" class="bouton bouton--contour" data-libelle="Boutique">Boutique</a>
+  <a class="bouton" href="/contact?sujet=acquisition" data-libelle="Contact">Écrire</a>
+</div>
+</body>
+</html>

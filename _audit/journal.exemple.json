@@ -1,0 +1,33 @@
+{
+  "projet": "nom-du-client-maquette",
+  "client": "Nom du client",
+  "siteActuel": "https://site-du-client.fr",
+  "fuseau": "Europe/Paris",
+  "versions": [
+    {
+      "version": 1,
+      "skill": "v11.2.4",
+      "perimetre": ["accueil", "prestations", "atelier", "contact"],
+      "etapes": [
+        {"etape": "analyse, bibliothèque et questions", "budget": 15, "debut": "", "fin": ""},
+        {"etape": "plans, images du site et document Grok", "budget": 5, "debut": "", "fin": ""},
+        {"etape": "construction : le moment de l'accueil", "budget": 15, "debut": "", "fin": ""},
+        {"etape": "construction : reste de l'accueil", "budget": 20, "debut": "", "fin": ""},
+        {"etape": "construction : petites animations de l'accueil", "budget": 5, "debut": "", "fin": ""},
+        {"etape": "aperçu de l'accueil en films (attente de la réponse notée à part)", "budget": 5, "debut": "", "fin": ""},
+        {"etape": "construction : pages d'onglet", "budget": 20, "debut": "", "fin": ""},
+        {"etape": "construction : contact et page de catégorie", "budget": 10, "debut": "", "fin": ""},
+        {"etape": "audit, regard neuf et corrections", "budget": 40, "debut": "", "fin": ""},
+        {"etape": "livraison", "budget": 5, "debut": "", "fin": ""}
+      ],
+      "attentes": [],
+      "allersRetours": 0,
+      "modules": [],
+      "moment": {"famille": "le trajet", "phrase": "Le visiteur voit ou essaie… Il comprend… Il peut ensuite…", "forme": "scène au défilement | sur place | forme simple", "avance": "défilement | main | tout seul | défilement et main", "place": "ouverture | 2e section | plus bas", "minutes": 0},
+      "wouhaou": null,
+      "audit": {"niveau": "standard", "echecsPremierPassage": null, "passes": 0, "minutesDePasses": 0, "relances": 0, "corrections": [], "passesNotees": []},
+      "effetsRetires": [],
+      "notes": "Les heures s'écrivent avec node _audit/journal.mjs (debut, fin, attente, reprise) : jamais à la main. L'audit note ses passes lui-même."
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Boutique de Noël · Géraldine Auret</title>
+<meta name="description" content="15 pièces uniques, de 360 € à 3 400 €, signées et accompagnées d&#39;un certificat d&#39;authenticité. Livraison offerte pour certaines œuvres jusqu&#39;au 10 janvier 2027.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://geraldine-auret-maquette.vercel.app/boutique">
+<style>:root{--fond:#F1F3F7;--texte:#12141B;--voile-fond:#0E1016;--ouverture-fond:#0E1016;--menu-fond:#0E1016}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/albert-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Jost';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Albert Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Jost secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Albert secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F1F3F7">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Géraldine Auret">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Boutique de Noël · Géraldine Auret">
+<meta property="og:description" content="15 pièces uniques, de 360 € à 3 400 €, signées et accompagnées d&#39;un certificat d&#39;authenticité. Livraison offerte pour certaines œuvres jusqu&#39;au 10 janvier 2027.">
+<meta property="og:url" content="https://geraldine-auret-maquette.vercel.app/boutique">
+<meta property="og:image" content="https://geraldine-auret-maquette.vercel.app/assets/partage/boutique-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La Boutique de Noël de Géraldine Auret">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Géraldine Auret","jobTitle":"Artiste peintre contemporaine","url":"https://geraldine-auret-maquette.vercel.app/","email":"contact@auret.fr","address":{"@type":"PostalAddress","addressLocality":"Montpellier","addressCountry":"FR"},"sameAs":["https://www.instagram.com/geraldineauret","https://fr-fr.facebook.com/geraldine.auret"],"description":"Peintre abstraite installée à Montpellier : abstraction gestuelle, mouvement, résonance et lumière, en bleu outremer et noir."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="43" height="60"><span data-voile-libelle>Boutique</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="52" height="72" data-ouverture-objet>
+  <p class="ouverture-nom">Géraldine Auret</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Peintre · Montpellier</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Géraldine Auret" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="27" height="38"><span>Géraldine Auret</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/oeuvres" data-libelle="Œuvres">Œuvres</a></li><li><a href="/boutique" data-libelle="Boutique" aria-current="page">Boutique</a></li><li><a href="/artiste" data-libelle="L&#39;artiste">L&#39;artiste</a></li><li><a href="/actualites" data-libelle="Actualités">Actualités</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton entete-action" href="/contact?sujet=acquisition" data-libelle="Contact">Acquérir une œuvre</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/oeuvres" class="menu-lien" data-libelle="Œuvres">Œuvres</a></li><li style="--i:2"><a href="/boutique" class="menu-lien" data-libelle="Boutique" aria-current="page">Boutique</a></li><li style="--i:3"><a href="/artiste" class="menu-lien" data-libelle="L&#39;artiste">L&#39;artiste</a></li><li style="--i:4"><a href="/actualites" class="menu-lien" data-libelle="Actualités">Actualités</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton bouton--clair" href="/contact?sujet=acquisition" data-libelle="Contact">Acquérir une œuvre</a></p>
+  <p class="menu-email"><a href="mailto:contact@auret.fr">contact@auret.fr</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="b-ouverture" id="debut">
+  <div class="conteneur b-ouverture-grille">
+    <div class="b-affiche" data-iris-centre data-effet="compte-noel">
+      <p class="b-date" aria-hidden="true">10.01.2027</p>
+      <p class="b-jours"><span class="b-restant">Encore</span> <span class="b-nombre" data-jours>27</span> <span>jours</span></p>
+    </div>
+    <div class="b-texte">
+      <h1 data-anime="lignes">Boutique de Noël</h1>
+      <p data-anime>15 pièces uniques, signées, créées à l&#39;atelier de Montpellier et accompagnées d&#39;un certificat d&#39;authenticité. Livraison offerte en France métropolitaine pour certaines œuvres jusqu&#39;au 10 janvier 2027.</p>
+      <p class="b-actions" data-anime><a class="bouton" href="#catalogue" data-action-principale>Voir les 15 pièces</a> <span class="b-prix-appel" data-info-cle>Dès 360 €</span></p>
+    </div>
+  </div>
+</section>
+<section class="b-catalogue" id="catalogue">
+  <div class="conteneur">
+    <div class="b-cat-tete">
+      <h2 data-anime="lignes">Les pièces</h2>
+      <ul class="b-filtres" aria-label="Filtrer les pièces">
+        <li><button type="button" class="filtre" data-cat="tout" aria-pressed="true">Tout</button></li>
+        <li><button type="button" class="filtre" data-cat="toile" aria-pressed="false">Toiles</button></li><li><button type="button" class="filtre" data-cat="encre" aria-pressed="false">Encres</button></li><li><button type="button" class="filtre" data-cat="bois" aria-pressed="false">Bois peint</button></li>
+      </ul>
+    </div>
+    <ul class="b-grille" data-anime="cascade">
+      <li class="b-carte" data-categorie="toile" id="piece-cosmose-4">
+        <div class="b-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:827/1125">
+  <picture>
+    <img src="/assets/images/oeuvres/cosmose-4-827.webp" srcset="/assets/images/oeuvres/cosmose-4-480.webp 480w, /assets/images/oeuvres/cosmose-4-827.webp 827w" sizes="(max-width: 760px) 45vw, 22vw" alt="COSMOSE #4" width="827" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+        <h3>COSMOSE #4</h3>
+        <p class="b-cartel">102 × 75 cm · acrylique sur toile, encadrée, caisse noire</p>
+        <p class="b-prix" data-prix>3 400 €</p>
+        <p class="b-boutons">
+          <button type="button" class="bouton b-ajouter" data-ajouter="cosmose-4" aria-label="Ajouter au panier : COSMOSE #4">Ajouter au panier</button>
+          <button type="button" class="lien-fleche b-voir" data-voir-mur="cosmose-4">Voir au mur<span class="visuellement-cache"> : COSMOSE #4</span></button>
+        </p>
+      </li><li class="b-carte" data-categorie="toile" id="piece-cosmose-5">
+        <div class="b-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:721/1039">
+  <picture>
+    <img src="/assets/images/oeuvres/cosmose-5-721.webp" srcset="/assets/images/oeuvres/cosmose-5-480.webp 480w, /assets/images/oeuvres/cosmose-5-721.webp 721w" sizes="(max-width: 760px) 45vw, 22vw" alt="COSMOSE #5" width="721" height="1039" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+        <h3>COSMOSE #5</h3>
+        <p class="b-cartel">102 × 75 cm · acrylique sur toile, encadrée, caisse noire</p>
+        <p class="b-prix" data-prix>3 400 €</p>
+        <p class="b-boutons">
+          <button type="button" class="bouton b-ajouter" data-ajouter="cosmose-5" aria-label="Ajouter au panier : COSMOSE #5">Ajouter au panier</button>
+          <button type="button" class="lien-fleche b-voir" data-voir-mur="cosmose-5">Voir au mur<span class="visuellement-cache"> : COSMOSE #5</span></button>
+        </p>
+      </li><li class="b-carte" data-categorie="toile" id="piece-cosmose-1">
+        <div class="b-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1458/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/cosmose-1-1440.webp" srcset="/assets/images/oeuvres/cosmose-1-480.webp 480w, /assets/images/oeuvres/cosmose-1-960.webp 960w, /assets/images/oeuvres/cosmose-1-1440.webp 1440w" sizes="(max-width: 760px) 45vw, 22vw" alt="COSMOSE #1" width="1440" height="1975" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+        <h3>COSMOSE #1</h3>
+        <p class="b-cartel">102 × 73 cm · acrylique sur toile, encadrée, caisse noire</p>
+        <p class="b-prix" data-prix>3 400 €</p>
+        <p class="b-boutons">
+          <button type="button" class="bouton b-ajouter" data-ajouter="cosmose-1" aria-label="Ajouter au panier : COSMOSE #1">Ajouter au panier</button>
+          <button type="button" class="lien-fleche b-voir" data-voir-mur="cosmose-1">Voir au mur<span class="visuellement-cache"> : COSMOSE #1</span></button>
+        </p>
+      </li><li class="b-carte" data-categorie="toile" id="piece-cosmose-3">
+        <div class="b-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1500/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/cosmose-3-1440.webp" srcset="/assets/images/oeuvres/cosmose-3-480.webp 480w, /assets/images/oeuvres/cosmose-3-960.webp 960w, /assets/images/oeuvres/cosmose-3-1440.webp 1440w" sizes="(max-width: 760px) 45vw, 22vw" alt="COSMOSE #3" width="1440" height="1920" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+        <h3>COSMOSE #3</h3>
+        <p class="b-cartel">102 × 73 cm · acrylique sur toile, encadrée, caisse noire</p>
+        <p class="b-prix" data-prix>3 400 €</p>
+        <p class="b-boutons">
+          <button type="button" class="bouton b-ajouter" data-ajouter="cosmose-3" aria-label="Ajouter au panier : COSMOSE #3">Ajouter au panier</button>
+          <button type="button" class="lien-fleche b-voir" data-voir-mur="cosmose-3">Voir au mur<span class="visuellement-cache"> : COSMOSE #3</span></button>
+        </p>
+      </li><li class="b-carte" data-categorie="toile" id="piece-beyond-blue">
+        <div class="b-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:720/925">
+  <picture>
+    <img src="/assets/images/oeuvres/beyond-blue-720.webp" srcset="/assets/images/oeuvres/beyond-blue-480.webp 480w, /assets/images/oeuvres/beyond-blue-720.webp 720w" sizes="(max-width: 760px) 45vw, 22vw" alt="BEYOND BLUE" width="720" height="925" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+        <h3>BEYOND BLUE</h3>
+        <p class="b-cartel">116 × 89 cm · acrylique sur toile, encadrée, caisse américaine noire</p>
+        <p class="b-prix" data-prix>3 400 €</p>
+        <p class="b-boutons">
+          <button type="button" class="bouton b-ajouter" data-ajouter="beyond-blue" aria-label="Ajouter au panier : BEYOND BLUE">Ajouter au panier</button>
+          <button type="button" class="lien-fleche b-voir" data-voir-mur="beyond-blue">Voir au mur<span class="visuellement-cache"> : BEYOND BLUE</span></button>
+        </p>
+      </li><li class="b-carte" data-categorie="toile" id="piece-noir-calme-volupte">
+        <div class="b-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1389/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/noir-calme-volupte-960.webp" srcset="/assets/images/oeuvres/noir-calme-volupte-480.webp 480w, /assets/images/oeuvres/noir-calme-volupte-960.webp 960w" sizes="(max-width: 760px) 45vw, 22vw" alt="NOIR, CALME ET VOLUPTÉ" width="960" height="1382" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+        <h3>NOIR, CALME ET VOLUPTÉ</h3>
+        <p class="b-cartel">116 × 89 cm · acrylique et mixte sur toile, encadrée</p>
+        <p class="b-prix" data-prix>3 400 €</p>
+        <p class="b-boutons">
+          <button type="button" class="bouton b-ajouter" data-ajouter="noir-calme-volupte" aria-label="Ajouter au panier : NOIR, CALME ET VOLUPTÉ">Ajouter au panier</button>
+          <button type="button" class="lien-fleche b-voir" data-voir-mur="noir-calme-volupte">Voir au mur<span class="visuellement-cache"> : NOIR, CALME ET VOLUPTÉ</span></button>
+        </p>
+      </li><li class="b-carte" data-categorie="toile" id="piece-ncv-1">
+        <div class="b-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:793/1181">
+  <picture>
+    <img src="/assets/images/oeuvres/ncv-1-793.webp" srcset="/assets/images/oeuvres/ncv-1-480.webp 480w, /assets/images/oeuvres/ncv-1-793.webp 793w" sizes="(max-width: 760px) 45vw, 22vw" alt="Noir, calme et volupté #1" width="793" height="1181" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+        <h3>Noir, calme et volupté #1</h3>
+        <p class="b-cartel">72 × 52 cm · peinture sur toile</p>
+        <p class="b-prix" data-prix>500 €</p>
+        <p class="b-boutons">
+          <button type="button" class="bouton b-ajouter" data-ajouter="ncv-1" aria-label="Ajouter au panier : Noir, calme et volupté #1">Ajouter au panier</button>
+          <button type="button" class="lien-fleche b-voir" data-voir-mur="ncv-1">Voir au mur<span class="visuellement-cache"> : Noir, calme et volupté #1</span></button>
+        </p>
+      </li><li class="b-carte" data-categorie="toile" id="piece-ncv-2">
+        <div class="b-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:886/1233">
+  <picture>
+    <img src="/assets/images/oeuvres/ncv-2-886.webp" srcset="/assets/images/oeuvres/ncv-2-480.webp 480w, /assets/images/oeuvres/ncv-2-886.webp 886w" sizes="(max-width: 760px) 45vw, 22vw" alt="Noir, calme et volupté #2" width="886" height="1233" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+        <h3>Noir, calme et volupté #2</h3>
+        <p class="b-cartel">72 × 52 cm · peinture sur toile</p>
+        <p class="b-prix" data-prix>500 €</p>
+        <p class="b-boutons">
+          <button type="button" class="bouton b-ajouter" data-ajouter="ncv-2" aria-label="Ajouter au panier : Noir, calme et volupté #2">Ajouter au panier</button>
+          <button type="button" class="lien-fleche b-voir" data-voir-mur="ncv-2">Voir au mur<span class="visuellement-cache"> : Noir, calme et volupté #2</span></button>
+        </p>
+      </li><li class="b-carte" data-categorie="toile" id="piece-ncv-3">
+        <div class="b-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:918/1140">
+  <picture>
+    <img src="/assets/images/oeuvres/ncv-3-918.webp" srcset="/assets/images/oeuvres/ncv-3-480.webp 480w, /assets/images/oeuvres/ncv-3-918.webp 918w" sizes="(max-width: 760px) 45vw, 22vw" alt="Noir, calme et volupté #3" width="918" height="1140" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+        <h3>Noir, calme et volupté #3</h3>
+        <p class="b-cartel">28 × 38 cm · peinture sur toile</p>
+        <p class="b-prix" data-prix>400 €</p>
+        <p class="b-boutons">
+          <button type="button" class="bouton b-ajouter" data-ajouter="ncv-3" aria-label="Ajouter au panier : Noir, calme et volupté #3">Ajouter au panier</button>
+          <button type="button" class="lien-fleche b-voir" data-voir-mur="ncv-3">Voir au mur<span class="visuellement-cache"> : Noir, calme et volupté #3</span></button>
+        </p>
+      </li><li class="b-carte" data-categorie="encre" id="piece-encre-1">
+        <div class="b-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1414/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/encre-1-960.webp" srcset="/assets/images/oeuvres/encre-1-480.webp 480w, /assets/images/oeuvres/encre-1-960.webp 960w" sizes="(max-width: 760px) 45vw, 22vw" alt="Encre de Chine Noire #1" width="960" height="1358" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+        <h3>Encre de Chine Noire #1</h3>
+        <p class="b-cartel">29,7 × 42 cm · pièce unique peinte sur papier fine art</p>
+        <p class="b-prix" data-prix>360 €</p>
+        <p class="b-boutons">
+          <button type="button" class="bouton b-ajouter" data-ajouter="encre-1" aria-label="Ajouter au panier : Encre de Chine Noire #1">Ajouter au panier</button>
+          <button type="button" class="lien-fleche b-voir" data-voir-mur="encre-1">Voir au mur<span class="visuellement-cache"> : Encre de Chine Noire #1</span></button>
+        </p>
+      </li><li class="b-carte" data-categorie="encre" id="piece-encre-4">
+        <div class="b-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1414/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/encre-4-960.webp" srcset="/assets/images/oeuvres/encre-4-480.webp 480w, /assets/images/oeuvres/encre-4-960.webp 960w" sizes="(max-width: 760px) 45vw, 22vw" alt="Encre de Chine Noire #4" width="960" height="1358" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+        <h3>Encre de Chine Noire #4</h3>
+        <p class="b-cartel">29,7 × 42 cm · pièce unique peinte sur papier fine art</p>
+        <p class="b-prix" data-prix>360 €</p>
+        <p class="b-boutons">
+          <button type="button" class="bouton b-ajouter" data-ajouter="encre-4" aria-label="Ajouter au panier : Encre de Chine Noire #4">Ajouter au panier</button>
+          <button type="button" class="lien-fleche b-voir" data-voir-mur="encre-4">Voir au mur<span class="visuellement-cache"> : Encre de Chine Noire #4</span></button>
+        </p>
+      </li><li class="b-carte" data-categorie="encre" id="piece-encre-6">
+        <div class="b-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1414/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/encre-6-960.webp" srcset="/assets/images/oeuvres/encre-6-480.webp 480w, /assets/images/oeuvres/encre-6-960.webp 960w" sizes="(max-width: 760px) 45vw, 22vw" alt="Encre de Chine Noire #6" width="960" height="1358" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+        <h3>Encre de Chine Noire #6</h3>
+        <p class="b-cartel">29,7 × 42 cm · pièce unique peinte sur papier fine art</p>
+        <p class="b-prix" data-prix>360 €</p>
+        <p class="b-boutons">
+          <button type="button" class="bouton b-ajouter" data-ajouter="encre-6" aria-label="Ajouter au panier : Encre de Chine Noire #6">Ajouter au panier</button>
+          <button type="button" class="lien-fleche b-voir" data-voir-mur="encre-6">Voir au mur<span class="visuellement-cache"> : Encre de Chine Noire #6</span></button>
+        </p>
+      </li><li class="b-carte" data-categorie="bois" id="piece-courbe-bleue">
+        <div class="b-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1617/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/courbe-bleue-1440.webp" srcset="/assets/images/oeuvres/courbe-bleue-480.webp 480w, /assets/images/oeuvres/courbe-bleue-960.webp 960w, /assets/images/oeuvres/courbe-bleue-1440.webp 1440w" sizes="(max-width: 760px) 45vw, 22vw" alt="Courbe de l&#39;âme bleue, douelle peinte en bleu outremer et or, accrochée au mur" width="1440" height="1781" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+        <h3>Courbe de l&#39;âme · Bleue</h3>
+        <p class="b-cartel">94 × 10,5 × 6 cm · douelle de barrique peinte à la main</p>
+        <p class="b-prix" data-prix>420 €</p>
+        <p class="b-boutons">
+          <button type="button" class="bouton b-ajouter" data-ajouter="courbe-bleue" aria-label="Ajouter au panier : Courbe de l&#39;âme · Bleue">Ajouter au panier</button>
+        </p>
+      </li><li class="b-carte" data-categorie="bois" id="piece-courbe-blanche">
+        <div class="b-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1024/1536">
+  <picture>
+    <img src="/assets/images/oeuvres/courbe-blanche-960.webp" srcset="/assets/images/oeuvres/courbe-blanche-480.webp 480w, /assets/images/oeuvres/courbe-blanche-960.webp 960w" sizes="(max-width: 760px) 45vw, 22vw" alt="Courbe de l&#39;âme blanche, douelle peinte en blanc et or, accrochée au mur" width="960" height="1440" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+        <h3>Courbe de l&#39;âme · Blanche</h3>
+        <p class="b-cartel">94 × 10,5 × 6 cm · douelle de barrique peinte à la main</p>
+        <p class="b-prix" data-prix>420 €</p>
+        <p class="b-boutons">
+          <button type="button" class="bouton b-ajouter" data-ajouter="courbe-blanche" aria-label="Ajouter au panier : Courbe de l&#39;âme · Blanche">Ajouter au panier</button>
+        </p>
+      </li><li class="b-carte" data-categorie="bois" id="piece-courbe-noire">
+        <div class="b-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1512/1801">
+  <picture>
+    <img src="/assets/images/oeuvres/courbe-noire-1440.webp" srcset="/assets/images/oeuvres/courbe-noire-480.webp 480w, /assets/images/oeuvres/courbe-noire-960.webp 960w, /assets/images/oeuvres/courbe-noire-1440.webp 1440w" sizes="(max-width: 760px) 45vw, 22vw" alt="Courbe de l&#39;âme noire, douelle peinte en noir et or, accrochée au mur" width="1440" height="1715" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+        <h3>Courbe de l&#39;âme · Noire</h3>
+        <p class="b-cartel">94 × 10,5 × 6 cm · douelle de barrique peinte à la main</p>
+        <p class="b-prix" data-prix>420 €</p>
+        <p class="b-boutons">
+          <button type="button" class="bouton b-ajouter" data-ajouter="courbe-noire" aria-label="Ajouter au panier : Courbe de l&#39;âme · Noire">Ajouter au panier</button>
+        </p>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="b-mur" id="mur" data-effet="echelle">
+  <div class="conteneur b-mur-grille">
+    <div class="b-mur-texte">
+      <h2 data-anime="lignes">Voir au mur</h2>
+      <p data-anime>Chaque pièce à sa vraie taille, sur un mur de 4 m, au-dessus d&#39;un canapé de 2 m.</p>
+      <div class="champ"><label for="mur-piece">Choisir une pièce</label>
+        <select id="mur-piece" data-mur-choix><option value="cosmose-4" data-l="75" data-h="102">COSMOSE #4 · 102 × 75 cm</option><option value="cosmose-5" data-l="75" data-h="102">COSMOSE #5 · 102 × 75 cm</option><option value="cosmose-1" data-l="73" data-h="102">COSMOSE #1 · 102 × 73 cm</option><option value="cosmose-3" data-l="73" data-h="102">COSMOSE #3 · 102 × 73 cm</option><option value="beyond-blue" data-l="89" data-h="116">BEYOND BLUE · 116 × 89 cm</option><option value="noir-calme-volupte" data-l="89" data-h="116">NOIR, CALME ET VOLUPTÉ · 116 × 89 cm</option><option value="ncv-1" data-l="52" data-h="72">Noir, calme et volupté #1 · 72 × 52 cm</option><option value="ncv-2" data-l="52" data-h="72">Noir, calme et volupté #2 · 72 × 52 cm</option><option value="ncv-3" data-l="28" data-h="38">Noir, calme et volupté #3 · 28 × 38 cm</option><option value="encre-1" data-l="29.7" data-h="42">Encre de Chine Noire #1 · 29,7 × 42 cm</option><option value="encre-4" data-l="29.7" data-h="42">Encre de Chine Noire #4 · 29,7 × 42 cm</option><option value="encre-6" data-l="29.7" data-h="42">Encre de Chine Noire #6 · 29,7 × 42 cm</option></select></div>
+      <fieldset class="b-couleurs"><legend>Couleur du mur</legend>
+        <label class="pastille"><input type="radio" name="couleur-mur" value="blanc" checked><span class="pastille-rond pastille-blanc" aria-hidden="true"></span><span class="pastille-nom">Blanc</span></label><label class="pastille"><input type="radio" name="couleur-mur" value="lin"><span class="pastille-rond pastille-lin" aria-hidden="true"></span><span class="pastille-nom">Lin</span></label><label class="pastille"><input type="radio" name="couleur-mur" value="anthracite"><span class="pastille-rond pastille-anthracite" aria-hidden="true"></span><span class="pastille-nom">Anthracite</span></label>
+      </fieldset>
+      <p class="b-mur-info" aria-live="polite"><strong data-mur-titre></strong><br><span data-mur-dims></span> · <span data-mur-prix data-prix></span></p>
+      <p><button type="button" class="bouton" data-mur-ajouter>Ajouter au panier</button></p>
+    </div>
+    <div class="b-salon" data-mur-salon data-couleur="blanc" aria-hidden="true">
+      <div class="b-salon-oeuvre" data-mur-oeuvre style="--lo:18.75%"><img alt="" data-mur-img src="/assets/images/oeuvres/cosmose-4-827.webp" width="827" height="1125"></div>
+      <div class="b-canape"><span>canapé · 2 m</span></div>
+      <div class="b-regle" data-regle><span></span></div>
+    </div>
+  </div>
+</section>
+<section class="b-garanties" id="garanties">
+  <div class="conteneur b-garanties-grille">
+    <figure class="media b-papiers" data-grok data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/papiers-mobile-640.webp 640w, /assets/images/grok/papiers-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 40vw">
+    <img src="/assets/images/grok/papiers-1280.webp" srcset="/assets/images/grok/papiers-640.webp 640w, /assets/images/grok/papiers-1280.webp 1280w, /assets/images/grok/papiers-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 40vw" alt="Feuilles de papier de coton aux bords frangés" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <div>
+      <h2 data-anime="lignes">Avec chaque pièce</h2>
+      <dl class="b-gar" data-anime="cascade">
+        <div><dt>Signée par l&#39;artiste</dt><dd>Chaque toile, encre ou pièce de bois est signée.</dd></div><div><dt>Certificat d&#39;authenticité</dt><dd>Remis avec chaque œuvre originale.</dd></div><div><dt>Livraison soignée</dt><dd>Frais de livraison en plus du prix affiché ; offerts en France métropolitaine pour certaines œuvres jusqu&#39;au 10 janvier 2027.</dd></div><div><dt>Paiement sécurisé</dt><dd>Sur le site final. Ici, la commande est simulée.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+<section class="b-fin" id="hors-boutique">
+  <div class="conteneur b-fin-carte">
+    <h2 data-anime="lignes">Une œuvre hors boutique ?</h2>
+    <p>Pour une toile exposée ou un accompagnement personnalisé, l&#39;artiste répond par e-mail.</p>
+    <a href="/contact?sujet=acquisition" class="bouton bouton--clair" data-libelle="Contact" data-survol="magnetique">Écrire à l&#39;artiste</a>
+  </div>
+</section>
+<button type="button" class="b-panier-bouton" data-panier-ouvrir aria-controls="panier" aria-expanded="false">Panier · <span data-panier-nb>0</span></button>
+<div class="panier" id="panier" role="dialog" aria-modal="true" aria-label="Panier" hidden data-recouvrement>
+  <div class="panier-tete"><h2>Panier</h2><button type="button" class="bouton bouton--contour" data-panier-fermer>Fermer le panier</button></div>
+  <ul class="panier-liste" data-panier-liste></ul>
+  <p class="panier-vide" data-panier-vide>Votre panier est vide.</p>
+  <p class="panier-total"><span>Total, hors frais de livraison</span> <strong data-panier-total data-prix>0 €</strong></p>
+  <p class="panier-frais">Frais de livraison en plus, offerts pour certaines œuvres jusqu&#39;au 10 janvier 2027.</p>
+  <p><button type="button" class="bouton" data-panier-commander>Commander</button></p>
+  <p data-panier-message role="status" tabindex="-1" hidden>Maquette : aucune commande n&#39;est passée, rien n&#39;est payé. Le panier a été vidé.</p>
+</div>
+<script type="application/json" id="donnees-boutique">[{"id":"cosmose-4","titre":"COSMOSE #4","dims":"102 × 75 cm","prix":3400,"l":75,"h":102,"retirer":"Retirer"},{"id":"cosmose-5","titre":"COSMOSE #5","dims":"102 × 75 cm","prix":3400,"l":75,"h":102,"retirer":"Retirer"},{"id":"cosmose-1","titre":"COSMOSE #1","dims":"102 × 73 cm","prix":3400,"l":73,"h":102,"retirer":"Retirer"},{"id":"cosmose-3","titre":"COSMOSE #3","dims":"102 × 73 cm","prix":3400,"l":73,"h":102,"retirer":"Retirer"},{"id":"beyond-blue","titre":"BEYOND BLUE","dims":"116 × 89 cm","prix":3400,"l":89,"h":116,"retirer":"Retirer"},{"id":"noir-calme-volupte","titre":"NOIR, CALME ET VOLUPTÉ","dims":"116 × 89 cm","prix":3400,"l":89,"h":116,"retirer":"Retirer"},{"id":"ncv-1","titre":"Noir, calme et volupté #1","dims":"72 × 52 cm","prix":500,"l":52,"h":72,"retirer":"Retirer"},{"id":"ncv-2","titre":"Noir, calme et volupté #2","dims":"72 × 52 cm","prix":500,"l":52,"h":72,"retirer":"Retirer"},{"id":"ncv-3","titre":"Noir, calme et volupté #3","dims":"28 × 38 cm","prix":400,"l":28,"h":38,"retirer":"Retirer"},{"id":"encre-1","titre":"Encre de Chine Noire #1","dims":"29,7 × 42 cm","prix":360,"l":29.7,"h":42,"retirer":"Retirer"},{"id":"encre-4","titre":"Encre de Chine Noire #4","dims":"29,7 × 42 cm","prix":360,"l":29.7,"h":42,"retirer":"Retirer"},{"id":"encre-6","titre":"Encre de Chine Noire #6","dims":"29,7 × 42 cm","prix":360,"l":29.7,"h":42,"retirer":"Retirer"},{"id":"courbe-bleue","titre":"Courbe de l'âme · Bleue","dims":"94 × 10,5 × 6 cm","prix":420,"l":10.5,"h":94,"retirer":"Retirer"},{"id":"courbe-blanche","titre":"Courbe de l'âme · Blanche","dims":"94 × 10,5 × 6 cm","prix":420,"l":10.5,"h":94,"retirer":"Retirer"},{"id":"courbe-noire","titre":"Courbe de l'âme · Noire","dims":"94 × 10,5 × 6 cm","prix":420,"l":10.5,"h":94,"retirer":"Retirer"}]</script>
+</main>
+<footer class="pied fond-encre" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-nom">Géraldine Auret</p>
+      <p>Atelier à Montpellier<br><a href="mailto:contact@auret.fr">contact@auret.fr</a></p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/oeuvres" data-libelle="Œuvres">Œuvres</a></li><li><a href="/boutique" data-libelle="Boutique" aria-current="page">Boutique</a></li><li><a href="/artiste" data-libelle="L&#39;artiste">L&#39;artiste</a></li><li><a href="/actualites" data-libelle="Actualités">Actualités</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre l&#39;atelier</p>
+      <ul><li><a href="https://www.instagram.com/geraldineauret" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://fr-fr.facebook.com/geraldine.auret" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://fr.linkedin.com/in/g%C3%A9raldine-auret-5b2b75120" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité · Conditions générales de vente : à compléter</p><p>Maquette : formulaires et panier simulés, rien n&#39;est envoyé ni payé.</p><p>© Géraldine Auret</p></div>
+</footer>
+<div data-barre-fixe>
+  <a href="/boutique" class="bouton bouton--contour" data-libelle="Boutique" aria-current="page">Boutique</a>
+  <a class="bouton" href="/contact?sujet=acquisition" data-libelle="Contact">Écrire</a>
+</div>
+</body>
+</html>

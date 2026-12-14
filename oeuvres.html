@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Les œuvres · Géraldine Auret</title>
+<meta name="description" content="COSMOSE, NOIR, CALME ET VOLUPTÉ, BEYOND BLUE, RÉSONANCES : les séries de Géraldine Auret, avec leurs dimensions, leur technique et leur prix.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://geraldine-auret-maquette.vercel.app/oeuvres">
+<style>:root{--fond:#F1F3F7;--texte:#12141B;--voile-fond:#0E1016;--ouverture-fond:#0E1016;--menu-fond:#0E1016}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/albert-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Jost';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Albert Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Jost secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Albert secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F1F3F7">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Géraldine Auret">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Les œuvres · Géraldine Auret">
+<meta property="og:description" content="COSMOSE, NOIR, CALME ET VOLUPTÉ, BEYOND BLUE, RÉSONANCES : les séries de Géraldine Auret, avec leurs dimensions, leur technique et leur prix.">
+<meta property="og:url" content="https://geraldine-auret-maquette.vercel.app/oeuvres">
+<meta property="og:image" content="https://geraldine-auret-maquette.vercel.app/assets/partage/oeuvres-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les œuvres de Géraldine Auret">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Géraldine Auret","jobTitle":"Artiste peintre contemporaine","url":"https://geraldine-auret-maquette.vercel.app/","email":"contact@auret.fr","address":{"@type":"PostalAddress","addressLocality":"Montpellier","addressCountry":"FR"},"sameAs":["https://www.instagram.com/geraldineauret","https://fr-fr.facebook.com/geraldine.auret"],"description":"Peintre abstraite installée à Montpellier : abstraction gestuelle, mouvement, résonance et lumière, en bleu outremer et noir."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="43" height="60"><span data-voile-libelle>Œuvres</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="52" height="72" data-ouverture-objet>
+  <p class="ouverture-nom">Géraldine Auret</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Peintre · Montpellier</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Géraldine Auret" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="27" height="38"><span>Géraldine Auret</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/oeuvres" data-libelle="Œuvres" aria-current="page">Œuvres</a></li><li><a href="/boutique" data-libelle="Boutique">Boutique</a></li><li><a href="/artiste" data-libelle="L&#39;artiste">L&#39;artiste</a></li><li><a href="/actualites" data-libelle="Actualités">Actualités</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton entete-action" href="/contact?sujet=acquisition" data-libelle="Contact">Acquérir une œuvre</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/oeuvres" class="menu-lien" data-libelle="Œuvres" aria-current="page">Œuvres</a></li><li style="--i:2"><a href="/boutique" class="menu-lien" data-libelle="Boutique">Boutique</a></li><li style="--i:3"><a href="/artiste" class="menu-lien" data-libelle="L&#39;artiste">L&#39;artiste</a></li><li style="--i:4"><a href="/actualites" class="menu-lien" data-libelle="Actualités">Actualités</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton bouton--clair" href="/contact?sujet=acquisition" data-libelle="Contact">Acquérir une œuvre</a></p>
+  <p class="menu-email"><a href="mailto:contact@auret.fr">contact@auret.fr</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="o-ouverture" id="debut">
+  <div class="conteneur o-ouverture-texte">
+    <h1 data-anime="lignes">Les œuvres</h1>
+    <p class="o-intro" data-anime>Des séries récentes, construites autour du geste, de la matière, du mouvement et de l&#39;instant. Chaque toile part d&#39;une impulsion ou d&#39;une émotion.</p>
+    <p class="o-actions" data-anime><a class="bouton" href="#series" data-action-principale>Parcourir les séries</a> <span class="o-info" data-info-cle>Prix affiché pour chaque œuvre disponible, les autres sur demande</span></p>
+  </div>
+  <div class="o-mur" data-effet="accrochage-salle">
+    <div class="o-toile" style="--i:0"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1350/1800">
+  <picture>
+    <img src="/assets/images/oeuvres/resonances-960.webp" srcset="/assets/images/oeuvres/resonances-480.webp 480w, /assets/images/oeuvres/resonances-960.webp 960w" sizes="(max-width: 760px) 40vw, 22vw" alt="RÉSONANCES, toile noir et blanc encadrée" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure></div><div class="o-toile" data-iris-centre style="--i:1"><figure class="media oeuvre-media" data-prioritaire style="--cadrage:50% 50%;aspect-ratio:720/925">
+  <picture>
+    <img src="/assets/images/oeuvres/beyond-blue-720.webp" srcset="/assets/images/oeuvres/beyond-blue-480.webp 480w, /assets/images/oeuvres/beyond-blue-720.webp 720w" sizes="(max-width: 760px) 40vw, 22vw" alt="BEYOND BLUE" width="720" height="925" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure></div><div class="o-toile" style="--i:2"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1458/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/cosmose-1-1440.webp" srcset="/assets/images/oeuvres/cosmose-1-480.webp 480w, /assets/images/oeuvres/cosmose-1-960.webp 960w, /assets/images/oeuvres/cosmose-1-1440.webp 1440w" sizes="(max-width: 760px) 40vw, 22vw" alt="COSMOSE #1" width="1440" height="1975" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+  </div>
+</section>
+<nav class="o-filtres conteneur" id="series" aria-label="Filtrer par série">
+  <ul>
+    <li><button type="button" class="filtre" data-filtre="tout" aria-pressed="true">Toutes</button></li>
+    <li><button type="button" class="filtre" data-filtre="cosmose" aria-pressed="false">COSMOSE</button></li><li><button type="button" class="filtre" data-filtre="noir-calme-volupte" aria-pressed="false">NOIR, CALME ET VOLUPTÉ</button></li><li><button type="button" class="filtre" data-filtre="beyond-blue" aria-pressed="false">BEYOND BLUE</button></li><li><button type="button" class="filtre" data-filtre="resonances" aria-pressed="false">RÉSONANCES</button></li><li><button type="button" class="filtre" data-filtre="femme-peau-bleue" aria-pressed="false">UNE FEMME À LA PEAU BLEUE</button></li><li><button type="button" class="filtre" data-filtre="vibrations" aria-pressed="false">VIBRATIONS</button></li><li><button type="button" class="filtre" data-filtre="encres" aria-pressed="false">Encres de Chine</button></li><li><button type="button" class="filtre" data-filtre="courbes" aria-pressed="false">Courbes de l&#39;âme</button></li><li><button type="button" class="filtre" data-filtre="objets" aria-pressed="false">Objets d&#39;art</button></li>
+  </ul>
+</nav>
+<section class="o-serie" id="cosmose" data-serie="cosmose">
+  <div class="conteneur o-serie-grille">
+    <header class="o-serie-tete">
+      <p class="o-serie-n">01</p>
+      <h2 data-anime="lignes">COSMOSE</h2>
+      <p>De grandes volutes noires sur fond crème, en acrylique, encadrées en caisse noire.</p>
+    </header>
+    <ul class="o-liste" data-anime="cascade">
+      <li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="cosmose-4" aria-label="Voir en grand : COSMOSE #4">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:827/1125">
+  <picture>
+    <img src="/assets/images/oeuvres/cosmose-4-827.webp" srcset="/assets/images/oeuvres/cosmose-4-480.webp 480w, /assets/images/oeuvres/cosmose-4-827.webp 827w" sizes="(max-width: 760px) 80vw, 26vw" alt="COSMOSE #4" width="827" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>COSMOSE #4</h3>
+        <p class="o-cartel" data-effet="cartel">102 × 75 cm · acrylique sur toile, encadrée, caisse noire · <span data-prix>3 400 €</span></p>
+        <p class="o-dispo"><a href="/boutique?oeuvre=cosmose-4#mur" class="lien-fleche" data-libelle="Boutique">Voir au mur<span class="visuellement-cache"> : COSMOSE #4</span></a></p>
+      </li><li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="cosmose-5" aria-label="Voir en grand : COSMOSE #5">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:721/1039">
+  <picture>
+    <img src="/assets/images/oeuvres/cosmose-5-721.webp" srcset="/assets/images/oeuvres/cosmose-5-480.webp 480w, /assets/images/oeuvres/cosmose-5-721.webp 721w" sizes="(max-width: 760px) 80vw, 26vw" alt="COSMOSE #5" width="721" height="1039" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>COSMOSE #5</h3>
+        <p class="o-cartel" data-effet="cartel">102 × 75 cm · acrylique sur toile, encadrée, caisse noire · <span data-prix>3 400 €</span></p>
+        <p class="o-dispo"><a href="/boutique?oeuvre=cosmose-5#mur" class="lien-fleche" data-libelle="Boutique">Voir au mur<span class="visuellement-cache"> : COSMOSE #5</span></a></p>
+      </li><li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="cosmose-1" aria-label="Voir en grand : COSMOSE #1">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1458/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/cosmose-1-1440.webp" srcset="/assets/images/oeuvres/cosmose-1-480.webp 480w, /assets/images/oeuvres/cosmose-1-960.webp 960w, /assets/images/oeuvres/cosmose-1-1440.webp 1440w" sizes="(max-width: 760px) 80vw, 26vw" alt="COSMOSE #1" width="1440" height="1975" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>COSMOSE #1</h3>
+        <p class="o-cartel" data-effet="cartel">102 × 73 cm · acrylique sur toile, encadrée, caisse noire · <span data-prix>3 400 €</span></p>
+        <p class="o-dispo"><a href="/boutique?oeuvre=cosmose-1#mur" class="lien-fleche" data-libelle="Boutique">Voir au mur<span class="visuellement-cache"> : COSMOSE #1</span></a></p>
+      </li><li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="cosmose-3" aria-label="Voir en grand : COSMOSE #3">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1500/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/cosmose-3-1440.webp" srcset="/assets/images/oeuvres/cosmose-3-480.webp 480w, /assets/images/oeuvres/cosmose-3-960.webp 960w, /assets/images/oeuvres/cosmose-3-1440.webp 1440w" sizes="(max-width: 760px) 80vw, 26vw" alt="COSMOSE #3" width="1440" height="1920" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>COSMOSE #3</h3>
+        <p class="o-cartel" data-effet="cartel">102 × 73 cm · acrylique sur toile, encadrée, caisse noire · <span data-prix>3 400 €</span></p>
+        <p class="o-dispo"><a href="/boutique?oeuvre=cosmose-3#mur" class="lien-fleche" data-libelle="Boutique">Voir au mur<span class="visuellement-cache"> : COSMOSE #3</span></a></p>
+      </li>
+    </ul>
+  </div>
+</section><section class="o-serie o-serie--b" id="noir-calme-volupte" data-serie="noir-calme-volupte">
+  <div class="conteneur o-serie-grille">
+    <header class="o-serie-tete">
+      <p class="o-serie-n">02</p>
+      <h2 data-anime="lignes">NOIR, CALME ET VOLUPTÉ</h2>
+      <p>Le noir, la crème et le sépia, de la petite toile au grand format ; la série exposée au Domaine Sol Payré.</p>
+    </header>
+    <ul class="o-liste" data-anime="cascade">
+      <li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="noir-calme-volupte" aria-label="Voir en grand : NOIR, CALME ET VOLUPTÉ">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1389/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/noir-calme-volupte-960.webp" srcset="/assets/images/oeuvres/noir-calme-volupte-480.webp 480w, /assets/images/oeuvres/noir-calme-volupte-960.webp 960w" sizes="(max-width: 760px) 80vw, 26vw" alt="NOIR, CALME ET VOLUPTÉ" width="960" height="1382" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>NOIR, CALME ET VOLUPTÉ</h3>
+        <p class="o-cartel" data-effet="cartel">116 × 89 cm · acrylique et mixte sur toile, encadrée · <span data-prix>3 400 €</span></p>
+        <p class="o-dispo"><a href="/boutique?oeuvre=noir-calme-volupte#mur" class="lien-fleche" data-libelle="Boutique">Voir au mur<span class="visuellement-cache"> : NOIR, CALME ET VOLUPTÉ</span></a></p>
+      </li><li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="ncv-1" aria-label="Voir en grand : Noir, calme et volupté #1">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:793/1181">
+  <picture>
+    <img src="/assets/images/oeuvres/ncv-1-793.webp" srcset="/assets/images/oeuvres/ncv-1-480.webp 480w, /assets/images/oeuvres/ncv-1-793.webp 793w" sizes="(max-width: 760px) 80vw, 26vw" alt="Noir, calme et volupté #1" width="793" height="1181" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>Noir, calme et volupté #1</h3>
+        <p class="o-cartel" data-effet="cartel">72 × 52 cm · peinture sur toile · <span data-prix>500 €</span></p>
+        <p class="o-dispo"><a href="/boutique?oeuvre=ncv-1#mur" class="lien-fleche" data-libelle="Boutique">Voir au mur<span class="visuellement-cache"> : Noir, calme et volupté #1</span></a></p>
+      </li><li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="ncv-2" aria-label="Voir en grand : Noir, calme et volupté #2">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:886/1233">
+  <picture>
+    <img src="/assets/images/oeuvres/ncv-2-886.webp" srcset="/assets/images/oeuvres/ncv-2-480.webp 480w, /assets/images/oeuvres/ncv-2-886.webp 886w" sizes="(max-width: 760px) 80vw, 26vw" alt="Noir, calme et volupté #2" width="886" height="1233" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>Noir, calme et volupté #2</h3>
+        <p class="o-cartel" data-effet="cartel">72 × 52 cm · peinture sur toile · <span data-prix>500 €</span></p>
+        <p class="o-dispo"><a href="/boutique?oeuvre=ncv-2#mur" class="lien-fleche" data-libelle="Boutique">Voir au mur<span class="visuellement-cache"> : Noir, calme et volupté #2</span></a></p>
+      </li><li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="ncv-3" aria-label="Voir en grand : Noir, calme et volupté #3">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:918/1140">
+  <picture>
+    <img src="/assets/images/oeuvres/ncv-3-918.webp" srcset="/assets/images/oeuvres/ncv-3-480.webp 480w, /assets/images/oeuvres/ncv-3-918.webp 918w" sizes="(max-width: 760px) 80vw, 26vw" alt="Noir, calme et volupté #3" width="918" height="1140" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>Noir, calme et volupté #3</h3>
+        <p class="o-cartel" data-effet="cartel">28 × 38 cm · peinture sur toile · <span data-prix>400 €</span></p>
+        <p class="o-dispo"><a href="/boutique?oeuvre=ncv-3#mur" class="lien-fleche" data-libelle="Boutique">Voir au mur<span class="visuellement-cache"> : Noir, calme et volupté #3</span></a></p>
+      </li><li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="sepia" aria-label="Voir en grand : Noire, crème et sépia">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1498/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/sepia-1440.webp" srcset="/assets/images/oeuvres/sepia-480.webp 480w, /assets/images/oeuvres/sepia-960.webp 960w, /assets/images/oeuvres/sepia-1440.webp 1440w" sizes="(max-width: 760px) 80vw, 26vw" alt="Noire, crème et sépia" width="1440" height="1923" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>Noire, crème et sépia</h3>
+        <p class="o-cartel" data-effet="cartel">Prix sur demande</p>
+        <p class="o-dispo"><a href="/contact?sujet=acquisition&amp;oeuvre=sepia" class="lien-fleche" data-libelle="Contact">Demander<span class="visuellement-cache"> : Noire, crème et sépia</span></a></p>
+      </li>
+    </ul>
+  </div>
+</section><section class="o-serie" id="beyond-blue" data-serie="beyond-blue">
+  <div class="conteneur o-serie-grille">
+    <header class="o-serie-tete">
+      <p class="o-serie-n">03</p>
+      <h2 data-anime="lignes">BEYOND BLUE</h2>
+      <p>L&#39;outremer en monochrome ; la toile a donné son nom à l&#39;exposition de l&#39;InterContinental Marseille, en 2025.</p>
+    </header>
+    <ul class="o-liste" data-anime="cascade">
+      <li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="beyond-blue" aria-label="Voir en grand : BEYOND BLUE">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:720/925">
+  <picture>
+    <img src="/assets/images/oeuvres/beyond-blue-720.webp" srcset="/assets/images/oeuvres/beyond-blue-480.webp 480w, /assets/images/oeuvres/beyond-blue-720.webp 720w" sizes="(max-width: 760px) 80vw, 26vw" alt="BEYOND BLUE" width="720" height="925" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>BEYOND BLUE</h3>
+        <p class="o-cartel" data-effet="cartel">116 × 89 cm · acrylique sur toile, encadrée, caisse américaine noire · <span data-prix>3 400 €</span></p>
+        <p class="o-dispo"><a href="/boutique?oeuvre=beyond-blue#mur" class="lien-fleche" data-libelle="Boutique">Voir au mur<span class="visuellement-cache"> : BEYOND BLUE</span></a></p>
+      </li><li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="monochrome-bleu" aria-label="Voir en grand : Monochrome bleu">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:2000/1983">
+  <picture>
+    <img src="/assets/images/oeuvres/monochrome-bleu-1440.webp" srcset="/assets/images/oeuvres/monochrome-bleu-480.webp 480w, /assets/images/oeuvres/monochrome-bleu-960.webp 960w, /assets/images/oeuvres/monochrome-bleu-1440.webp 1440w" sizes="(max-width: 760px) 80vw, 26vw" alt="Monochrome bleu" width="1440" height="1428" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>Monochrome bleu</h3>
+        <p class="o-cartel" data-effet="cartel">acrylique sur toile · Prix sur demande</p>
+        <p class="o-dispo"><a href="/contact?sujet=acquisition&amp;oeuvre=monochrome-bleu" class="lien-fleche" data-libelle="Contact">Demander<span class="visuellement-cache"> : Monochrome bleu</span></a></p>
+      </li>
+    </ul>
+  </div>
+</section><section class="o-serie o-serie--b" id="resonances" data-serie="resonances">
+  <div class="conteneur o-serie-grille">
+    <header class="o-serie-tete">
+      <p class="o-serie-n">04</p>
+      <h2 data-anime="lignes">RÉSONANCES</h2>
+      <p>Le contraste du noir et du blanc, un mouvement large et instinctif.</p>
+    </header>
+    <ul class="o-liste" data-anime="cascade">
+      <li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="resonances" aria-label="Voir en grand : RÉSONANCES">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1350/1800">
+  <picture>
+    <img src="/assets/images/oeuvres/resonances-960.webp" srcset="/assets/images/oeuvres/resonances-480.webp 480w, /assets/images/oeuvres/resonances-960.webp 960w" sizes="(max-width: 760px) 80vw, 26vw" alt="RÉSONANCES, toile noir et blanc encadrée" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>RÉSONANCES</h3>
+        <p class="o-cartel" data-effet="cartel">Prix sur demande</p>
+        <p class="o-dispo"><a href="/contact?sujet=acquisition&amp;oeuvre=resonances" class="lien-fleche" data-libelle="Contact">Demander<span class="visuellement-cache"> : RÉSONANCES</span></a></p>
+      </li><li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="resonances-2" aria-label="Voir en grand : Toile issue de « Résonances »">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1514/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/resonances-2-1440.webp" srcset="/assets/images/oeuvres/resonances-2-480.webp 480w, /assets/images/oeuvres/resonances-2-960.webp 960w, /assets/images/oeuvres/resonances-2-1440.webp 1440w" sizes="(max-width: 760px) 80vw, 26vw" alt="Toile issue de « Résonances »" width="1440" height="1902" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>Toile issue de « Résonances »</h3>
+        <p class="o-cartel" data-effet="cartel">Prix sur demande</p>
+        <p class="o-dispo"><a href="/contact?sujet=acquisition&amp;oeuvre=resonances-2" class="lien-fleche" data-libelle="Contact">Demander<span class="visuellement-cache"> : Toile issue de « Résonances »</span></a></p>
+      </li>
+    </ul>
+  </div>
+</section><section class="o-serie" id="femme-peau-bleue" data-serie="femme-peau-bleue">
+  <div class="conteneur o-serie-grille">
+    <header class="o-serie-tete">
+      <p class="o-serie-n">05</p>
+      <h2 data-anime="lignes">UNE FEMME À LA PEAU BLEUE</h2>
+      <p>Des gestes fluides en bleu outremer ; la série présentée à New York, dont « Vortex Bleu ».</p>
+    </header>
+    <ul class="o-liste" data-anime="cascade">
+      <li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="femme-peau-bleue" aria-label="Voir en grand : UNE FEMME À LA PEAU BLEUE">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:2000/1379">
+  <picture>
+    <img src="/assets/images/oeuvres/femme-peau-bleue-1440.webp" srcset="/assets/images/oeuvres/femme-peau-bleue-480.webp 480w, /assets/images/oeuvres/femme-peau-bleue-960.webp 960w, /assets/images/oeuvres/femme-peau-bleue-1440.webp 1440w" sizes="(max-width: 760px) 80vw, 26vw" alt="Tableau contemporain représentant une femme à la peau bleue, en bleu outremer sur fond blanc" width="1440" height="993" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>UNE FEMME À LA PEAU BLEUE</h3>
+        <p class="o-cartel" data-effet="cartel">Prix sur demande</p>
+        <p class="o-dispo"><a href="/contact?sujet=acquisition&amp;oeuvre=femme-peau-bleue" class="lien-fleche" data-libelle="Contact">Demander<span class="visuellement-cache"> : UNE FEMME À LA PEAU BLEUE</span></a></p>
+      </li><li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="vortex-bleu" aria-label="Voir en grand : VORTEX BLEU">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:2000/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/vortex-bleu-1440.webp" srcset="/assets/images/oeuvres/vortex-bleu-480.webp 480w, /assets/images/oeuvres/vortex-bleu-960.webp 960w, /assets/images/oeuvres/vortex-bleu-1440.webp 1440w" sizes="(max-width: 760px) 80vw, 26vw" alt="VORTEX BLEU" width="1440" height="1440" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>VORTEX BLEU</h3>
+        <p class="o-cartel" data-effet="cartel">Prix sur demande</p>
+        <p class="o-dispo"><a href="/contact?sujet=acquisition&amp;oeuvre=vortex-bleu" class="lien-fleche" data-libelle="Contact">Demander<span class="visuellement-cache"> : VORTEX BLEU</span></a></p>
+      </li><li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="femme-2" aria-label="Voir en grand : Fond blanc et bleu outremer">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:2000/1414">
+  <picture>
+    <img src="/assets/images/oeuvres/femme-2-1440.webp" srcset="/assets/images/oeuvres/femme-2-480.webp 480w, /assets/images/oeuvres/femme-2-960.webp 960w, /assets/images/oeuvres/femme-2-1440.webp 1440w" sizes="(max-width: 760px) 80vw, 26vw" alt="Fond blanc et bleu outremer" width="1440" height="1018" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>Fond blanc et bleu outremer</h3>
+        <p class="o-cartel" data-effet="cartel">acrylique sur toile · Prix sur demande</p>
+        <p class="o-dispo"><a href="/contact?sujet=acquisition&amp;oeuvre=femme-2" class="lien-fleche" data-libelle="Contact">Demander<span class="visuellement-cache"> : Fond blanc et bleu outremer</span></a></p>
+      </li>
+    </ul>
+  </div>
+</section><section class="o-serie o-serie--b" id="vibrations" data-serie="vibrations">
+  <div class="conteneur o-serie-grille">
+    <header class="o-serie-tete">
+      <p class="o-serie-n">06</p>
+      <h2 data-anime="lignes">VIBRATIONS</h2>
+      <p>Une toile aux couleurs vives, hors du bleu et du noir.</p>
+    </header>
+    <ul class="o-liste" data-anime="cascade">
+      <li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="vibrations" aria-label="Voir en grand : VIBRATIONS">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1488/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/vibrations-1440.webp" srcset="/assets/images/oeuvres/vibrations-480.webp 480w, /assets/images/oeuvres/vibrations-960.webp 960w, /assets/images/oeuvres/vibrations-1440.webp 1440w" sizes="(max-width: 760px) 80vw, 26vw" alt="VIBRATIONS" width="1440" height="1935" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>VIBRATIONS</h3>
+        <p class="o-cartel" data-effet="cartel">Prix sur demande</p>
+        <p class="o-dispo"><a href="/contact?sujet=acquisition&amp;oeuvre=vibrations" class="lien-fleche" data-libelle="Contact">Demander<span class="visuellement-cache"> : VIBRATIONS</span></a></p>
+      </li>
+    </ul>
+  </div>
+</section><section class="o-serie" id="encres" data-serie="encres">
+  <div class="conteneur o-serie-grille">
+    <header class="o-serie-tete">
+      <p class="o-serie-n">07</p>
+      <h2 data-anime="lignes">Encres de Chine</h2>
+      <p>Trois pièces uniques à l&#39;encre de Chine sur papier fine art.</p>
+    </header>
+    <ul class="o-liste" data-anime="cascade">
+      <li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="encre-1" aria-label="Voir en grand : Encre de Chine Noire #1">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1414/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/encre-1-960.webp" srcset="/assets/images/oeuvres/encre-1-480.webp 480w, /assets/images/oeuvres/encre-1-960.webp 960w" sizes="(max-width: 760px) 80vw, 26vw" alt="Encre de Chine Noire #1" width="960" height="1358" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>Encre de Chine Noire #1</h3>
+        <p class="o-cartel" data-effet="cartel">29,7 × 42 cm · pièce unique peinte sur papier fine art · <span data-prix>360 €</span></p>
+        <p class="o-dispo"><a href="/boutique?oeuvre=encre-1#mur" class="lien-fleche" data-libelle="Boutique">Voir au mur<span class="visuellement-cache"> : Encre de Chine Noire #1</span></a></p>
+      </li><li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="encre-4" aria-label="Voir en grand : Encre de Chine Noire #4">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1414/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/encre-4-960.webp" srcset="/assets/images/oeuvres/encre-4-480.webp 480w, /assets/images/oeuvres/encre-4-960.webp 960w" sizes="(max-width: 760px) 80vw, 26vw" alt="Encre de Chine Noire #4" width="960" height="1358" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>Encre de Chine Noire #4</h3>
+        <p class="o-cartel" data-effet="cartel">29,7 × 42 cm · pièce unique peinte sur papier fine art · <span data-prix>360 €</span></p>
+        <p class="o-dispo"><a href="/boutique?oeuvre=encre-4#mur" class="lien-fleche" data-libelle="Boutique">Voir au mur<span class="visuellement-cache"> : Encre de Chine Noire #4</span></a></p>
+      </li><li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="encre-6" aria-label="Voir en grand : Encre de Chine Noire #6">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1414/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/encre-6-960.webp" srcset="/assets/images/oeuvres/encre-6-480.webp 480w, /assets/images/oeuvres/encre-6-960.webp 960w" sizes="(max-width: 760px) 80vw, 26vw" alt="Encre de Chine Noire #6" width="960" height="1358" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>Encre de Chine Noire #6</h3>
+        <p class="o-cartel" data-effet="cartel">29,7 × 42 cm · pièce unique peinte sur papier fine art · <span data-prix>360 €</span></p>
+        <p class="o-dispo"><a href="/boutique?oeuvre=encre-6#mur" class="lien-fleche" data-libelle="Boutique">Voir au mur<span class="visuellement-cache"> : Encre de Chine Noire #6</span></a></p>
+      </li>
+    </ul>
+  </div>
+</section><section class="o-serie o-serie--b" id="courbes" data-serie="courbes">
+  <div class="conteneur o-serie-grille">
+    <header class="o-serie-tete">
+      <p class="o-serie-n">08</p>
+      <h2 data-anime="lignes">Courbes de l&#39;âme</h2>
+      <p>Des douelles, planches de barriques de vin, revisitées à la main en bleu outremer, en noir ou en blanc, et à l&#39;or.</p>
+    </header>
+    <ul class="o-liste" data-anime="cascade">
+      <li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="courbe-bleue" aria-label="Voir en grand : Courbe de l&#39;âme · Bleue">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1617/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/courbe-bleue-1440.webp" srcset="/assets/images/oeuvres/courbe-bleue-480.webp 480w, /assets/images/oeuvres/courbe-bleue-960.webp 960w, /assets/images/oeuvres/courbe-bleue-1440.webp 1440w" sizes="(max-width: 760px) 80vw, 26vw" alt="Courbe de l&#39;âme bleue, douelle peinte en bleu outremer et or, accrochée au mur" width="1440" height="1781" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>Courbe de l&#39;âme · Bleue</h3>
+        <p class="o-cartel" data-effet="cartel">94 × 10,5 × 6 cm · douelle de barrique peinte à la main · <span data-prix>420 €</span></p>
+        <p class="o-dispo"><a href="/boutique#piece-courbe-bleue" class="lien-fleche" data-libelle="Boutique">Dans la boutique<span class="visuellement-cache"> : Courbe de l&#39;âme · Bleue</span></a></p>
+      </li><li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="courbe-blanche" aria-label="Voir en grand : Courbe de l&#39;âme · Blanche">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1024/1536">
+  <picture>
+    <img src="/assets/images/oeuvres/courbe-blanche-960.webp" srcset="/assets/images/oeuvres/courbe-blanche-480.webp 480w, /assets/images/oeuvres/courbe-blanche-960.webp 960w" sizes="(max-width: 760px) 80vw, 26vw" alt="Courbe de l&#39;âme blanche, douelle peinte en blanc et or, accrochée au mur" width="960" height="1440" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>Courbe de l&#39;âme · Blanche</h3>
+        <p class="o-cartel" data-effet="cartel">94 × 10,5 × 6 cm · douelle de barrique peinte à la main · <span data-prix>420 €</span></p>
+        <p class="o-dispo"><a href="/boutique#piece-courbe-blanche" class="lien-fleche" data-libelle="Boutique">Dans la boutique<span class="visuellement-cache"> : Courbe de l&#39;âme · Blanche</span></a></p>
+      </li><li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="courbe-noire" aria-label="Voir en grand : Courbe de l&#39;âme · Noire">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1512/1801">
+  <picture>
+    <img src="/assets/images/oeuvres/courbe-noire-1440.webp" srcset="/assets/images/oeuvres/courbe-noire-480.webp 480w, /assets/images/oeuvres/courbe-noire-960.webp 960w, /assets/images/oeuvres/courbe-noire-1440.webp 1440w" sizes="(max-width: 760px) 80vw, 26vw" alt="Courbe de l&#39;âme noire, douelle peinte en noir et or, accrochée au mur" width="1440" height="1715" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>Courbe de l&#39;âme · Noire</h3>
+        <p class="o-cartel" data-effet="cartel">94 × 10,5 × 6 cm · douelle de barrique peinte à la main · <span data-prix>420 €</span></p>
+        <p class="o-dispo"><a href="/boutique#piece-courbe-noire" class="lien-fleche" data-libelle="Boutique">Dans la boutique<span class="visuellement-cache"> : Courbe de l&#39;âme · Noire</span></a></p>
+      </li>
+    </ul>
+  </div>
+</section><section class="o-serie" id="objets" data-serie="objets">
+  <div class="conteneur o-serie-grille">
+    <header class="o-serie-tete">
+      <p class="o-serie-n">09</p>
+      <h2 data-anime="lignes">Objets d&#39;art</h2>
+      <p>Un vase ancien revisité en bleu outremer et or.</p>
+    </header>
+    <ul class="o-liste" data-anime="cascade">
+      <li class="o-carte">
+        <button type="button" class="o-ouvrir" data-voir="vase" aria-label="Voir en grand : Objet d&#39;art · vase aux arabesques bleues">
+          <span class="o-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1500/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/vase-1440.webp" srcset="/assets/images/oeuvres/vase-480.webp 480w, /assets/images/oeuvres/vase-960.webp 960w, /assets/images/oeuvres/vase-1440.webp 1440w" sizes="(max-width: 760px) 80vw, 26vw" alt="Vase ancien revisité en bleu outremer et or" width="1440" height="1920" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        </button>
+        <h3>Objet d&#39;art · vase aux arabesques bleues</h3>
+        <p class="o-cartel" data-effet="cartel">vase ancien orné de motifs arabesques bleus · Prix sur demande</p>
+        <p class="o-dispo"><a href="/contact?sujet=acquisition&amp;oeuvre=vase" class="lien-fleche" data-libelle="Contact">Demander<span class="visuellement-cache"> : Objet d&#39;art · vase aux arabesques bleues</span></a></p>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="o-fin" id="acquerir">
+  <div class="conteneur o-fin-carte">
+    <svg class="o-fin-trait" viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true" data-visuel data-fx="trace"><path d="M4 14 C 90 4, 200 22, 396 10" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>
+    <h2 data-anime="lignes">Une toile vous attend peut-être</h2>
+    <p data-anime>Les pièces disponibles sont dans la boutique, avec leur prix. Pour les autres, exposées ou en collection privée, écrivez à l&#39;artiste.</p>
+    <p class="o-fin-actions"><a href="/boutique" class="bouton" data-libelle="Boutique">La boutique</a> <a href="/contact?sujet=acquisition" class="bouton bouton--contour" data-libelle="Contact">Écrire à l&#39;artiste</a></p>
+  </div>
+</section>
+<div class="visionneuse" id="visionneuse" role="dialog" aria-modal="true" aria-label="Visionneuse des œuvres" hidden data-recouvrement>
+  <div class="v-scene">
+    <figure class="v-figure"><div class="v-image" data-loupe-zone><span class="v-loupe" aria-hidden="true"></span></div></figure>
+    <div class="v-texte">
+      <p class="v-serie" data-v-serie></p>
+      <h2 class="v-titre" data-v-titre></h2>
+      <p class="v-cartel" data-v-cartel></p>
+      <p class="v-aide"><span class="aide-souris">Survolez la toile pour la voir de près</span><span class="aide-tactile">Touchez la toile pour la voir de près</span></p>
+      <p class="v-action" data-v-action></p>
+    </div>
+  </div>
+  <button type="button" class="v-btn v-fermer" data-v-fermer>Fermer</button>
+  <button type="button" class="v-btn v-prec" data-v-prec aria-label="Œuvre précédente">←</button>
+  <button type="button" class="v-btn v-suiv" data-v-suiv aria-label="Œuvre suivante">→</button>
+</div>
+<script type="application/json" id="donnees-oeuvres">[{"id":"cosmose-4","titre":"COSMOSE #4","serie":"COSMOSE","dims":"102 × 75 cm","tech":"acrylique sur toile, encadrée, caisse noire","prix":3400,"boutique":true},{"id":"cosmose-5","titre":"COSMOSE #5","serie":"COSMOSE","dims":"102 × 75 cm","tech":"acrylique sur toile, encadrée, caisse noire","prix":3400,"boutique":true},{"id":"cosmose-1","titre":"COSMOSE #1","serie":"COSMOSE","dims":"102 × 73 cm","tech":"acrylique sur toile, encadrée, caisse noire","prix":3400,"boutique":true},{"id":"cosmose-3","titre":"COSMOSE #3","serie":"COSMOSE","dims":"102 × 73 cm","tech":"acrylique sur toile, encadrée, caisse noire","prix":3400,"boutique":true},{"id":"beyond-blue","titre":"BEYOND BLUE","serie":"BEYOND BLUE","dims":"116 × 89 cm","tech":"acrylique sur toile, encadrée, caisse américaine noire","prix":3400,"boutique":true},{"id":"noir-calme-volupte","titre":"NOIR, CALME ET VOLUPTÉ","serie":"NOIR, CALME ET VOLUPTÉ","dims":"116 × 89 cm","tech":"acrylique et mixte sur toile, encadrée","prix":3400,"boutique":true},{"id":"ncv-1","titre":"Noir, calme et volupté #1","serie":"NOIR, CALME ET VOLUPTÉ","dims":"72 × 52 cm","tech":"peinture sur toile","prix":500,"boutique":true},{"id":"ncv-2","titre":"Noir, calme et volupté #2","serie":"NOIR, CALME ET VOLUPTÉ","dims":"72 × 52 cm","tech":"peinture sur toile","prix":500,"boutique":true},{"id":"ncv-3","titre":"Noir, calme et volupté #3","serie":"NOIR, CALME ET VOLUPTÉ","dims":"28 × 38 cm","tech":"peinture sur toile","prix":400,"boutique":true},{"id":"encre-1","titre":"Encre de Chine Noire #1","serie":"Encres de Chine","dims":"29,7 × 42 cm","tech":"pièce unique peinte sur papier fine art","prix":360,"boutique":true},{"id":"encre-4","titre":"Encre de Chine Noire #4","serie":"Encres de Chine","dims":"29,7 × 42 cm","tech":"pièce unique peinte sur papier fine art","prix":360,"boutique":true},{"id":"encre-6","titre":"Encre de Chine Noire #6","serie":"Encres de Chine","dims":"29,7 × 42 cm","tech":"pièce unique peinte sur papier fine art","prix":360,"boutique":true},{"id":"courbe-bleue","titre":"Courbe de l'âme · Bleue","serie":"Courbes de l'âme","dims":"94 × 10,5 × 6 cm","tech":"douelle de barrique peinte à la main","prix":420,"boutique":true},{"id":"courbe-blanche","titre":"Courbe de l'âme · Blanche","serie":"Courbes de l'âme","dims":"94 × 10,5 × 6 cm","tech":"douelle de barrique peinte à la main","prix":420,"boutique":true},{"id":"courbe-noire","titre":"Courbe de l'âme · Noire","serie":"Courbes de l'âme","dims":"94 × 10,5 × 6 cm","tech":"douelle de barrique peinte à la main","prix":420,"boutique":true},{"id":"resonances","titre":"RÉSONANCES","serie":"RÉSONANCES","dims":null,"tech":null,"prix":null,"boutique":false},{"id":"femme-peau-bleue","titre":"UNE FEMME À LA PEAU BLEUE","serie":"UNE FEMME À LA PEAU BLEUE","dims":null,"tech":null,"prix":null,"boutique":false},{"id":"vibrations","titre":"VIBRATIONS","serie":"VIBRATIONS","dims":null,"tech":null,"prix":null,"boutique":false},{"id":"vase","titre":"Objet d'art · vase aux arabesques bleues","serie":"Objets d'art","dims":null,"tech":"vase ancien orné de motifs arabesques bleus","prix":null,"boutique":false},{"id":"vortex-bleu","titre":"VORTEX BLEU","serie":"UNE FEMME À LA PEAU BLEUE","dims":null,"tech":null,"prix":null,"boutique":false},{"id":"femme-2","titre":"Fond blanc et bleu outremer","serie":"UNE FEMME À LA PEAU BLEUE","dims":null,"tech":"acrylique sur toile","prix":null,"boutique":false},{"id":"resonances-2","titre":"Toile issue de « Résonances »","serie":"RÉSONANCES","dims":null,"tech":null,"prix":null,"boutique":false},{"id":"monochrome-bleu","titre":"Monochrome bleu","serie":"BEYOND BLUE","dims":null,"tech":"acrylique sur toile","prix":null,"boutique":false},{"id":"sepia","titre":"Noire, crème et sépia","serie":"NOIR, CALME ET VOLUPTÉ","dims":null,"tech":null,"prix":null,"boutique":false}]</script>
+</main>
+<footer class="pied fond-encre" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-nom">Géraldine Auret</p>
+      <p>Atelier à Montpellier<br><a href="mailto:contact@auret.fr">contact@auret.fr</a></p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/oeuvres" data-libelle="Œuvres" aria-current="page">Œuvres</a></li><li><a href="/boutique" data-libelle="Boutique">Boutique</a></li><li><a href="/artiste" data-libelle="L&#39;artiste">L&#39;artiste</a></li><li><a href="/actualites" data-libelle="Actualités">Actualités</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre l&#39;atelier</p>
+      <ul><li><a href="https://www.instagram.com/geraldineauret" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://fr-fr.facebook.com/geraldine.auret" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://fr.linkedin.com/in/g%C3%A9raldine-auret-5b2b75120" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité · Conditions générales de vente : à compléter</p><p>Maquette : formulaires et panier simulés, rien n&#39;est envoyé ni payé.</p><p>© Géraldine Auret</p></div>
+</footer>
+<div data-barre-fixe>
+  <a href="/boutique" class="bouton bouton--contour" data-libelle="Boutique">Boutique</a>
+  <a class="bouton" href="/contact?sujet=acquisition" data-libelle="Contact">Écrire</a>
+</div>
+</body>
+</html>

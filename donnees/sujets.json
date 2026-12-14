@@ -1,0 +1,17 @@
+{
+ "acquisition": {
+  "fr": "Acquérir une œuvre"
+ },
+ "exposition": {
+  "fr": "Exposer ses toiles"
+ },
+ "collaboration": {
+  "fr": "Collaborer, art en entreprise"
+ },
+ "presse": {
+  "fr": "Presse"
+ },
+ "autre": {
+  "fr": "Autre"
+ }
+}

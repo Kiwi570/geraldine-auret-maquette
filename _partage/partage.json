@@ -1,0 +1,215 @@
+{
+  "avertissements": [],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "oeuvres/cosmose-1-1440.webp",
+      "poids": 50862,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 575,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "actualites",
+      "langue": "fr",
+      "fichier": "assets/partage/actualites-fr.jpg",
+      "gabarit": "droite",
+      "image": "oeuvres/femme-peau-bleue-1440.webp",
+      "poids": 65062,
+      "sujet": {
+        "x": 600,
+        "y": 143,
+        "l": 600,
+        "h": 487
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "artiste",
+      "langue": "fr",
+      "fichier": "assets/partage/artiste-fr.jpg",
+      "gabarit": "droite",
+      "image": "artiste/atelier-1199.webp",
+      "poids": 49957,
+      "sujet": {
+        "x": 600,
+        "y": 36,
+        "l": 600,
+        "h": 531
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "boutique",
+      "langue": "fr",
+      "fichier": "assets/partage/boutique-fr.jpg",
+      "gabarit": "droite",
+      "image": "oeuvres/cosmose-5-721.webp",
+      "poids": 96330,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 574,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "contact",
+      "langue": "fr",
+      "fichier": "assets/partage/contact-fr.jpg",
+      "gabarit": "droite",
+      "image": "artiste/portrait-pierre-1333.webp",
+      "poids": 60758,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "oeuvres",
+      "langue": "fr",
+      "fichier": "assets/partage/oeuvres-fr.jpg",
+      "gabarit": "droite",
+      "image": "oeuvres/resonances-960.webp",
+      "poids": 83268,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

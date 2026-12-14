@@ -1,0 +1,18 @@
+{
+  "nom": "Le trait d'outremer",
+  "client": "Géraldine Auret",
+  "ambiance": "calm, luminous, contemplative",
+  "palette": "cool off-white, pale blue-grey and deep ink black, with a single touch of ultramarine blue",
+  "lumiere": "soft even northern daylight",
+  "matieres": "smooth cool off-white plaster",
+  "saison": "a clear winter day",
+  "lieu": "a quiet, bare contemporary room",
+  "sujet": "pure ultramarine blue pigment",
+  "lieux_reels": ["Montpellier", "Lille", "Mougins", "Marseille", "New York", "Elne", "Cannes", "Toulouse", "Tourtour", "Aix-en-Provence", "Zénith", "InterContinental", "Hôtel-Dieu", "Maison de l'Occitanie", "Sol Payré", "Vincent Bonduelle", "Art de Claire", "Fine Art Invest", "Atlantique"],
+  "lieu_du_client": ["atelier", "studio"],
+  "palette_site": {"fond": "#F1F3F7", "fond2": "#0E1016", "accent": "#2B3BD1", "texte": "#12141B"},
+  "polices": {"titres": "Jost", "texte": "Albert Sans"},
+  "titres": "capitales",
+  "plan": "parcours-horizontal",
+  "moment": {"nom": "Le trait d'outremer", "famille": "trajet", "forme": "defilement", "place": "milieu"}
+}

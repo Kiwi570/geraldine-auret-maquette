@@ -1,0 +1,115 @@
+[
+ {
+  "id": "montpellier",
+  "ville": "Montpellier",
+  "km": 0,
+  "lon": 3.877,
+  "lat": 43.611,
+  "lieu": "L'atelier",
+  "titre": {
+   "fr": "Là où tout part"
+  },
+  "texte": {
+   "fr": "Toutes les pièces de la boutique sont créées ici, signées, avec leur certificat d'authenticité. À Montpellier, elle expose aussi à Solid'Art, au Zénith (19 au 21 septembre 2025, 90 artistes), puis au stand C4 en 2026."
+  },
+  "oeuvre": null,
+  "cartel": {
+   "fr": "L'atelier de Montpellier"
+  },
+  "photo": "photos/atelier",
+  "photoAlt": "Géraldine Auret à l'atelier"
+ },
+ {
+  "id": "elne",
+  "ville": "Elne",
+  "km": 134,
+  "lon": 2.971,
+  "lat": 42.6,
+  "lieu": "Domaine Sol Payré",
+  "titre": {
+   "fr": "« Au cœur des caves »"
+  },
+  "texte": {
+   "fr": "Du 29 avril au 7 mai, la série « Noir, calme et volupté » descend dans les caves du domaine."
+  },
+  "oeuvre": "noir-calme-volupte",
+  "cartel": {
+   "fr": "NOIR, CALME ET VOLUPTÉ · 116 × 89 cm · acrylique et mixte sur toile"
+  }
+ },
+ {
+  "id": "marseille",
+  "ville": "Marseille",
+  "km": 125,
+  "lon": 5.37,
+  "lat": 43.297,
+  "lieu": "InterContinental Marseille Hôtel-Dieu",
+  "titre": {
+   "fr": "« Beyond Blue »"
+  },
+  "texte": {
+   "fr": "Exposition du 3 juillet au 30 août 2025. Et au 36, rue de la République, chez Fine Art Invest, sa toile « Silence » reste accrochée."
+  },
+  "oeuvre": null,
+  "cartel": {
+   "fr": "Dans le hall de l'InterContinental"
+  },
+  "photo": "photos/intercontinental",
+  "photoAlt": "Géraldine Auret devant ses toiles bleues dans le hall de l'InterContinental Marseille"
+ },
+ {
+  "id": "mougins",
+  "ville": "Mougins",
+  "km": 251,
+  "lon": 6.995,
+  "lat": 43.6,
+  "lieu": "Art de Claire Galerie",
+  "titre": {
+   "fr": "Le geste, l'outremer, le mouvement"
+  },
+  "texte": {
+   "fr": "La galerie présente une sélection de ses toiles autour de ses trois sujets."
+  },
+  "oeuvre": null,
+  "photo": "photos/art-de-claire",
+  "photoAlt": "Ses toiles bleues et noires accrochées chez Art de Claire Galerie",
+  "cartel": {
+   "fr": "Chez Art de Claire Galerie"
+  }
+ },
+ {
+  "id": "lille",
+  "ville": "Lille",
+  "km": 783,
+  "lon": 3.057,
+  "lat": 50.629,
+  "lieu": "Galerie Vincent Bonduelle",
+  "titre": {
+   "fr": "« Volutes oniriques »"
+  },
+  "texte": {
+   "fr": "Exposition personnelle du 19 juin au 4 juillet 2026."
+  },
+  "oeuvre": null
+ },
+ {
+  "id": "new-york",
+  "ville": "New York",
+  "km": 6181,
+  "lon": -74.006,
+  "lat": 40.713,
+  "lieu": "Maison de l'Occitanie",
+  "titre": {
+   "fr": "Première femme artiste exposée seule"
+  },
+  "texte": {
+   "fr": "Exposition personnelle du 15 mai au 15 juin 2024. La série « Une femme à la peau bleue » traverse l'Atlantique."
+  },
+  "oeuvre": null,
+  "cartel": {
+   "fr": "L'exposition à la Maison de l'Occitanie"
+  },
+  "photo": "photos/new-york",
+  "photoAlt": "Vue de l'exposition à la Maison de l'Occitanie, New York"
+ }
+]

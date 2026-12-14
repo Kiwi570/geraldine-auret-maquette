@@ -1,0 +1,499 @@
+[
+ {
+  "source": "recu/site/cosmose-4.jpg",
+  "nom": "oeuvres/cosmose-4",
+  "role": "galerie",
+  "ratio": "827:1125",
+  "largeurs": [
+   480,
+   827
+  ],
+  "mobile": false,
+  "alt": "COSMOSE #4",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/cosmose-5.jpg",
+  "nom": "oeuvres/cosmose-5",
+  "role": "galerie",
+  "ratio": "721:1039",
+  "largeurs": [
+   480,
+   721
+  ],
+  "mobile": false,
+  "alt": "COSMOSE #5",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/cosmose-1.png",
+  "nom": "oeuvres/cosmose-1",
+  "role": "galerie",
+  "ratio": "1458:2000",
+  "largeurs": [
+   480,
+   960,
+   1440
+  ],
+  "mobile": false,
+  "alt": "COSMOSE #1",
+  "beaute": 5
+ },
+ {
+  "source": "recu/site/cosmose-3-acrylique-toile.png",
+  "nom": "oeuvres/cosmose-3",
+  "role": "galerie",
+  "ratio": "1500:2000",
+  "largeurs": [
+   480,
+   960,
+   1440
+  ],
+  "mobile": false,
+  "alt": "COSMOSE #3",
+  "beaute": 5
+ },
+ {
+  "source": "recu/site/beyond-blue.jpg",
+  "nom": "oeuvres/beyond-blue",
+  "role": "galerie",
+  "ratio": "720:925",
+  "largeurs": [
+   480,
+   720
+  ],
+  "mobile": false,
+  "alt": "BEYOND BLUE",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/noir-calme-volupte-acrylique.png",
+  "nom": "oeuvres/noir-calme-volupte",
+  "role": "galerie",
+  "ratio": "1389:2000",
+  "largeurs": [
+   480,
+   960
+  ],
+  "mobile": false,
+  "alt": "NOIR, CALME ET VOLUPTÉ",
+  "beaute": 5
+ },
+ {
+  "source": "recu/site/tableau-peint-toile-72x52cm-2-net.png",
+  "nom": "oeuvres/ncv-1",
+  "role": "galerie",
+  "ratio": "793:1181",
+  "largeurs": [
+   480,
+   793
+  ],
+  "mobile": false,
+  "alt": "Noir, calme et volupté #1",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/tableau-peint-toile-72x52cm-net.png",
+  "nom": "oeuvres/ncv-2",
+  "role": "galerie",
+  "ratio": "886:1233",
+  "largeurs": [
+   480,
+   886
+  ],
+  "mobile": false,
+  "alt": "Noir, calme et volupté #2",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/tableau-peint-toile-28x38cm-net.png",
+  "nom": "oeuvres/ncv-3",
+  "role": "galerie",
+  "ratio": "918:1140",
+  "largeurs": [
+   480,
+   918
+  ],
+  "mobile": false,
+  "alt": "Noir, calme et volupté #3",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/tableau-peint-papier-fineart-8.jpg",
+  "nom": "oeuvres/encre-1",
+  "role": "galerie",
+  "ratio": "1414:2000",
+  "largeurs": [
+   480,
+   960
+  ],
+  "mobile": false,
+  "alt": "Encre de Chine Noire #1",
+  "beaute": 5
+ },
+ {
+  "source": "recu/site/tableau-peint-papier-fineart-10.jpg",
+  "nom": "oeuvres/encre-4",
+  "role": "galerie",
+  "ratio": "1414:2000",
+  "largeurs": [
+   480,
+   960
+  ],
+  "mobile": false,
+  "alt": "Encre de Chine Noire #4",
+  "beaute": 5
+ },
+ {
+  "source": "recu/site/tableau-peint-papier-fineart-9.jpg",
+  "nom": "oeuvres/encre-6",
+  "role": "galerie",
+  "ratio": "1414:2000",
+  "largeurs": [
+   480,
+   960
+  ],
+  "mobile": false,
+  "alt": "Encre de Chine Noire #6",
+  "beaute": 5
+ },
+ {
+  "source": "recu/site/piece-bois-peinte-main-3.jpg",
+  "nom": "oeuvres/courbe-bleue",
+  "role": "galerie",
+  "ratio": "1617:2000",
+  "largeurs": [
+   480,
+   960,
+   1440
+  ],
+  "mobile": false,
+  "alt": "Courbe de l'âme bleue, douelle peinte en bleu outremer et or, accrochée au mur",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/piece-bois-peinte-main-5.png",
+  "nom": "oeuvres/courbe-blanche",
+  "role": "galerie",
+  "ratio": "1024:1536",
+  "largeurs": [
+   480,
+   960
+  ],
+  "mobile": false,
+  "alt": "Courbe de l'âme blanche, douelle peinte en blanc et or, accrochée au mur",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/piece-bois-peinte-main-4.png",
+  "nom": "oeuvres/courbe-noire",
+  "role": "galerie",
+  "ratio": "1512:1801",
+  "largeurs": [
+   480,
+   960,
+   1440
+  ],
+  "mobile": false,
+  "alt": "Courbe de l'âme noire, douelle peinte en noir et or, accrochée au mur",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/resonances-3.jpg",
+  "nom": "oeuvres/resonances",
+  "role": "galerie",
+  "ratio": "1350:1800",
+  "largeurs": [
+   480,
+   960
+  ],
+  "mobile": false,
+  "alt": "RÉSONANCES, toile noir et blanc encadrée",
+  "beaute": 5
+ },
+ {
+  "source": "recu/site/tableau-contemporain-representant-femme.jpg",
+  "nom": "oeuvres/femme-peau-bleue",
+  "role": "galerie",
+  "ratio": "2000:1379",
+  "largeurs": [
+   480,
+   960,
+   1440
+  ],
+  "mobile": false,
+  "alt": "Tableau contemporain représentant une femme à la peau bleue, en bleu outremer sur fond blanc",
+  "beaute": 5
+ },
+ {
+  "source": "recu/site/vibrations.png",
+  "nom": "oeuvres/vibrations",
+  "role": "galerie",
+  "ratio": "1488:2000",
+  "largeurs": [
+   480,
+   960,
+   1440
+  ],
+  "mobile": false,
+  "alt": "VIBRATIONS",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/unique-creation-antique-vase.png",
+  "nom": "oeuvres/vase",
+  "role": "galerie",
+  "ratio": "1500:2000",
+  "largeurs": [
+   480,
+   960,
+   1440
+  ],
+  "mobile": false,
+  "alt": "Vase ancien revisité en bleu outremer et or",
+  "beaute": 5
+ },
+ {
+  "source": "recu/site/vortex-bleu.jpg",
+  "nom": "oeuvres/vortex-bleu",
+  "role": "galerie",
+  "ratio": "2000:2000",
+  "largeurs": [
+   480,
+   960,
+   1440
+  ],
+  "mobile": false,
+  "alt": "VORTEX BLEU",
+  "beaute": 5
+ },
+ {
+  "source": "recu/site/toile-fond-blanc-acrylique.png",
+  "nom": "oeuvres/femme-2",
+  "role": "galerie",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   960,
+   1440
+  ],
+  "mobile": false,
+  "alt": "Fond blanc et bleu outremer",
+  "beaute": 5
+ },
+ {
+  "source": "recu/site/toile-issue-resonances-construite.png",
+  "nom": "oeuvres/resonances-2",
+  "role": "galerie",
+  "ratio": "1514:2000",
+  "largeurs": [
+   480,
+   960,
+   1440
+  ],
+  "mobile": false,
+  "alt": "Toile issue de « Résonances »",
+  "beaute": 5
+ },
+ {
+  "source": "recu/site/monochrome-bleu-acrylique-toile.png",
+  "nom": "oeuvres/monochrome-bleu",
+  "role": "galerie",
+  "ratio": "2000:1983",
+  "largeurs": [
+   480,
+   960,
+   1440
+  ],
+  "mobile": false,
+  "alt": "Monochrome bleu",
+  "beaute": 5
+ },
+ {
+  "source": "recu/site/toile-artistique-noire-creme.png",
+  "nom": "oeuvres/sepia",
+  "role": "galerie",
+  "ratio": "1498:2000",
+  "largeurs": [
+   480,
+   960,
+   1440
+  ],
+  "mobile": false,
+  "alt": "Noire, crème et sépia",
+  "beaute": 5
+ },
+ {
+  "source": "recu/site/logo.svg",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Géraldine Auret"
+ },
+ {
+  "source": "recu/site/geraldine-auret-atelier-2.jpg",
+  "nom": "artiste/portrait",
+  "role": "portrait",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1066
+  ],
+  "mobile": false,
+  "alt": "Géraldine Auret dans son atelier, entourée de pinceaux et de toiles",
+  "beaute": 5
+ },
+ {
+  "source": "recu/site/geraldine-auret-atelier.jpg",
+  "nom": "artiste/atelier",
+  "role": "portrait",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960,
+   1199
+  ],
+  "mobile": "4:5",
+  "alt": "Géraldine Auret assise au sol de l'atelier, devant une toile",
+  "beaute": 5,
+  "page": "artiste"
+ },
+ {
+  "source": "recu/site/geraldine-auret-2.jpg",
+  "nom": "artiste/portrait-pierre",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1000,
+   1333
+  ],
+  "mobile": false,
+  "alt": "Portrait en noir et blanc de Géraldine Auret devant un mur de pierre",
+  "beaute": 5,
+  "page": "contact"
+ },
+ {
+  "source": "recu/site/quand-atelier-devient-nature-4.png",
+  "nom": "photos/geste",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "mobile": false,
+  "alt": "Une main couverte de bleu outremer devant les vignes",
+  "beaute": 5
+ },
+ {
+  "source": "recu/site/tableau-intercontinental.png",
+  "nom": "photos/intercontinental",
+  "role": "vignette",
+  "ratio": "3:4",
+  "largeurs": [
+   320,
+   640,
+   960
+  ],
+  "mobile": false,
+  "alt": "Géraldine Auret devant ses toiles bleues dans le hall de l'InterContinental Marseille",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/exposition-chez-art-claire-5.jpg",
+  "nom": "photos/art-de-claire",
+  "role": "vignette",
+  "ratio": "4:3",
+  "largeurs": [
+   320,
+   640,
+   960
+  ],
+  "mobile": false,
+  "alt": "Ses toiles bleues et noires accrochées chez Art de Claire Galerie",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/vue-exposition-geraldine-auret.png",
+  "nom": "photos/new-york",
+  "role": "vignette",
+  "ratio": "3:4",
+  "largeurs": [
+   320,
+   640,
+   960
+  ],
+  "mobile": false,
+  "alt": "Vue de l'exposition à la Maison de l'Occitanie, New York",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/geraldine-auret-atelier.jpg",
+  "nom": "photos/atelier",
+  "role": "vignette",
+  "ratio": "4:3",
+  "largeurs": [
+   320,
+   640,
+   960
+  ],
+  "mobile": false,
+  "alt": "Géraldine Auret à l'atelier",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/mur-ouverture.jpg",
+  "source_mobile": "recu/grok/mur-ouverture-portrait.jpg",
+  "nom": "grok/mur-ouverture",
+  "role": "ouverture",
+  "page": "accueil",
+  "emplacement": "Accueil · ouverture : le mur sur lequel la vraie toile est accrochée par le code",
+  "priorite": "indispensable",
+  "gabarit": "ouverture",
+  "alt": "",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/pigment-outremer.jpg",
+  "nom": "grok/pigment-outremer",
+  "role": "section-fond",
+  "page": "accueil",
+  "emplacement": "Accueil · la citation du souffle, image à côté du texte",
+  "priorite": "indispensable",
+  "consigne_scene": "A small soft heap of pure ultramarine blue pigment powder resting on a sheet of thick white cotton paper, seen from directly above, a few loose grains scattered around it, a lot of empty white paper around",
+  "alt": "Pigment bleu outremer en poudre sur une feuille de papier",
+  "mobile": "4:5",
+  "zone_texte": "droite",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/papiers.jpg",
+  "nom": "grok/papiers",
+  "role": "section-fond",
+  "page": "boutique",
+  "emplacement": "Boutique · garanties : signée, certificat d'authenticité, livraison soignée",
+  "priorite": "conseillée",
+  "alt": "Feuilles de papier de coton aux bords frangés",
+  "mobile": "4:5",
+  "zone_texte": "gauche",
+  "consigne_scene": "Extreme close-up, seen from directly above, of several sheets of thick white cotton fine-art paper laid loosely on top of each other, torn deckled edges, visible fibres, soft daylight grazing the surface, calm and abstract, nothing drawn or written on the paper",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/cadre-vide.jpg",
+  "nom": "grok/cadre-vide",
+  "role": "404",
+  "page": "404",
+  "emplacement": "Page introuvable · image de tête",
+  "priorite": "indispensable",
+  "gabarit": "404",
+  "alt": "Un cadre vide posé contre un mur nu",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "beaute": 4
+ }
+]

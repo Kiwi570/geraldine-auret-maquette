@@ -1,0 +1,20 @@
+{
+  "nom": "Géraldine Auret",
+  "adresse": "https://geraldine-auret-maquette.vercel.app",
+  "siteActuel": "www.geraldine-auret.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "oeuvres", "boutique", "artiste", "actualites", "contact"],
+  "actionEntete": { "page": "contact", "params": "sujet=acquisition" },
+  "couleurs": { "fond": "#F1F3F7", "texte": "#12141B", "voile": "#0E1016", "ouverture": "#0E1016", "menu": "#0E1016", "theme": "#F1F3F7" },
+  "formeVoile": "vague",
+  "contact": { "email": "contact@auret.fr", "ville": "Montpellier" },
+  "reseaux": [
+    { "nom": "Instagram", "url": "https://www.instagram.com/geraldineauret" },
+    { "nom": "Facebook", "url": "https://fr-fr.facebook.com/geraldine.auret" },
+    { "nom": "LinkedIn", "url": "https://fr.linkedin.com/in/g%C3%A9raldine-auret-5b2b75120" }
+  ],
+  "polices": ["/assets/fonts/jost.woff2", "/assets/fonts/albert-sans.woff2"],
+  "imagePartage": "oeuvres/cosmose-1-1440.webp",
+  "curseur": false
+}

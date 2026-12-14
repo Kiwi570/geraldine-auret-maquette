@@ -1,0 +1,10 @@
+{
+  "persos": ["Lille", "Mougins", "Marseille", "New York", "Elne", "Montpellier", "Cannes", "Toulouse"],
+  "salons": [
+    { "nom": "Solid'Art", "ville": "Montpellier" },
+    { "nom": "Galerie Grande", "ville": "Tourtour" },
+    { "nom": "SM'Art", "ville": "Aix-en-Provence" },
+    { "nom": "ART3F", "ville": "Marseille" },
+    { "nom": "Mortiès Art Show", "ville": "Montpellier" }
+  ]
+}

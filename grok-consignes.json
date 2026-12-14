@@ -1,0 +1,99 @@
+{
+  "client": "Géraldine Auret",
+  "activite": "culture",
+  "direction": "Le trait d'outremer",
+  "date": "2026-12-14T14:49:32.140Z",
+  "images": [
+    {
+      "nom": "grok/mur-ouverture",
+      "fichier": "mur-ouverture.jpg",
+      "page": "accueil",
+      "emplacement": "Accueil · ouverture : le mur sur lequel la vraie toile est accrochée par le code (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A large empty gallery wall in smooth cool off-white plaster, perfectly frontal straight-on view, camera at eye level and parallel to the wall, no perspective distortion, soft even daylight, nothing on the wall. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, calm, luminous, contemplative mood, palette of cool off-white, pale blue-grey and deep ink black, with a single touch of ultramarine blue, soft even northern daylight, tactile smooth cool off-white plaster, set in a quiet, bare contemporary room on a clear winter day, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/mur-ouverture",
+      "fichier": "mur-ouverture-portrait.jpg",
+      "page": "accueil",
+      "emplacement": "Accueil · ouverture : le mur sur lequel la vraie toile est accrochée par le code (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A large empty gallery wall in smooth cool off-white plaster, perfectly frontal straight-on view, camera at eye level and parallel to the wall, no perspective distortion, soft even daylight, nothing on the wall. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, calm, luminous, contemplative mood, palette of cool off-white, pale blue-grey and deep ink black, with a single touch of ultramarine blue, soft even northern daylight, tactile smooth cool off-white plaster, set in a quiet, bare contemporary room on a clear winter day, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/pigment-outremer",
+      "fichier": "pigment-outremer.jpg",
+      "page": "accueil",
+      "emplacement": "Accueil · la citation du souffle, image à côté du texte",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "A small soft heap of pure ultramarine blue pigment powder resting on a sheet of thick white cotton paper, seen from directly above, a few loose grains scattered around it, a lot of empty white paper around. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, calm empty area in the right third of the frame for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, calm, luminous, contemplative mood, palette of cool off-white, pale blue-grey and deep ink black, with a single touch of ultramarine blue, soft even northern daylight, tactile smooth cool off-white plaster, set in a quiet, bare contemporary room on a clear winter day, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/pinceaux",
+      "fichier": "pinceaux.jpg",
+      "page": "l-artiste",
+      "emplacement": "L'artiste · la démarche : le geste",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Three wide flat brushes with worn bristles, cleaned, lying side by side on a bare pale wooden plank, dried traces of ultramarine blue and black in the ferrules, no tools held by anyone. Landscape composition, aspect ratio 3:2. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, calm, luminous, contemplative mood, palette of cool off-white, pale blue-grey and deep ink black, with a single touch of ultramarine blue, soft even northern daylight, tactile smooth cool off-white plaster, set in a quiet, bare contemporary room on a clear winter day, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/papiers",
+      "fichier": "papiers.jpg",
+      "page": "boutique",
+      "emplacement": "Boutique · garanties : signée, certificat d'authenticité, livraison soignée",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Extreme close-up, seen from directly above, of several sheets of thick white cotton fine-art paper laid loosely on top of each other, torn deckled edges, visible fibres, soft daylight grazing the surface, calm and abstract, nothing drawn or written on the paper. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, calm, luminous, contemplative mood, palette of cool off-white, pale blue-grey and deep ink black, with a single touch of ultramarine blue, soft even northern daylight, tactile smooth cool off-white plaster, set in a quiet, bare contemporary room on a clear winter day, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/lumiere-mur",
+      "fichier": "lumiere-mur.jpg",
+      "page": "contact",
+      "emplacement": "Contact · ouverture, à côté du formulaire",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "A single diagonal beam of soft winter daylight falling across a bare cool off-white plaster wall, fine dust floating in the light, the rest of the wall in gentle shade, nothing on the wall. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, calm, luminous, contemplative mood, palette of cool off-white, pale blue-grey and deep ink black, with a single touch of ultramarine blue, soft even northern daylight, tactile smooth cool off-white plaster, set in a quiet, bare contemporary room on a clear winter day, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/cadre-vide",
+      "fichier": "cadre-vide.jpg",
+      "page": "404",
+      "emplacement": "Page introuvable · image de tête",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "An empty picture frame leaning against a bare wall on a wooden floor, soft side light, a gentle touch of humour, nothing inside the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, calm, luminous, contemplative mood, palette of cool off-white, pale blue-grey and deep ink black, with a single touch of ultramarine blue, soft even northern daylight, tactile smooth cool off-white plaster, set in a quiet, bare contemporary room on a clear winter day, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

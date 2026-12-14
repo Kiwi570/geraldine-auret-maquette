@@ -1,0 +1,11 @@
+… fichiers
+  fait en 0 s
+… mesures
+  26/55
+  43/55
+  fait en 85 s
+… mesures:balayage
+  fait en 24 s
+
+Échecs : 0 · À regarder : 14 · Non lancé : 0
+Rapport : /home/claude/geraldine-auret-maquette/_audit/rapport/rapport.md (passe 20261214-193714-standard-cible-partiel)
