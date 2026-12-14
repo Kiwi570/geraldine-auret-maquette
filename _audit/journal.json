@@ -74,7 +74,7 @@
           "etape": "livraison",
           "budget": 5,
           "debut": "2026-12-14T19:41:17+01:00",
-          "fin": "",
+          "fin": "2026-12-14T19:41:49+01:00",
           "horloge": true
         },
         {
@@ -103,6 +103,13 @@
           "budget": 0,
           "debut": "2026-12-14T18:52:48+01:00",
           "fin": "2026-12-14T19:41:17+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "audit complet (validation)",
+          "budget": 0,
+          "debut": "2026-12-14T19:51:40+01:00",
+          "fin": "",
           "horloge": true
         }
       ],
@@ -133,8 +140,8 @@
       "audit": {
         "niveau": "",
         "echecsPremierPassage": 13,
-        "passes": 5,
-        "minutesDePasses": 38,
+        "passes": 6,
+        "minutesDePasses": 64,
         "relances": 0,
         "corrections": [],
         "passesNotees": [
@@ -213,6 +220,21 @@
             "aRegarder": 14,
             "statut": "complet",
             "parControle": {}
+          },
+          {
+            "id": "20261214-195141-complet",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-14T19:51:41+01:00",
+            "fin": "2026-12-14T20:18:02+01:00",
+            "minutes": 26.4,
+            "echecs": 1,
+            "aRegarder": 21,
+            "statut": "échecs",
+            "parControle": {
+              "lien profond": 1
+            }
           }
         ],
         "premierPassage": {
@@ -226,6 +248,71 @@
             "section sans effet au défilement": 2
           }
         }
+      },
+      "effetsRetires": [],
+      "notes": ""
+    },
+    {
+      "version": 2,
+      "skill": "v11.2.4",
+      "perimetre": [],
+      "etapes": [
+        {
+          "etape": "livraison",
+          "budget": 0,
+          "debut": "2026-12-14T20:34:15+01:00",
+          "fin": "",
+          "horloge": true
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 0,
+      "modules": [],
+      "moment": {
+        "famille": "",
+        "phrase": "",
+        "forme": "",
+        "avance": "",
+        "minutes": 0
+      },
+      "wouhaou": null,
+      "audit": {
+        "niveau": "",
+        "echecsPremierPassage": null,
+        "passes": 2,
+        "minutesDePasses": 11,
+        "relances": 0,
+        "corrections": [],
+        "passesNotees": [
+          {
+            "id": "20261214-202146-complet-partiel",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "fichiers,parcours",
+            "debut": "2026-12-14T20:21:46+01:00",
+            "fin": "2026-12-14T20:27:23+01:00",
+            "minutes": 5.6,
+            "echecs": 1,
+            "aRegarder": 4,
+            "statut": "échecs",
+            "parControle": {
+              "lien profond": 1
+            }
+          },
+          {
+            "id": "20261214-202758-complet-partiel",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "fichiers,parcours",
+            "debut": "2026-12-14T20:27:58+01:00",
+            "fin": "2026-12-14T20:33:30+01:00",
+            "minutes": 5.5,
+            "echecs": 0,
+            "aRegarder": 4,
+            "statut": "complet",
+            "parControle": {}
+          }
+        ]
       },
       "effetsRetires": [],
       "notes": ""

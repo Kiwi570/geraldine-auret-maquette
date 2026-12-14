@@ -1,16 +1,16 @@
 {
- "id": "20261214-193714-standard-cible-partiel",
- "date": "2026-12-14T18:39:04.787Z",
- "date_locale": "2026-12-14T19:39:04+01:00",
- "niveau": "standard",
- "pages": "/oeuvres,/boutique,/actualites,/contact,/404",
+ "id": "20261214-202758-complet-partiel",
+ "date": "2026-12-14T19:33:30.637Z",
+ "date_locale": "2026-12-14T20:33:30+01:00",
+ "niveau": "complet",
+ "pages": "toutes",
  "etapes": [
   "fichiers",
-  "mesures"
+  "parcours"
  ],
- "version": "1",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 14,
+ "aRegarder": 4,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"

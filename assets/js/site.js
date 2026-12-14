@@ -1,7 +1,7 @@
 /* Géraldine Auret · effets propres au projet. Le socle gère l'ouverture, les transitions, l'en-tête, le menu, les boucles,
    les mesures et la bibliothèque d'effets. Chaque effet propre porte data-effet="nom-du-plan". */
-import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=1';
-import { initPages } from './pages.js?v=1';
+import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=2';
+import { initPages } from './pages.js?v=2';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;

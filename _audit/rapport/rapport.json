@@ -23,247 +23,22 @@
     },
     {
       "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/actualites",
-      "taille": "390×844",
-      "mode": "normal",
-      "selecteur": "section#debut « ACTUALITÉS Où voir les toiles en ce moment, et ce  »",
+      "controle": "journal du projet",
+      "detail": "version 2 : aucune étape notée",
+      "etape": "fichiers",
       "lieux": [
-        "390×844 normal",
-        "320×568 normal",
-        "768×1024 normal",
-        "390×844 sansJs",
-        "1366×768 normal",
-        "1920×1080 normal",
-        "1366×768 sansJs",
-        "390×844 sansWebgl",
-        "320×568 sansJs",
-        "1366×768 sansWebgl"
+        ""
       ]
     },
     {
       "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/actualites",
-      "taille": "390×844",
-      "mode": "normal",
-      "selecteur": "section#agenda « L'AGENDA Tout Expositions Salons Galeries Septembr »",
-      "lieux": [
-        "390×844 normal",
-        "320×568 normal",
-        "768×1024 normal",
-        "844×390 normal",
-        "390×844 sansJs",
-        "1366×768 normal",
-        "1920×1080 normal",
-        "1366×768 sansJs",
-        "390×844 sansWebgl",
-        "320×568 sansJs",
-        "1366×768 sansWebgl"
-      ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/actualites",
-      "taille": "390×844",
-      "mode": "normal",
-      "selecteur": "section#journal « LE JOURNAL D'ATELIER Les articles du site actuel s »",
-      "lieux": [
-        "390×844 normal",
-        "320×568 normal",
-        "768×1024 normal",
-        "844×390 normal",
-        "390×844 sansJs",
-        "1366×768 normal",
-        "1920×1080 normal",
-        "1366×768 sansJs",
-        "390×844 sansWebgl",
-        "320×568 sansJs",
-        "1366×768 sansWebgl"
-      ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/actualites",
-      "taille": "390×844",
-      "mode": "normal",
-      "selecteur": "section#lettre « LA LETTRE D'INFORMATION Les prochaines expositions »",
-      "lieux": [
-        "390×844 normal",
-        "320×568 normal",
-        "768×1024 normal",
-        "844×390 normal",
-        "390×844 sansJs",
-        "1366×768 normal",
-        "1920×1080 normal",
-        "1366×768 sansJs",
-        "390×844 sansWebgl",
-        "320×568 sansJs",
-        "1366×768 sansWebgl"
-      ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/actualites",
-      "taille": "844×390",
-      "mode": "normal",
-      "selecteur": "section#debut « ACTUALITÉS Voir l'agenda En ce moment : la Boutiqu »",
-      "lieux": [
-        "844×390 normal"
-      ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (4.9 %), voir comparaisons/rechargement-boutique-*.png",
+      "etape": "parcours",
       "page": "/boutique",
-      "taille": "390×844",
-      "mode": "normal",
-      "selecteur": "section#debut « 10.01.2027 ENCORE 27 JOURS BOUTIQUE DE NOËL 15 piè »",
+      "taille": "1366×768",
       "lieux": [
-        "390×844 normal",
-        "768×1024 normal",
-        "320×568 normal",
-        "390×844 sansJs",
-        "1366×768 normal",
-        "1920×1080 normal",
-        "390×844 sansWebgl",
-        "1366×768 sansJs",
-        "1366×768 sansWebgl",
-        "320×568 sansJs"
-      ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/boutique",
-      "taille": "390×844",
-      "mode": "normal",
-      "selecteur": "section#hors-boutique « UNE ŒUVRE HORS BOUTIQUE ? Pour une toile exposée o »",
-      "lieux": [
-        "390×844 normal",
-        "768×1024 normal",
-        "320×568 normal",
-        "844×390 normal",
-        "390×844 sansJs",
-        "1366×768 normal",
-        "1920×1080 normal",
-        "390×844 sansWebgl",
-        "1366×768 sansJs",
-        "1366×768 sansWebgl",
-        "320×568 sansJs"
-      ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/boutique",
-      "taille": "320×568",
-      "mode": "normal",
-      "selecteur": "section#mur « VOIR AU MUR Chaque pièce à sa vraie taille, sur un »",
-      "lieux": [
-        "320×568 normal",
-        "320×568 sansJs"
-      ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/boutique",
-      "taille": "844×390",
-      "mode": "normal",
-      "selecteur": "section#debut « 10.01.2027 ENCORE 27 JOURS BOUTIQUE DE NOËL Voir l »",
-      "lieux": [
-        "844×390 normal"
-      ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/contact",
-      "taille": "320×568",
-      "mode": "normal",
-      "selecteur": "section#formulaire « VOTRE MESSAGE Objet Acquérir une œuvre Exposer ses »",
-      "lieux": [
-        "320×568 normal",
-        "390×844 normal",
-        "768×1024 normal",
-        "844×390 normal",
-        "390×844 sansJs",
-        "1366×768 normal",
-        "1920×1080 normal",
-        "1366×768 sansJs",
-        "390×844 sansWebgl",
-        "320×568 sansJs",
-        "1366×768 sansWebgl"
-      ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/contact",
-      "taille": "320×568",
-      "mode": "normal",
-      "selecteur": "section#atelier « L'ATELIER À Montpellier, dans le sud de la France. »",
-      "lieux": [
-        "320×568 normal",
-        "390×844 normal",
-        "768×1024 normal",
-        "844×390 normal",
-        "390×844 sansJs",
-        "1366×768 normal",
-        "1920×1080 normal",
-        "1366×768 sansJs",
-        "390×844 sansWebgl",
-        "320×568 sansJs",
-        "1366×768 sansWebgl"
-      ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/oeuvres",
-      "taille": "390×844",
-      "mode": "normal",
-      "selecteur": "section#acquerir « UNE TOILE VOUS ATTEND PEUT-ÊTRE Les pièces disponi »",
-      "lieux": [
-        "390×844 normal",
-        "768×1024 normal",
-        "320×568 normal",
-        "844×390 normal",
-        "390×844 sansJs",
-        "1366×768 normal",
-        "1920×1080 normal",
-        "390×844 sansWebgl",
-        "1366×768 sansJs",
-        "1366×768 sansWebgl",
-        "320×568 sansJs"
+        "1366×768"
       ]
     }
   ],
@@ -274,14 +49,18 @@
     "robots.txt": 1,
     "numéro de version": 1,
     "langues": 1,
-    "mesures": 55,
-    "balayage": 4
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 7,
+    "liens et boutons": 7,
+    "liens profonds": 16,
+    "liens vers la page en cours": 6,
+    "changements de hauteur": 6,
+    "parcours du projet": 1
   },
   "infos": [
-    "Numéro de version des fichiers : ?v=1",
-    "Journal v1 : 10 étape(s) notée(s), 48 min de travail pour 85 min de budget, 164 min d’attente de l’utilisateur.",
-    "Journal : « aperçu de l'accueil en films (attente de la réponse notée à part) » 11 min pour 5 prévues.",
-    "Audit standard : étapes lourdes sur /actualites, /boutique, /contact, /oeuvres.",
+    "Numéro de version des fichiers : ?v=2",
+    "Journal v2 : 0 étape(s) notée(s), 0 min de travail, 0 min d’attente de l’utilisateur.",
     "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés."
   ],
   "grille": []

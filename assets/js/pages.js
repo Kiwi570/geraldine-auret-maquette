@@ -1,6 +1,6 @@
 /* Effets des pages intérieures : œuvres (salle, cartels, filtres, visionneuse et loupe), boutique (compte des jours, filtres,
    panier simulé, envol, voir au mur à l'échelle), artiste (frise), actualités (en ce moment, filtres), contact (trait). */
-import { boucle, suivre, lacher, quand } from './socle/index.js?v=1';
+import { boucle, suivre, lacher, quand } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;

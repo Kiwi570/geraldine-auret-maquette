@@ -1,5 +1,14 @@
 # Journal des versions · Géraldine Auret
 
+## v1, corrections après l'audit complet · 14 décembre 2026 (?v=2)
+
+- Liens directs vers une pièce de la boutique (depuis les œuvres et l'accueil) : la pièce s'arrête sous l'en-tête, plus dessous.
+- Courbes de l'âme (douelles) : retirées de l'outil « Voir au mur », où une photo d'intérieur ne pouvait pas se poser à l'échelle ; leurs boutons mènent à la pièce dans la boutique.
+- Second fond clair un peu plus marqué (#E3E8F1) pour que l'alternance des sections se voie.
+- Écrans bas et téléphone à l'horizontale : le moment, l'ouverture de l'artiste, du contact et de la page introuvable tiennent dans l'écran.
+- Carte du moment lisible sans JavaScript ; visionneuse sans image vide ; légendes « Illustration générée » à 13 px.
+- Numéro de version des fichiers passé à 2 : recharger une fois la page.
+
 ## v1 · 14 décembre 2026
 
 La base de la maquette, direction « Le trait d'outremer ».

@@ -2,7 +2,7 @@
   "nom": "Géraldine Auret",
   "adresse": "https://geraldine-auret-maquette.vercel.app",
   "siteActuel": "www.geraldine-auret.fr",
-  "version": 1,
+  "version": 2,
   "langues": ["fr"],
   "navigation": ["accueil", "oeuvres", "boutique", "artiste", "actualites", "contact"],
   "actionEntete": { "page": "contact", "params": "sujet=acquisition" },

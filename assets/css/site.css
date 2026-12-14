@@ -617,3 +617,6 @@ html.entete-cache .o-filtres { top: 0; }
   .a-ouverture-texte { padding-block: 12px; }
 }
 :is(html.secours, html:not(.js)) .parcours-carte { overflow: visible; }
+.o-serie, .etape { scroll-margin-top: calc(var(--entete-h) + 24px); }
+/* Les cartes de la boutique arrivent en cascade (léger décalage vertical) : la marge en tient compte. */
+.b-carte { scroll-margin-top: calc(var(--entete-h) + 56px); }
