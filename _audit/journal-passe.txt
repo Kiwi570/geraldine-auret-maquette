@@ -1,15 +1,11 @@
 … fichiers
   fait en 0 s
-… parcours:intro
-  fait en 70 s
-… parcours:menu
-  fait en 5 s
-… parcours:liens
-  fait en 175 s
-… parcours:hauteur
-  fait en 60 s
-… parcours:projet
-  fait en 21 s
+… mesures
+  17/39
+  39/39
+  fait en 62 s
+… mesures:balayage
+  fait en 10 s
 
 Échecs : 0 · À regarder : 4 · Non lancé : 0
-Rapport : /home/claude/geraldine-auret-maquette/_audit/rapport/rapport.md (passe 20261214-202758-complet-partiel)
+Rapport : /home/claude/geraldine-auret-maquette/_audit/rapport/rapport.md (passe 20261215-004444-complet-cible-partiel)

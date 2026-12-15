@@ -9,12 +9,21 @@ export default (c) => {
   const A = c.donnees.agenda;
   const maintenant = A.filter((a) => ['noel-2026', 'mougins', 'silence'].includes(a.id));
   const types = ['exposition', 'salon', 'galerie'];
+  /* Photos réelles des accrochages (celles du site actuel), en tirages posés en éventail ; reprises sur les cartes de l'agenda. */
+  const P = Object.fromEntries(c.donnees.parcours.filter((e) => e.photo).map((e) => [e.photo, e.photoAlt]));
+  const POLAS = ['photos/intercontinental', 'photos/art-de-claire', 'photos/new-york'].map((nom) => ({ nom, alt: P[nom] }));
+  const PHOTO = { 'beyond-blue': 'photos/intercontinental', mougins: 'photos/art-de-claire', 'new-york': 'photos/new-york' };
   return html`
 <section class="n-ouverture" id="debut">
-  <div class="conteneur">
-    <h1 class="n-titre" data-anime="lignes">${c.t('actualites.titre')}</h1>
-    <p class="n-intro" data-anime>${c.t('actualites.texte')}</p>
-    <p class="n-actions" data-anime><a class="bouton" href="#agenda" data-action-principale>${c.t('actualites.action')}</a> <span class="n-info" data-info-cle>${c.t('actualites.info')}</span></p>
+  <div class="conteneur n-ouverture-grille">
+    <div class="n-ouverture-texte">
+      <h1 class="n-titre" data-anime="lignes">${c.t('actualites.titre')}</h1>
+      <p class="n-intro" data-anime>${c.t('actualites.texte')}</p>
+      <p class="n-actions" data-anime><a class="bouton" href="#agenda" data-action-principale>${c.t('actualites.action')}</a> <span class="n-info" data-info-cle>${c.t('actualites.info')}</span></p>
+    </div>
+    <div class="n-eventail" role="group" aria-label="${c.s('actualites.eventail')}" data-effet="eventail">
+      ${POLAS.map((p, i) => html`<figure class="n-pola n-pola--${i + 1}">${c.media({ nom: p.nom, alt: p.alt, sizes: '(max-width: 760px) 40vw, 18vw' })}<figcaption>${c.t(`actualites.pola${i + 1}`)}</figcaption></figure>`)}
+    </div>
   </div>
   <div class="n-bandeau" data-iris-centre>
     <p class="n-bandeau-titre">${c.t('actualites.maintenant')}</p>
@@ -34,7 +43,8 @@ export default (c) => {
       </ul>
     </div>
     <ol class="n-liste" data-effet="tampon-termine">
-      ${A.filter((a) => a.type !== 'boutique').map((a) => html`<li class="actu n-actu" data-type="${a.type}" data-debut="${a.debut || ''}" data-fin="${a.fin || ''}"${a.passe ? html` data-passe` : ''}>
+      ${A.filter((a) => a.type !== 'boutique').map((a) => html`<li class="actu n-actu${PHOTO[a.id] ? ' n-actu--photo' : ''}" data-type="${a.type}" data-debut="${a.debut || ''}" data-fin="${a.fin || ''}"${a.passe ? html` data-passe` : ''}>
+        ${PHOTO[a.id] ? c.media({ nom: PHOTO[a.id], alt: P[PHOTO[a.id]], classe: 'n-actu-photo', sizes: '(max-width: 760px) 92vw, 30vw' }) : ''}
         <p class="actu-dates">${a.dates}</p>
         <h3>${a.titre}</h3>
         <p class="actu-lieu">${a.lieu}</p>

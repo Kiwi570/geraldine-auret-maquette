@@ -1,7 +1,7 @@
 /* Géraldine Auret · effets propres au projet. Le socle gère l'ouverture, les transitions, l'en-tête, le menu, les boucles,
    les mesures et la bibliothèque d'effets. Chaque effet propre porte data-effet="nom-du-plan". */
-import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=2';
-import { initPages } from './pages.js?v=2';
+import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=3';
+import { initPages, fils, balancer } from './pages.js?v=3';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -75,6 +75,8 @@ function salle() {
   const sec = $('[data-effet="fond-teinte"]');
   if (!sec || !gsap || !ST()) return;
   const rail = $('.salle-rail', sec), oeuvres = $$('.salle-oeuvre', sec);
+  fils(rail, '.salle-cadre .oeuvre-media');
+  balancer('.salle-cadre .oeuvre-media');
   const teintes = oeuvres.map((o) => melanger(o.dataset.teinte || '#dfe3ee', '#E3E8F1', 0.18));
   /* La teinte glisse d'une toile à l'autre avec le défilement de la section, sur ordinateur comme sur téléphone. */
   const teinter = (p) => {
@@ -92,27 +94,42 @@ function salle() {
       return () => { tw.scrollTrigger && tw.scrollTrigger.kill(); tw.kill(); gsap.set(rail, { clearProps: 'transform' }); };
     },
     '(max-width: 760px)': () => {
-      const tw = gsap.fromTo($$('.salle-cadre', sec), { y: 24 }, { y: -24, ease: 'none', scrollTrigger: { trigger: sec, start: 'top bottom', end: 'bottom top', scrub: true } });
+      /* Sur téléphone, les toiles oscillent doucement sur leurs fils pendant le défilement. */
+      const tw = gsap.fromTo($$('.salle-cadre .oeuvre-media', sec), { rotation: (i) => (i % 2 ? -1.2 : 1.2) }, { rotation: (i) => (i % 2 ? 1.2 : -1.2), ease: 'sine.inOut', scrollTrigger: { trigger: sec, start: 'top bottom', end: 'bottom top', scrub: 1 } });
       return () => { tw.scrollTrigger && tw.scrollTrigger.kill(); tw.kill(); };
     },
   });
 }
 
 /* ---------- LE MOMENT : le trait d'outremer ---------- */
+/* Au défilement, le trait relie les lieux d'exposition, du plus proche de l'atelier au plus lointain ; la caméra de la carte
+   suit le trait (le sud, puis la France, puis l'Atlantique), et l'épaisseur des traits et des étiquettes reste la même à l'écran. */
 function traitOutremer() {
   const sec = $('.parcours[data-moment]');
   if (!sec || !gsap || !ST()) return;
   const collant = $('.parcours-collant', sec);
   collant.setAttribute('data-effet', 'trait-outremer');
   const etapes = $$('.etape', sec);
-  const kms = [0, 134, 125, 251, 783, 6181];
+  const kms = etapes.map((e) => +e.dataset.km || 0);
   const n = etapes.length, segs = n - 1;
   const valeur = $('[data-km]', sec);
   const fmt = new Intl.NumberFormat('fr-FR');
-  const villes = $$('.carte-ville', sec);
   const DEBUT = 0.5, DESSIN = 0.32, PAUSE = 0.68;
   const tl = gsap.timeline({ paused: true });
-  tl.set($$('.carte-trait, .carte-trait-soie', sec), { strokeDasharray: 1, strokeDashoffset: 1 }, 0);
+  const cartes = $$('svg.carte', sec).map((svg) => {
+    const cams = JSON.parse(svg.dataset.cameras || '[]'), W = +svg.dataset.largeur || 1000;
+    const inner = $$('.carte-ville-in', svg);
+    const cam = { x: cams[0][0], y: cams[0][1], l: cams[0][2], h: cams[0][3] };
+    const poser = () => {
+      svg.setAttribute('viewBox', `${cam.x.toFixed(1)} ${cam.y.toFixed(1)} ${cam.l.toFixed(1)} ${cam.h.toFixed(1)}`);
+      const z = cam.l / W;
+      svg.style.setProperty('--z', z.toFixed(4));
+      inner.forEach((g) => g.setAttribute('transform', `scale(${z.toFixed(4)})`));
+    };
+    poser();
+    return { svg, cams, cam, poser };
+  });
+  tl.set($$('.carte-trait, .carte-trait-soie', sec), { strokeDashoffset: 1 }, 0);
   const proxy = { km: 0 };
   for (let i = 0; i < segs; i++) {
     const t = DEBUT + i * (DESSIN + PAUSE);
@@ -120,10 +137,15 @@ function traitOutremer() {
     tl.fromTo(traits, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: DESSIN, ease: 'power1.inOut', immediateRender: false }, t);
     tl.fromTo(proxy, { km: kms[i] }, { km: kms[i + 1], duration: DESSIN, ease: 'power1.inOut', immediateRender: false,
       onUpdate: () => { valeur.textContent = fmt.format(Math.round(proxy.km)); } }, t);
+    cartes.forEach((c) => {
+      const [x0, y0, l0, h0] = c.cams[i], [x1, y1, l1, h1] = c.cams[i + 1] || c.cams[i];
+      if (x0 === x1 && y0 === y1 && l0 === l1) return;
+      /* La caméra recule un peu avant le trait, et finit avec lui. */
+      tl.fromTo(c.cam, { x: x0, y: y0, l: l0, h: h0 }, { x: x1, y: y1, l: l1, h: h1, duration: DESSIN * 1.25, ease: 'power2.inOut', immediateRender: false, onUpdate: c.poser }, t - DESSIN * 0.15);
+    });
   }
   tl.to({}, { duration: PAUSE }, DEBUT + segs * (DESSIN + PAUSE) - PAUSE);
-  /* Les segments « soie » n'ont pas de pathLength : on le pose ici, une fois. */
-  $$('.carte-trait-soie', sec).forEach((p) => p.setAttribute('pathLength', '1'));
+  const villes = $$('.carte-ville', sec);
   let active = 0;
   const activer = (k) => {
     if (k === active) return;
@@ -137,6 +159,8 @@ function traitOutremer() {
       }
       v.classList.toggle('atteinte', atteinte);
     });
+    /* La fiche de l'étape arrive d'un léger glissé. */
+    gsap.fromTo(etapes[k], { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: 'power2.out', overwrite: true });
     active = k;
   };
   villes.forEach((v) => v.classList.toggle('atteinte', +v.dataset.ville === 0));
@@ -145,7 +169,6 @@ function traitOutremer() {
     onUpdate(st) {
       const t = st.progress * tl.duration();
       tl.seek(t, false);
-      /* Étape atteinte : à mi-chemin du dessin de son segment. */
       let k = 0;
       for (let i = 0; i < segs; i++) if (t >= DEBUT + i * (DESSIN + PAUSE) + DESSIN * 0.55) k = i + 1;
       activer(k);
@@ -186,7 +209,7 @@ function revelationPinceau() {
   const media = $('.portrait-media', bloc), pinceau = $('.pinceau', bloc);
   const tl = gsap.timeline({ scrollTrigger: { trigger: bloc, start: 'top 80%', end: 'center 45%', scrub: 0.6 } });
   tl.fromTo(media, { clipPath: 'inset(0% 0% 100% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', ease: 'none', duration: 1 }, 0)
-    .fromTo(pinceau, { yPercent: -250 }, { yPercent: 60, ease: 'none', duration: 1 }, 0);
+    .fromTo(pinceau, { yPercent: -250 }, { yPercent: 110, ease: 'none', duration: 1 }, 0);
 }
 
 /* ---------- Actualités : statuts calculés à la date du jour, tampons « Terminé » ---------- */

@@ -1,0 +1,18 @@
+{
+ "id": "20261215-003213-complet-cible-partiel",
+ "date": "2026-12-14T23:44:27.666Z",
+ "date_locale": "2026-12-15T00:44:27+01:00",
+ "niveau": "complet",
+ "pages": "/,/oeuvres,/boutique,/actualites,/artiste",
+ "etapes": [
+  "mesures",
+  "parcours",
+  "mouvement"
+ ],
+ "version": "3",
+ "echecs": 2,
+ "aRegarder": 9,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

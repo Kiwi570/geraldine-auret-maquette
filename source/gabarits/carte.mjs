@@ -14,8 +14,11 @@ const FRANCE = [
 ];
 
 const GEOMETRIES = {
-  large: { w: 1040, h: 780, s: 84, x0: 330, y0: 40, ny: [70, 470], trait: 8, police: 20 },
-  etroit: { w: 600, h: 760, s: 62, x0: 18, y0: 200, ny: [60, 64], trait: 7, police: 22 },
+  large: { w: 1040, h: 780, s: 84, x0: 330, y0: 40, ny: [70, 470], trait: 8, police: 20,
+    /* Caméra de chaque étape : le sud resserré, puis la France, puis l'Atlantique. */
+    cameras: [[690, 560, 360, 270], [690, 560, 360, 270], [690, 560, 360, 270], [690, 535, 440, 330], [290, 10, 840, 630], [0, 0, 1040, 780]] },
+  etroit: { w: 600, h: 760, s: 62, x0: 18, y0: 200, ny: [60, 64], trait: 7, police: 22,
+    cameras: [[318, 618, 190, 158], [318, 618, 190, 158], [318, 618, 190, 158], [316, 584, 262, 218], [-35, 196, 670, 560], [-180, 10, 960, 800]] },
 };
 
 const r = (n) => Math.round(n * 10) / 10;
@@ -35,7 +38,7 @@ function segment(a, b, i, g, atlantique) {
   }
   const [ax, ay] = a, [bx, by] = b;
   const mx = (ax + bx) / 2, my = (ay + by) / 2, dx = bx - ax, dy = by - ay, l = Math.hypot(dx, dy) || 1;
-  const sens = i % 2 ? 1 : -1, bombe = Math.min(90, l * 0.38) * sens;
+  const sens = i % 2 ? 1 : -1, bombe = Math.min(120, l * 0.45) * sens;
   const cx = mx + (-dy / l) * bombe, cy = my + (dx / l) * bombe;
   return `M${r(ax)} ${r(ay)} Q${r(cx)} ${r(cy)} ${r(bx)} ${r(by)}`;
 }
@@ -50,11 +53,11 @@ export function carte(etapes, nom) {
   const ondes = nom === 'large'
     ? [[110, 600], [180, 650], [240, 570]].map(([x, y]) => `M${x} ${y} q 14 -10 28 0 t 28 0 t 28 0`)
     : [[40, 170], [110, 200], [60, 235]].map(([x, y]) => `M${x} ${y} q 12 -9 24 0 t 24 0 t 24 0`);
-  return html`<svg class="carte carte--${nom}" viewBox="0 0 ${g.w} ${g.h}" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" data-visuel>
+  return html`<svg class="carte carte--${nom}" viewBox="0 0 ${g.w} ${g.h}" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" data-visuel data-cameras="${JSON.stringify(g.cameras)}" data-largeur="${g.w}" style="--z:1">
   <path class="carte-pays" d="${contour}"/>
   ${ondes.map((d) => html`<path class="carte-onde" d="${d}"/>`)}
   <g class="carte-traits">
-    ${segments.map((d, i) => html`<path class="carte-trait-soie" d="${d}" data-segment="${i}" style="stroke-width:${g.trait * 0.35}px"/><path class="carte-trait" d="${d}" data-segment="${i}" pathLength="1" style="stroke-width:${g.trait}px"/>`)}
+    ${segments.map((d, i) => html`<path class="carte-trait-soie" d="${d}" data-segment="${i}" pathLength="1" style="--ep:${g.trait * 0.35}px"/><path class="carte-trait" d="${d}" data-segment="${i}" pathLength="1" style="--ep:${g.trait}px"/>`)}
   </g>
   ${points.map(([x, y], i) => {
     const e = etapes[i];

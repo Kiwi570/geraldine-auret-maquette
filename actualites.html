@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="2">
+<html lang="fr" data-v="3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/albert-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=2">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
 <style>@font-face{font-family:'Jost';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Albert Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Jost secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Albert secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=2">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=2"></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
 <meta name="theme-color" content="#F1F3F7">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -108,10 +108,27 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </div>
 <main id="contenu" tabindex="-1">
 <section class="n-ouverture" id="debut">
-  <div class="conteneur">
-    <h1 class="n-titre" data-anime="lignes">Actualités</h1>
-    <p class="n-intro" data-anime>Où voir les toiles en ce moment, et ce qui s&#39;est passé.</p>
-    <p class="n-actions" data-anime><a class="bouton" href="#agenda" data-action-principale>Voir l&#39;agenda</a> <span class="n-info" data-info-cle>En ce moment : la Boutique de Noël, jusqu&#39;au 10 janvier 2027</span></p>
+  <div class="conteneur n-ouverture-grille">
+    <div class="n-ouverture-texte">
+      <h1 class="n-titre" data-anime="lignes">Actualités</h1>
+      <p class="n-intro" data-anime>Où voir les toiles en ce moment, et ce qui s&#39;est passé.</p>
+      <p class="n-actions" data-anime><a class="bouton" href="#agenda" data-action-principale>Voir l&#39;agenda</a> <span class="n-info" data-info-cle>En ce moment : la Boutique de Noël, jusqu&#39;au 10 janvier 2027</span></p>
+    </div>
+    <div class="n-eventail" role="group" aria-label="Trois accrochages en photos" data-effet="eventail">
+      <figure class="n-pola n-pola--1"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/photos/intercontinental-960.webp" srcset="/assets/images/photos/intercontinental-320.webp 320w, /assets/images/photos/intercontinental-640.webp 640w, /assets/images/photos/intercontinental-960.webp 960w" sizes="(max-width: 760px) 40vw, 18vw" alt="Géraldine Auret devant ses toiles bleues dans le hall de l&#39;InterContinental Marseille" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure><figcaption>Marseille, 2025</figcaption></figure><figure class="n-pola n-pola--2"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/photos/art-de-claire-960.webp" srcset="/assets/images/photos/art-de-claire-320.webp 320w, /assets/images/photos/art-de-claire-640.webp 640w, /assets/images/photos/art-de-claire-960.webp 960w" sizes="(max-width: 760px) 40vw, 18vw" alt="Ses toiles bleues et noires accrochées chez Art de Claire Galerie" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure><figcaption>Mougins</figcaption></figure><figure class="n-pola n-pola--3"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/photos/new-york-960.webp" srcset="/assets/images/photos/new-york-320.webp 320w, /assets/images/photos/new-york-640.webp 640w, /assets/images/photos/new-york-960.webp 960w" sizes="(max-width: 760px) 40vw, 18vw" alt="Vue de l&#39;exposition à la Maison de l&#39;Occitanie, New York" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure><figcaption>New York, 2024</figcaption></figure>
+    </div>
   </div>
   <div class="n-bandeau" data-iris-centre>
     <p class="n-bandeau-titre">Où voir les toiles en ce moment</p>
@@ -140,7 +157,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <h3>« Volutes oniriques »</h3>
         <p class="actu-lieu">Galerie Vincent Bonduelle, Lille</p>
         <span class="tampon" data-statut>Terminé</span>
-      </li><li class="actu n-actu" data-type="galerie" data-debut="" data-fin="">
+      </li><li class="actu n-actu n-actu--photo" data-type="galerie" data-debut="" data-fin="">
+        <figure class="media n-actu-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/photos/art-de-claire-960.webp" srcset="/assets/images/photos/art-de-claire-320.webp 320w, /assets/images/photos/art-de-claire-640.webp 640w, /assets/images/photos/art-de-claire-960.webp 960w" sizes="(max-width: 760px) 92vw, 30vw" alt="Ses toiles bleues et noires accrochées chez Art de Claire Galerie" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
         <p class="actu-dates">En ce moment</p>
         <h3>Une sélection de toiles</h3>
         <p class="actu-lieu">Art de Claire Galerie, Mougins</p>
@@ -155,12 +177,22 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <h3>Solid&#39;Art 2025</h3>
         <p class="actu-lieu">Zénith de Montpellier · 90 artistes</p>
         <span class="tampon" data-statut>Terminé</span>
-      </li><li class="actu n-actu" data-type="exposition" data-debut="2025-07-03" data-fin="2025-08-30">
+      </li><li class="actu n-actu n-actu--photo" data-type="exposition" data-debut="2025-07-03" data-fin="2025-08-30">
+        <figure class="media n-actu-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/photos/intercontinental-960.webp" srcset="/assets/images/photos/intercontinental-320.webp 320w, /assets/images/photos/intercontinental-640.webp 640w, /assets/images/photos/intercontinental-960.webp 960w" sizes="(max-width: 760px) 92vw, 30vw" alt="Géraldine Auret devant ses toiles bleues dans le hall de l&#39;InterContinental Marseille" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
         <p class="actu-dates">3 juillet au 30 août 2025</p>
         <h3>« Beyond Blue »</h3>
         <p class="actu-lieu">InterContinental Marseille Hôtel-Dieu</p>
         <span class="tampon" data-statut>Terminé</span>
-      </li><li class="actu n-actu" data-type="exposition" data-debut="2024-05-15" data-fin="2024-06-15">
+      </li><li class="actu n-actu n-actu--photo" data-type="exposition" data-debut="2024-05-15" data-fin="2024-06-15">
+        <figure class="media n-actu-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/photos/new-york-960.webp" srcset="/assets/images/photos/new-york-320.webp 320w, /assets/images/photos/new-york-640.webp 640w, /assets/images/photos/new-york-960.webp 960w" sizes="(max-width: 760px) 92vw, 30vw" alt="Vue de l&#39;exposition à la Maison de l&#39;Occitanie, New York" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
         <p class="actu-dates">15 mai au 15 juin 2024</p>
         <h3>Exposition personnelle</h3>
         <p class="actu-lieu">Maison de l&#39;Occitanie, New York · première femme artiste à y exposer seule</p>

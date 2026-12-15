@@ -1,0 +1,17 @@
+{
+ "id": "20261215-003000-standard-cible-partiel",
+ "date": "2026-12-14T23:32:03.146Z",
+ "date_locale": "2026-12-15T00:32:03+01:00",
+ "niveau": "standard",
+ "pages": "/,/actualites,/artiste,/boutique,/oeuvres",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "3",
+ "echecs": 0,
+ "aRegarder": 10,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

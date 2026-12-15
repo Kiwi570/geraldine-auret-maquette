@@ -10,10 +10,12 @@ const jours = () => Math.max(0, Math.round((Date.UTC(2027, 0, 10) - Date.parse(n
 export default (c) => {
   const B = c.donnees.oeuvres.filter((o) => o.boutique);
   const cats = ['toile', 'encre', 'bois'];
+  /* La vitrine de l'ouverture : six pièces à leur taille réelle les unes par rapport aux autres (le bois est photographié en situation, il n'y figure pas). */
+  const V = ['cosmose-3', 'encre-1', 'beyond-blue', 'ncv-3', 'ncv-1', 'encre-6'].map((id) => B.find((o) => o.id === id)).filter(Boolean);
   return html`
 <section class="b-ouverture" id="debut">
   <div class="conteneur b-ouverture-grille">
-    <div class="b-affiche" data-iris-centre data-effet="compte-noel">
+    <div class="b-affiche" data-effet="compte-noel">
       <p class="b-date" aria-hidden="true">${c.t('boutique.date')}</p>
       <p class="b-jours"><span class="b-restant">${c.t('boutique.restant')}</span> <span class="b-nombre" data-jours>${jours()}</span> <span>${c.t('boutique.jours')}</span></p>
     </div>
@@ -22,6 +24,15 @@ export default (c) => {
       <p data-anime>${c.t('boutique.texte')}</p>
       <p class="b-actions" data-anime><a class="bouton" href="#catalogue" data-action-principale>${c.t('boutique.action')}</a> <span class="b-prix-appel" data-info-cle>${c.t('boutique.info')}</span></p>
     </div>
+  </div>
+  <div class="b-vitrine" role="group" aria-label="${c.s('boutique.vitrineAria')}" data-effet="vitrine">
+    <span class="b-cimaise" aria-hidden="true"></span>
+    <ul class="b-v-liste" data-iris-centre>
+      ${V.map((o) => html`<li class="b-v-piece" style="--l:${o.l}">
+        <a class="b-v-lien" href="#piece-${o.id}">${oeuvreMedia(c, o, { sizes: '(max-width: 760px) 30vw, 18vw' })}<span class="visuellement-cache">${o.titre}, </span><span class="b-etiquette">${prix(c, o)}</span></a>
+      </li>`)}
+    </ul>
+    <p class="b-echelle"><span class="b-metre" aria-hidden="true"></span> ${c.t('boutique.metre')} · ${c.t('boutique.vitrine')}</p>
   </div>
 </section>
 
@@ -63,9 +74,23 @@ export default (c) => {
       <p><button type="button" class="bouton" data-mur-ajouter>${c.t('boutique.ajouter')}</button></p>
     </div>
     <div class="b-salon" data-mur-salon data-couleur="blanc" aria-hidden="true">
-      <div class="b-salon-oeuvre" data-mur-oeuvre style="--lo:18.75%"><img alt="" data-mur-img src="/assets/images/oeuvres/cosmose-4-827.webp" width="827" height="1125"></div>
-      <div class="b-canape"><span>${c.t('boutique.canape')}</span></div>
-      <div class="b-regle" data-regle><span></span></div>
+      <div class="b-regle" data-regle><span>4 m</span></div>
+      <svg class="b-plante" viewBox="0 0 60 120" preserveAspectRatio="xMidYMax meet" data-visuel><g fill="#5F7A6B"><path d="M30 82 C 18 60, 6 52, 2 30 C 16 40, 26 56, 30 82Z"/><path d="M30 82 C 24 50, 26 24, 34 2 C 40 30, 36 56, 30 82Z" fill="#6E8B79"/><path d="M30 82 C 40 60, 52 50, 58 26 C 46 36, 34 56, 30 82Z"/><path d="M30 82 C 22 66, 10 66, 4 58 C 16 60, 26 70, 30 82Z" fill="#53695C"/><path d="M30 82 C 38 68, 50 70, 56 62 C 46 62, 34 70, 30 82Z" fill="#53695C"/></g><path d="M12 82 H48 L44 120 H16Z" fill="#2B3047"/><path d="M12 82 H48 V86 H12Z" fill="#3A4060"/></svg>
+      <div class="b-salon-oeuvre" data-mur-oeuvre style="--lo:18.75%"><img alt="" data-mur-img src="/assets/images/oeuvres/cosmose-4-827.webp" width="827" height="1125">
+        <span class="b-cote b-cote--l"><span data-cote-l>75 cm</span></span>
+        <span class="b-cote b-cote--h"><span data-cote-h>102 cm</span></span>
+      </div>
+      <svg class="b-canape" viewBox="0 0 200 85" preserveAspectRatio="none" data-visuel>
+        <rect x="14" y="76" width="6" height="9" rx="1" fill="#2E323C"/><rect x="180" y="76" width="6" height="9" rx="1" fill="#2E323C"/>
+        <rect x="8" y="6" width="184" height="50" rx="9" class="cn-fonce"/>
+        <rect x="0" y="46" width="200" height="32" rx="5" class="cn-fonce"/>
+        <rect x="20" y="13" width="79" height="38" rx="10" class="cn-clair"/><rect x="101" y="13" width="79" height="38" rx="10" class="cn-clair"/>
+        <rect x="17" y="47" width="83" height="17" rx="6" class="cn-moyen"/><rect x="100" y="47" width="83" height="17" rx="6" class="cn-moyen"/>
+        <rect x="0" y="30" width="20" height="48" rx="9" class="cn-moyen"/><rect x="180" y="30" width="20" height="48" rx="9" class="cn-moyen"/>
+        <rect x="26" y="28" width="24" height="21" rx="6" fill="#2B3BD1" transform="rotate(-9 38 38)"/>
+      </svg>
+      <svg class="b-lampe" viewBox="0 0 50 165" preserveAspectRatio="xMidYMax meet" data-visuel><path d="M25 26 V64 M25 64 L7 165 M25 64 L43 165 M25 64 V165" stroke="#2E323C" stroke-width="1.6" fill="none"/><path d="M10 0 H40 L46 27 H4Z" fill="#EDE6D6"/><path d="M4 27 H46" stroke="#D2C7AF" stroke-width="1.2"/></svg>
+      <div class="b-canape-cote"><span>${c.t('boutique.canape')}</span></div>
     </div>
   </div>
 </section>

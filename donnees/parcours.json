@@ -20,24 +20,6 @@
   "photoAlt": "Géraldine Auret à l'atelier"
  },
  {
-  "id": "elne",
-  "ville": "Elne",
-  "km": 134,
-  "lon": 2.971,
-  "lat": 42.6,
-  "lieu": "Domaine Sol Payré",
-  "titre": {
-   "fr": "« Au cœur des caves »"
-  },
-  "texte": {
-   "fr": "Du 29 avril au 7 mai, la série « Noir, calme et volupté » descend dans les caves du domaine."
-  },
-  "oeuvre": "noir-calme-volupte",
-  "cartel": {
-   "fr": "NOIR, CALME ET VOLUPTÉ · 116 × 89 cm · acrylique et mixte sur toile"
-  }
- },
- {
   "id": "marseille",
   "ville": "Marseille",
   "km": 125,
@@ -56,6 +38,24 @@
   },
   "photo": "photos/intercontinental",
   "photoAlt": "Géraldine Auret devant ses toiles bleues dans le hall de l'InterContinental Marseille"
+ },
+ {
+  "id": "elne",
+  "ville": "Elne",
+  "km": 134,
+  "lon": 2.971,
+  "lat": 42.6,
+  "lieu": "Domaine Sol Payré",
+  "titre": {
+   "fr": "« Au cœur des caves »"
+  },
+  "texte": {
+   "fr": "Du 29 avril au 7 mai, la série « Noir, calme et volupté » descend dans les caves du domaine."
+  },
+  "oeuvre": "noir-calme-volupte",
+  "cartel": {
+   "fr": "NOIR, CALME ET VOLUPTÉ · 116 × 89 cm · acrylique et mixte sur toile"
+  }
  },
  {
   "id": "mougins",

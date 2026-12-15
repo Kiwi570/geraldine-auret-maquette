@@ -58,6 +58,7 @@ export default (c) => {
   </div>
   <div class="salle-piste" data-galerie tabindex="0" role="region" aria-label="${c.s('accueil.series.region')}">
     <div class="salle-rail" data-effet="salle">
+    <span class="s-cimaise" aria-hidden="true"></span>
     ${series.map((o) => html`<article class="salle-oeuvre" data-teinte="${o.teinte || '#dfe3ee'}">
       <div class="salle-cadre">${oeuvreMedia(c, o, { sizes: '(max-width: 760px) 70vw, 28vw' })}</div>
       <h3>${o.titre}</h3>
@@ -78,7 +79,7 @@ export default (c) => {
       <h2 class="parcours-titre">${c.t('accueil.parcours.titre')}</h2>
       <p class="parcours-km" aria-hidden="true"><span class="km-valeur" data-km>0</span> <span class="km-unite">${c.t('accueil.parcours.unite')}</span></p>
       <ol class="parcours-etapes">
-        ${etapes.map((e, i) => html`<li class="etape${i === 0 ? ' active' : ''}" data-etape="${i}" id="etape-${e.id}">
+        ${etapes.map((e, i) => html`<li class="etape${i === 0 ? ' active' : ''}" data-etape="${i}" data-km="${e.km}" id="etape-${e.id}">
           <p class="etape-ville"><span class="etape-n">${String(i + 1).padStart(2, '0')}</span> ${e.ville} <span class="etape-dist">· ${c.t('accueil.parcours.depuis', { km: new Intl.NumberFormat('fr-FR').format(e.km) })}</span></p>
           <h3>${e.titre}</h3>
           <p class="etape-lieu">${e.lieu}</p>

@@ -1,5 +1,16 @@
 # Journal des versions · Géraldine Auret
 
+## v2, revue complète de l'expérience · 15 décembre 2026 (?v=3)
+
+- **Le moment** : la carte suit le trait comme une caméra (le sud resserré, puis la France, puis l'Atlantique) ; traits et noms de villes gardent la même taille à l'écran. Étapes rangées par distance depuis l'atelier (Montpellier, Marseille, Elne, Mougins, Lille, New York), le compteur ne recule plus. Le trait n'apparaît plus entier avant le défilement. Photos des étapes plus grandes sur ordinateur, cadrage du téléphone ajusté à la forme de l'écran.
+- **Accrochage de galerie** : cimaise, fils et crochets dans la salle des séries de l'accueil, l'ouverture des Œuvres et la vitrine de la Boutique ; les toiles se balancent sur leurs fils au survol ou au toucher, et oscillent doucement au défilement sur téléphone.
+- **Œuvres** : ouverture sur un vrai mur de salle (toiles plus grandes, lumière, plinthe) ; chaque série a sa mise en page selon le nombre de pièces (une toile seule en grand, un duo décalé, un trio, une frise en quinconce, une pièce en vedette), une série sur deux avec le texte à droite ; grands numéros de série. Visionneuse : la toile suivante arrive d'un coup de pinceau.
+- **Boutique** : ouverture avec une vitrine de six pièces accrochées à l'échelle les unes des autres, étiquettes de prix qui se balancent, règle d'un mètre ; sur téléphone la vitrine passe sous le titre. « Voir au mur » redessiné : canapé avec accoudoirs et coussins, lampe, plante, parquet, règle de 4 m graduée, cotes de largeur et de hauteur de la pièce.
+- **Actualités** : trois tirages photo des accrochages (Marseille, Mougins, New York) posés en éventail, qui s'ouvrent à l'arrivée et au survol ; photos sur les cartes de l'agenda concernées ; cartes et sujets du journal qui réagissent au survol.
+- **L'artiste** : les villes qui ont une photo d'accrochage la montrent au survol (elle suit la souris) ou au toucher.
+- **Accueil** : mur d'ouverture légèrement rafraîchi vers le bleu (la toile n'est pas touchée) ; portrait de l'artiste sans reste du coup de pinceau ; fin de page plus serrée, un filet sépare l'appel du pied de page ; lien « Dans la boutique » qui ne se coupe plus sur téléphone.
+- Numéro de version des fichiers passé à 3 : recharger une fois la page.
+
 ## v1, corrections après l'audit complet · 14 décembre 2026 (?v=2)
 
 - Liens directs vers une pièce de la boutique (depuis les œuvres et l'accueil) : la pièce s'arrête sous l'en-tête, plus dessous.

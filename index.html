@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="2">
+<html lang="fr" data-v="3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/albert-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=2">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
 <style>@font-face{font-family:'Jost';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Albert Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Jost secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Albert secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=2">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=2"></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
 <meta name="theme-color" content="#F1F3F7">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -159,6 +159,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
   <div class="salle-piste" data-galerie tabindex="0" role="region" aria-label="Les séries, à faire défiler">
     <div class="salle-rail" data-effet="salle">
+    <span class="s-cimaise" aria-hidden="true"></span>
     <article class="salle-oeuvre" data-teinte="#968a81">
       <div class="salle-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1500/2000">
   <picture>
@@ -220,28 +221,28 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="parcours fond-encre" id="parcours" data-moment data-scene data-entete-cache style="--etapes:6">
   <div class="parcours-collant" data-collant>
     <div class="parcours-carte">
-      <svg class="carte carte--large" viewBox="0 0 1040 780" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" data-visuel>
+      <svg class="carte carte--large" viewBox="0 0 1040 780" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" data-visuel data-cameras="[[690,560,360,270],[690,560,360,270],[690,560,360,270],[690,535,440,330],[290,10,840,630],[0,0,1040,780]]" data-largeur="1040" style="--z:1">
   <path class="carte-pays" d="M756.1 53.4 L786.8 80.3 L827.3 100.5 L862 115.6 L899.5 128.2 L954.5 178.6 L986.3 185.3 L1023.9 214.7 L1058.6 220.6 L1093.2 227.3 L1070.1 275.2 L1055.7 340.7 L1015.2 357.5 L971.8 401.2 L966 443.2 L974.7 460 L1012.3 481 L1026.8 527.2 L1003.6 552.4 L1021 590.2 L1023.9 628 L1052.8 661.6 L1023.9 682.6 L1000.7 716.2 L960.3 722.1 L928.5 711.2 L896.7 699.4 L856.2 688.5 L821.5 705.3 L795.5 735.5 L802.4 776.7 L763.7 783.4 L717.4 770.8 L659.6 747.3 L601.8 743.9 L538.2 707.8 L515 696.9 L535.3 602.8 L546.8 510.4 L549.7 460 L497.7 401.2 L474.6 367.6 L416.7 334 L364.7 313 L344.5 279.4 L387.8 250 L445.6 239.9 L503.5 256.7 L526.6 248.3 L509.2 166 L546.8 169.4 L555.5 194.6 L630.7 187 L700.1 132.4 L711.6 71.9 L756.1 53.4 Z"/>
   <path class="carte-onde" d="M110 600 q 14 -10 28 0 t 28 0 t 28 0"/><path class="carte-onde" d="M180 650 q 14 -10 28 0 t 28 0 t 28 0"/><path class="carte-onde" d="M240 570 q 14 -10 28 0 t 28 0 t 28 0"/>
   <g class="carte-traits">
-    <path class="carte-trait-soie" d="M843.3 677.5 Q849.4 739.8 790.9 762.4" data-segment="0" style="stroke-width:2.8px"/><path class="carte-trait" d="M843.3 677.5 Q849.4 739.8 790.9 762.4" data-segment="0" pathLength="1" style="stroke-width:8px"/><path class="carte-trait-soie" d="M790.9 762.4 Q882.5 785.8 929.6 703.9" data-segment="1" style="stroke-width:2.8px"/><path class="carte-trait" d="M790.9 762.4 Q882.5 785.8 929.6 703.9" data-segment="1" pathLength="1" style="stroke-width:8px"/><path class="carte-trait-soie" d="M929.6 703.9 Q966.9 655.4 1023.6 678.4" data-segment="2" style="stroke-width:2.8px"/><path class="carte-trait" d="M929.6 703.9 Q966.9 655.4 1023.6 678.4" data-segment="2" pathLength="1" style="stroke-width:8px"/><path class="carte-trait-soie" d="M1023.6 678.4 Q993.7 350.8 795.9 88" data-segment="3" style="stroke-width:2.8px"/><path class="carte-trait" d="M1023.6 678.4 Q993.7 350.8 795.9 88" data-segment="3" pathLength="1" style="stroke-width:8px"/><path class="carte-trait-soie" d="M795.9 88 C635.9 28 250 90 70 470" data-segment="4" style="stroke-width:2.8px"/><path class="carte-trait" d="M795.9 88 C635.9 28 250 90 70 470" data-segment="4" pathLength="1" style="stroke-width:8px"/>
+    <path class="carte-trait-soie" d="M843.3 677.5 Q898.3 651.8 929.6 703.9" data-segment="0" pathLength="1" style="--ep:2.8px"/><path class="carte-trait" d="M843.3 677.5 Q898.3 651.8 929.6 703.9" data-segment="0" pathLength="1" style="--ep:8px"/><path class="carte-trait-soie" d="M929.6 703.9 Q833.9 670.7 790.9 762.4" data-segment="1" pathLength="1" style="--ep:2.8px"/><path class="carte-trait" d="M929.6 703.9 Q833.9 670.7 790.9 762.4" data-segment="1" pathLength="1" style="--ep:8px"/><path class="carte-trait-soie" d="M790.9 762.4 Q869.4 615.7 1023.6 678.4" data-segment="2" pathLength="1" style="--ep:2.8px"/><path class="carte-trait" d="M790.9 762.4 Q869.4 615.7 1023.6 678.4" data-segment="2" pathLength="1" style="--ep:8px"/><path class="carte-trait-soie" d="M1023.6 678.4 Q1021.7 340 795.9 88" data-segment="3" pathLength="1" style="--ep:2.8px"/><path class="carte-trait" d="M1023.6 678.4 Q1021.7 340 795.9 88" data-segment="3" pathLength="1" style="--ep:8px"/><path class="carte-trait-soie" d="M795.9 88 C635.9 28 250 90 70 470" data-segment="4" pathLength="1" style="--ep:2.8px"/><path class="carte-trait" d="M795.9 88 C635.9 28 250 90 70 470" data-segment="4" pathLength="1" style="--ep:8px"/>
   </g>
-  <g class="carte-ville" data-ville="0" transform="translate(843.3 677.5)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="12.8"/><circle class="carte-point" r="6.4"/><text x="-14" y="-14" text-anchor="end" style="font-size:20px">Montpellier</text></g></g><g class="carte-ville" data-ville="1" transform="translate(790.9 762.4)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="12.8"/><circle class="carte-point" r="6.4"/><text x="-12" y="26" text-anchor="end" style="font-size:20px">Elne</text></g></g><g class="carte-ville" data-ville="2" transform="translate(929.6 703.9)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="12.8"/><circle class="carte-point" r="6.4"/><text x="6" y="32" text-anchor="start" style="font-size:20px">Marseille</text></g></g><g class="carte-ville" data-ville="3" transform="translate(1023.6 678.4)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="12.8"/><circle class="carte-point" r="6.4"/><text x="0" y="-20" text-anchor="middle" style="font-size:20px">Mougins</text></g></g><g class="carte-ville" data-ville="4" transform="translate(795.9 88)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="12.8"/><circle class="carte-point" r="6.4"/><text x="16" y="6" text-anchor="start" style="font-size:20px">Lille</text></g></g><g class="carte-ville" data-ville="5" transform="translate(70 470)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="12.8"/><circle class="carte-point" r="6.4"/><text x="16" y="6" text-anchor="start" style="font-size:20px">New York</text></g></g>
+  <g class="carte-ville" data-ville="0" transform="translate(843.3 677.5)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="12.8"/><circle class="carte-point" r="6.4"/><text x="-14" y="-14" text-anchor="end" style="font-size:20px">Montpellier</text></g></g><g class="carte-ville" data-ville="1" transform="translate(929.6 703.9)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="12.8"/><circle class="carte-point" r="6.4"/><text x="6" y="32" text-anchor="start" style="font-size:20px">Marseille</text></g></g><g class="carte-ville" data-ville="2" transform="translate(790.9 762.4)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="12.8"/><circle class="carte-point" r="6.4"/><text x="-12" y="26" text-anchor="end" style="font-size:20px">Elne</text></g></g><g class="carte-ville" data-ville="3" transform="translate(1023.6 678.4)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="12.8"/><circle class="carte-point" r="6.4"/><text x="0" y="-20" text-anchor="middle" style="font-size:20px">Mougins</text></g></g><g class="carte-ville" data-ville="4" transform="translate(795.9 88)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="12.8"/><circle class="carte-point" r="6.4"/><text x="16" y="6" text-anchor="start" style="font-size:20px">Lille</text></g></g><g class="carte-ville" data-ville="5" transform="translate(70 470)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="12.8"/><circle class="carte-point" r="6.4"/><text x="16" y="6" text-anchor="start" style="font-size:20px">New York</text></g></g>
 </svg>
-      <svg class="carte carte--etroit" viewBox="0 0 600 760" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" data-visuel>
+      <svg class="carte carte--etroit" viewBox="0 0 600 760" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" data-visuel data-cameras="[[318,618,190,158],[318,618,190,158],[318,618,190,158],[316,584,262,218],[-35,196,670,560],[-180,10,960,800]]" data-largeur="600" style="--z:1">
   <path class="carte-pays" d="M332.5 209.9 L355.2 229.8 L385 244.6 L410.6 255.8 L438.4 265.1 L478.9 302.3 L502.4 307.3 L530.1 329 L555.7 333.3 L581.3 338.3 L564.3 373.6 L553.6 422 L523.7 434.4 L491.7 466.6 L487.5 497.6 L493.9 510 L521.6 525.5 L532.3 559.6 L515.2 578.2 L528 606.1 L530.1 634 L551.5 658.8 L530.1 674.3 L513.1 699.1 L483.2 703.4 L459.7 695.4 L436.2 686.7 L406.4 678.6 L380.8 691 L361.6 713.4 L366.7 743.7 L338.1 748.7 L303.9 739.4 L261.3 722 L218.6 719.6 L171.6 692.9 L154.6 684.8 L169.5 615.4 L178 547.2 L180.2 510 L141.8 466.6 L124.7 441.8 L82 417 L43.6 401.5 L28.7 376.7 L60.7 355 L103.4 347.6 L146 360 L163.1 353.8 L150.3 293 L178 295.5 L184.4 314.1 L239.9 308.5 L291.1 268.2 L299.7 223.6 L332.5 209.9 Z"/>
   <path class="carte-onde" d="M40 170 q 12 -9 24 0 t 24 0 t 24 0"/><path class="carte-onde" d="M110 200 q 12 -9 24 0 t 24 0 t 24 0"/><path class="carte-onde" d="M60 235 q 12 -9 24 0 t 24 0 t 24 0"/>
   <g class="carte-traits">
-    <path class="carte-trait-soie" d="M396.9 670.5 Q401.3 716.6 358.2 733.2" data-segment="0" style="stroke-width:2.4499999999999997px"/><path class="carte-trait" d="M396.9 670.5 Q401.3 716.6 358.2 733.2" data-segment="0" pathLength="1" style="stroke-width:7px"/><path class="carte-trait-soie" d="M358.2 733.2 Q425.8 750.5 460.6 690" data-segment="1" style="stroke-width:2.4499999999999997px"/><path class="carte-trait" d="M358.2 733.2 Q425.8 750.5 460.6 690" data-segment="1" pathLength="1" style="stroke-width:7px"/><path class="carte-trait-soie" d="M460.6 690 Q488.1 654.2 529.9 671.2" data-segment="2" style="stroke-width:2.4499999999999997px"/><path class="carte-trait" d="M460.6 690 Q488.1 654.2 529.9 671.2" data-segment="2" pathLength="1" style="stroke-width:7px"/><path class="carte-trait-soie" d="M529.9 671.2 Q529.9 420.9 361.9 235.4" data-segment="3" style="stroke-width:2.4499999999999997px"/><path class="carte-trait" d="M529.9 671.2 Q529.9 420.9 361.9 235.4" data-segment="3" pathLength="1" style="stroke-width:7px"/><path class="carte-trait-soie" d="M361.9 235.4 C331.9 85.4 280 68 60 64" data-segment="4" style="stroke-width:2.4499999999999997px"/><path class="carte-trait" d="M361.9 235.4 C331.9 85.4 280 68 60 64" data-segment="4" pathLength="1" style="stroke-width:7px"/>
+    <path class="carte-trait-soie" d="M396.9 670.5 Q437.5 651.6 460.6 690" data-segment="0" pathLength="1" style="--ep:2.4499999999999997px"/><path class="carte-trait" d="M396.9 670.5 Q437.5 651.6 460.6 690" data-segment="0" pathLength="1" style="--ep:7px"/><path class="carte-trait-soie" d="M460.6 690 Q389.9 665.5 358.2 733.2" data-segment="1" pathLength="1" style="--ep:2.4499999999999997px"/><path class="carte-trait" d="M460.6 690 Q389.9 665.5 358.2 733.2" data-segment="1" pathLength="1" style="--ep:7px"/><path class="carte-trait-soie" d="M358.2 733.2 Q416.2 624.9 529.9 671.2" data-segment="2" pathLength="1" style="--ep:2.4499999999999997px"/><path class="carte-trait" d="M358.2 733.2 Q416.2 624.9 529.9 671.2" data-segment="2" pathLength="1" style="--ep:7px"/><path class="carte-trait-soie" d="M529.9 671.2 Q557.9 410.1 361.9 235.4" data-segment="3" pathLength="1" style="--ep:2.4499999999999997px"/><path class="carte-trait" d="M529.9 671.2 Q557.9 410.1 361.9 235.4" data-segment="3" pathLength="1" style="--ep:7px"/><path class="carte-trait-soie" d="M361.9 235.4 C331.9 85.4 280 68 60 64" data-segment="4" pathLength="1" style="--ep:2.4499999999999997px"/><path class="carte-trait" d="M361.9 235.4 C331.9 85.4 280 68 60 64" data-segment="4" pathLength="1" style="--ep:7px"/>
   </g>
-  <g class="carte-ville" data-ville="0" transform="translate(396.9 670.5)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="11.200000000000001"/><circle class="carte-point" r="5.6000000000000005"/><text x="-14" y="-14" text-anchor="end" style="font-size:22px">Montpellier</text></g></g><g class="carte-ville" data-ville="1" transform="translate(358.2 733.2)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="11.200000000000001"/><circle class="carte-point" r="5.6000000000000005"/><text x="-12" y="26" text-anchor="end" style="font-size:22px">Elne</text></g></g><g class="carte-ville" data-ville="2" transform="translate(460.6 690)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="11.200000000000001"/><circle class="carte-point" r="5.6000000000000005"/><text x="-4" y="36" text-anchor="middle" style="font-size:22px">Marseille</text></g></g><g class="carte-ville" data-ville="3" transform="translate(529.9 671.2)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="11.200000000000001"/><circle class="carte-point" r="5.6000000000000005"/><text x="0" y="-20" text-anchor="middle" style="font-size:22px">Mougins</text></g></g><g class="carte-ville" data-ville="4" transform="translate(361.9 235.4)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="11.200000000000001"/><circle class="carte-point" r="5.6000000000000005"/><text x="16" y="6" text-anchor="start" style="font-size:22px">Lille</text></g></g><g class="carte-ville" data-ville="5" transform="translate(60 64)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="11.200000000000001"/><circle class="carte-point" r="5.6000000000000005"/><text x="16" y="6" text-anchor="start" style="font-size:22px">New York</text></g></g>
+  <g class="carte-ville" data-ville="0" transform="translate(396.9 670.5)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="11.200000000000001"/><circle class="carte-point" r="5.6000000000000005"/><text x="-14" y="-14" text-anchor="end" style="font-size:22px">Montpellier</text></g></g><g class="carte-ville" data-ville="1" transform="translate(460.6 690)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="11.200000000000001"/><circle class="carte-point" r="5.6000000000000005"/><text x="-4" y="36" text-anchor="middle" style="font-size:22px">Marseille</text></g></g><g class="carte-ville" data-ville="2" transform="translate(358.2 733.2)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="11.200000000000001"/><circle class="carte-point" r="5.6000000000000005"/><text x="-12" y="26" text-anchor="end" style="font-size:22px">Elne</text></g></g><g class="carte-ville" data-ville="3" transform="translate(529.9 671.2)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="11.200000000000001"/><circle class="carte-point" r="5.6000000000000005"/><text x="0" y="-20" text-anchor="middle" style="font-size:22px">Mougins</text></g></g><g class="carte-ville" data-ville="4" transform="translate(361.9 235.4)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="11.200000000000001"/><circle class="carte-point" r="5.6000000000000005"/><text x="16" y="6" text-anchor="start" style="font-size:22px">Lille</text></g></g><g class="carte-ville" data-ville="5" transform="translate(60 64)"><g class="carte-ville-in"><circle class="carte-onde-ville" r="11.200000000000001"/><circle class="carte-point" r="5.6000000000000005"/><text x="16" y="6" text-anchor="start" style="font-size:22px">New York</text></g></g>
 </svg>
     </div>
     <div class="parcours-panneau">
       <h2 class="parcours-titre">Le trait d&#39;outremer</h2>
       <p class="parcours-km" aria-hidden="true"><span class="km-valeur" data-km>0</span> <span class="km-unite">km depuis l&#39;atelier</span></p>
       <ol class="parcours-etapes">
-        <li class="etape active" data-etape="0" id="etape-montpellier">
+        <li class="etape active" data-etape="0" data-km="0" id="etape-montpellier">
           <p class="etape-ville"><span class="etape-n">01</span> Montpellier <span class="etape-dist">· 0 km</span></p>
           <h3>Là où tout part</h3>
           <p class="etape-lieu">L&#39;atelier</p>
@@ -251,18 +252,8 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/photos/atelier-960.webp" srcset="/assets/images/photos/atelier-320.webp 320w, /assets/images/photos/atelier-640.webp 640w, /assets/images/photos/atelier-960.webp 960w" sizes="(max-width: 760px) 30vw, 14vw" alt="Géraldine Auret à l&#39;atelier" width="960" height="720" loading="lazy" decoding="async">
   </picture>
 </figure><p>L&#39;atelier de Montpellier</p></div>
-        </li><li class="etape" data-etape="1" id="etape-elne">
-          <p class="etape-ville"><span class="etape-n">02</span> Elne <span class="etape-dist">· 134 km</span></p>
-          <h3>« Au cœur des caves »</h3>
-          <p class="etape-lieu">Domaine Sol Payré</p>
-          <p class="etape-texte">Du 29 avril au 7 mai, la série « Noir, calme et volupté » descend dans les caves du domaine.</p>
-          <div class="etape-oeuvre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1389/2000">
-  <picture>
-    <img src="/assets/images/oeuvres/noir-calme-volupte-960.webp" srcset="/assets/images/oeuvres/noir-calme-volupte-480.webp 480w, /assets/images/oeuvres/noir-calme-volupte-960.webp 960w" sizes="(max-width: 760px) 30vw, 12vw" alt="NOIR, CALME ET VOLUPTÉ" width="960" height="1382" loading="lazy" decoding="async">
-  </picture>
-</figure><p>NOIR, CALME ET VOLUPTÉ · 116 × 89 cm · acrylique et mixte sur toile</p></div>
-        </li><li class="etape" data-etape="2" id="etape-marseille">
-          <p class="etape-ville"><span class="etape-n">03</span> Marseille <span class="etape-dist">· 125 km</span></p>
+        </li><li class="etape" data-etape="1" data-km="125" id="etape-marseille">
+          <p class="etape-ville"><span class="etape-n">02</span> Marseille <span class="etape-dist">· 125 km</span></p>
           <h3>« Beyond Blue »</h3>
           <p class="etape-lieu">InterContinental Marseille Hôtel-Dieu</p>
           <p class="etape-texte">Exposition du 3 juillet au 30 août 2025. Et au 36, rue de la République, chez Fine Art Invest, sa toile « Silence » reste accrochée.</p>
@@ -271,7 +262,17 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/photos/intercontinental-960.webp" srcset="/assets/images/photos/intercontinental-320.webp 320w, /assets/images/photos/intercontinental-640.webp 640w, /assets/images/photos/intercontinental-960.webp 960w" sizes="(max-width: 760px) 30vw, 14vw" alt="Géraldine Auret devant ses toiles bleues dans le hall de l&#39;InterContinental Marseille" width="960" height="1280" loading="lazy" decoding="async">
   </picture>
 </figure><p>Dans le hall de l&#39;InterContinental</p></div>
-        </li><li class="etape" data-etape="3" id="etape-mougins">
+        </li><li class="etape" data-etape="2" data-km="134" id="etape-elne">
+          <p class="etape-ville"><span class="etape-n">03</span> Elne <span class="etape-dist">· 134 km</span></p>
+          <h3>« Au cœur des caves »</h3>
+          <p class="etape-lieu">Domaine Sol Payré</p>
+          <p class="etape-texte">Du 29 avril au 7 mai, la série « Noir, calme et volupté » descend dans les caves du domaine.</p>
+          <div class="etape-oeuvre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1389/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/noir-calme-volupte-960.webp" srcset="/assets/images/oeuvres/noir-calme-volupte-480.webp 480w, /assets/images/oeuvres/noir-calme-volupte-960.webp 960w" sizes="(max-width: 760px) 30vw, 12vw" alt="NOIR, CALME ET VOLUPTÉ" width="960" height="1382" loading="lazy" decoding="async">
+  </picture>
+</figure><p>NOIR, CALME ET VOLUPTÉ · 116 × 89 cm · acrylique et mixte sur toile</p></div>
+        </li><li class="etape" data-etape="3" data-km="251" id="etape-mougins">
           <p class="etape-ville"><span class="etape-n">04</span> Mougins <span class="etape-dist">· 251 km</span></p>
           <h3>Le geste, l&#39;outremer, le mouvement</h3>
           <p class="etape-lieu">Art de Claire Galerie</p>
@@ -281,12 +282,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/photos/art-de-claire-960.webp" srcset="/assets/images/photos/art-de-claire-320.webp 320w, /assets/images/photos/art-de-claire-640.webp 640w, /assets/images/photos/art-de-claire-960.webp 960w" sizes="(max-width: 760px) 30vw, 14vw" alt="Ses toiles bleues et noires accrochées chez Art de Claire Galerie" width="960" height="720" loading="lazy" decoding="async">
   </picture>
 </figure><p>Chez Art de Claire Galerie</p></div>
-        </li><li class="etape" data-etape="4" id="etape-lille">
+        </li><li class="etape" data-etape="4" data-km="783" id="etape-lille">
           <p class="etape-ville"><span class="etape-n">05</span> Lille <span class="etape-dist">· 783 km</span></p>
           <h3>« Volutes oniriques »</h3>
           <p class="etape-lieu">Galerie Vincent Bonduelle</p>
           <p class="etape-texte">Exposition personnelle du 19 juin au 4 juillet 2026.</p>
-        </li><li class="etape" data-etape="5" id="etape-new-york">
+        </li><li class="etape" data-etape="5" data-km="6181" id="etape-new-york">
           <p class="etape-ville"><span class="etape-n">06</span> New York <span class="etape-dist">· 6 181 km</span></p>
           <h3>Première femme artiste exposée seule</h3>
           <p class="etape-lieu">Maison de l&#39;Occitanie</p>
@@ -330,7 +331,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <h3>Courbe de l&#39;âme · Bleue</h3>
       <p class="noel-cartel">94 × 10,5 × 6 cm · douelle de barrique peinte à la main</p>
       <p class="noel-prix" data-prix>420 €</p>
-      <a href="/boutique#piece-courbe-bleue" class="lien-fleche" data-libelle="Boutique">Voir dans la boutique<span class="visuellement-cache"> : Courbe de l&#39;âme · Bleue</span></a>
+      <a href="/boutique#piece-courbe-bleue" class="lien-fleche" data-libelle="Boutique">Dans la boutique<span class="visuellement-cache"> : Courbe de l&#39;âme · Bleue</span></a>
     </li><li class="noel-carte" style="--i:2">
       <div class="noel-cadre"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:918/1140">
   <picture>

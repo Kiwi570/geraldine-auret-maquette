@@ -109,7 +109,7 @@
       "jours": "jours, jusqu'au 10 janvier 2027",
       "mur": "Voir au mur",
       "action": "Les 15 pièces de la boutique",
-      "voir": "Voir dans la boutique"
+      "voir": "Dans la boutique"
     },
     "artiste": {
       "titre": "L'artiste",
@@ -181,6 +181,9 @@
     "texte": "15 pièces uniques, signées, créées à l'atelier de Montpellier et accompagnées d'un certificat d'authenticité. Livraison offerte en France métropolitaine pour certaines œuvres jusqu'au 10 janvier 2027.",
     "action": "Voir les 15 pièces",
     "info": "Dès 360 €",
+    "vitrine": "La vitrine, accrochée à l'échelle",
+    "vitrineAria": "Six pièces de la boutique, accrochées à leur taille réelle les unes par rapport aux autres",
+    "metre": "1 m",
     "jours": "jours",
     "restant": "Encore",
     "catalogue": "Les pièces",
@@ -251,6 +254,8 @@
     "expos": "Expositions",
     "persos": "Expositions personnelles · 2020 à 2026",
     "salons": "Salons et expositions collectives · 2021 à 2026",
+    "villesAide": "Survolez une ville marquée d'un point pour voir l'accrochage.",
+    "villesAideTactile": "Touchez une ville marquée d'un point pour voir l'accrochage.",
     "finTitre": "La Boutique de Noël est ouverte",
     "finTexte": "Encres, toiles et pièces de bois, jusqu'au 10 janvier 2027.",
     "finAction": "Voir la boutique",
@@ -262,6 +267,10 @@
     "action": "Voir l'agenda",
     "info": "En ce moment : la Boutique de Noël, jusqu'au 10 janvier 2027",
     "maintenant": "Où voir les toiles en ce moment",
+    "eventail": "Trois accrochages en photos",
+    "pola1": "Marseille, 2025",
+    "pola2": "Mougins",
+    "pola3": "New York, 2024",
     "agenda": "L'agenda",
     "filtres": "Filtrer l'agenda",
     "tout": "Tout",

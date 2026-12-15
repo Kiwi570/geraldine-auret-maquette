@@ -3,8 +3,13 @@ import { html } from '../../outils/gabarit.mjs';
 
 export const page = { cle: 'artiste', fichier: 'artiste', imagePartage: 'artiste/atelier-1199.webp' };
 
+/* Villes dont une photo d'accrochage existe (photos du site actuel) : la photo apparaît au survol ou au toucher. */
+const VILLES_PHOTO = { Marseille: 'photos/intercontinental', Mougins: 'photos/art-de-claire', 'New York': 'photos/new-york' };
+
 export default (c) => {
   const E = c.donnees.expositions;
+  const alts = Object.fromEntries(c.donnees.parcours.filter((e) => e.photo).map((e) => [e.photo, e.photoAlt]));
+  const PH = Object.fromEntries(Object.entries(VILLES_PHOTO).map(([v, nom], k) => [v, { nom, k, alt: alts[nom] }]));
   return html`
 <section class="a-ouverture" id="debut">
   <div class="a-portrait" data-iris-centre>
@@ -46,7 +51,9 @@ export default (c) => {
     <h2 data-anime="lignes">${c.t('artiste.expos')}</h2>
     <div>
       <div><h3>${c.t('artiste.persos')}</h3>
-      <ul class="a-villes" data-anime="cascade">${E.persos.map((v) => html`<li>${v}</li>`)}</ul></div>
+      <ul class="a-villes" data-anime="cascade" data-villes-apercu>${E.persos.map((v) => (PH[v] ? html`<li><button type="button" class="a-ville" data-apercu="${PH[v].k}" aria-pressed="false">${v}<span class="visuellement-cache"> : ${PH[v].alt}</span></button></li>` : html`<li>${v}</li>`))}</ul>
+      <p class="a-villes-aide"><span class="aide-souris">${c.t('artiste.villesAide')}</span><span class="aide-tactile">${c.t('artiste.villesAideTactile')}</span></p>
+      <div class="a-apercu" aria-hidden="true">${Object.values(PH).map((p) => c.media({ nom: p.nom, alt: '', classe: 'a-apercu-photo', sizes: '280px', attrs: `data-k="${p.k}"` }))}</div></div>
       <div><h3>${c.t('artiste.salons')}</h3>
       <ul class="a-salons" data-anime="cascade">${E.salons.map((s) => html`<li><strong>${s.nom}</strong> <span>${s.ville}</span></li>`)}</ul></div>
     </div>

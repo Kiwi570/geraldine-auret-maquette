@@ -5,6 +5,11 @@ import { oeuvreMedia, cartel } from '../gabarits/oeuvres.mjs';
 
 export const page = { cle: 'oeuvres', fichier: 'oeuvres', imagePartage: 'oeuvres/resonances-960.webp' };
 
+/* Chaque série a sa mise en page selon le nombre de pièces : une toile seule en grand, un duo décalé, un trio,
+   une frise accrochée en quinconce, ou une pièce en vedette avec les autres autour. */
+const forme = (n) => (n === 1 ? 'solo' : n === 2 ? 'duo' : n === 3 ? 'trio' : n === 4 ? 'frise' : 'vedette');
+const TAILLES = { solo: '(max-width: 760px) 90vw, 44vw', duo: '(max-width: 760px) 80vw, 30vw', trio: '(max-width: 760px) 80vw, 22vw', frise: '(max-width: 760px) 44vw, 22vw', vedette: '(max-width: 760px) 44vw, 18vw' };
+
 const ORDRE = ['cosmose', 'noir-calme-volupte', 'beyond-blue', 'resonances', 'femme-peau-bleue', 'vibrations', 'encres', 'courbes', 'objets'];
 
 export default (c) => {
@@ -19,7 +24,8 @@ export default (c) => {
     <p class="o-actions" data-anime><a class="bouton" href="#series" data-action-principale>${c.t('oeuvres.action')}</a> <span class="o-info" data-info-cle>${c.t('oeuvres.info')}</span></p>
   </div>
   <div class="o-mur" data-effet="accrochage-salle">
-    ${tete.map((o, i) => html`<div class="o-toile"${i === 1 ? html` data-iris-centre` : ''} style="--i:${i}">${oeuvreMedia(c, o, { priorite: i === 1, sizes: '(max-width: 760px) 40vw, 22vw' })}</div>`)}
+    <span class="o-cimaise" aria-hidden="true"></span>
+    ${tete.map((o, i) => html`<div class="o-toile"${i === 1 ? html` data-iris-centre` : ''} style="--i:${i}">${oeuvreMedia(c, o, { priorite: i === 1, sizes: '(max-width: 760px) 40vw, 26vw' })}</div>`)}
   </div>
 </section>
 
@@ -30,7 +36,7 @@ export default (c) => {
   </ul>
 </nav>
 
-${series.map((s, k) => html`<section class="o-serie${k % 2 ? ' o-serie--b' : ''}" id="${s.id}" data-serie="${s.id}">
+${series.map((s, k) => html`<section class="o-serie o-serie--${forme(s.oeuvres.length)}${k % 2 ? ' o-serie--b o-serie--inverse' : ''}" id="${s.id}" data-serie="${s.id}">
   <div class="conteneur o-serie-grille">
     <header class="o-serie-tete">
       <p class="o-serie-n">${String(k + 1).padStart(2, '0')}</p>
@@ -38,9 +44,9 @@ ${series.map((s, k) => html`<section class="o-serie${k % 2 ? ' o-serie--b' : ''}
       <p>${c.t(`oeuvres.serie.${s.id}`)}</p>
     </header>
     <ul class="o-liste" data-anime="cascade">
-      ${s.oeuvres.map((o) => html`<li class="o-carte">
+      ${s.oeuvres.map((o, j) => html`<li class="o-carte">
         <button type="button" class="o-ouvrir" data-voir="${o.id}" aria-label="${c.s('oeuvres.ouvrir')} : ${o.titre}">
-          <span class="o-cadre">${oeuvreMedia(c, o, { sizes: '(max-width: 760px) 80vw, 26vw' })}</span>
+          <span class="o-cadre">${oeuvreMedia(c, o, { sizes: forme(s.oeuvres.length) === 'vedette' && j === 0 ? '(max-width: 760px) 90vw, 36vw' : TAILLES[forme(s.oeuvres.length)] })}</span>
         </button>
         <h3>${o.titre}</h3>
         <p class="o-cartel" data-effet="cartel">${cartel(c, o, { court: true })}</p>

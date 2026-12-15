@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="2">
+<html lang="fr" data-v="3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/albert-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=2">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
 <style>@font-face{font-family:'Jost';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Albert Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Jost secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Albert secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=2">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=2"></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
 <meta name="theme-color" content="#F1F3F7">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -109,7 +109,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <main id="contenu" tabindex="-1">
 <section class="b-ouverture" id="debut">
   <div class="conteneur b-ouverture-grille">
-    <div class="b-affiche" data-iris-centre data-effet="compte-noel">
+    <div class="b-affiche" data-effet="compte-noel">
       <p class="b-date" aria-hidden="true">10.01.2027</p>
       <p class="b-jours"><span class="b-restant">Encore</span> <span class="b-nombre" data-jours>27</span> <span>jours</span></p>
     </div>
@@ -118,6 +118,49 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p data-anime>15 pièces uniques, signées, créées à l&#39;atelier de Montpellier et accompagnées d&#39;un certificat d&#39;authenticité. Livraison offerte en France métropolitaine pour certaines œuvres jusqu&#39;au 10 janvier 2027.</p>
       <p class="b-actions" data-anime><a class="bouton" href="#catalogue" data-action-principale>Voir les 15 pièces</a> <span class="b-prix-appel" data-info-cle>Dès 360 €</span></p>
     </div>
+  </div>
+  <div class="b-vitrine" role="group" aria-label="Six pièces de la boutique, accrochées à leur taille réelle les unes par rapport aux autres" data-effet="vitrine">
+    <span class="b-cimaise" aria-hidden="true"></span>
+    <ul class="b-v-liste" data-iris-centre>
+      <li class="b-v-piece" style="--l:73">
+        <a class="b-v-lien" href="#piece-cosmose-3"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1500/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/cosmose-3-1440.webp" srcset="/assets/images/oeuvres/cosmose-3-480.webp 480w, /assets/images/oeuvres/cosmose-3-960.webp 960w, /assets/images/oeuvres/cosmose-3-1440.webp 1440w" sizes="(max-width: 760px) 30vw, 18vw" alt="COSMOSE #3" width="1440" height="1920" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="visuellement-cache">COSMOSE #3, </span><span class="b-etiquette">3 400 €</span></a>
+      </li><li class="b-v-piece" style="--l:29.7">
+        <a class="b-v-lien" href="#piece-encre-1"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1414/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/encre-1-960.webp" srcset="/assets/images/oeuvres/encre-1-480.webp 480w, /assets/images/oeuvres/encre-1-960.webp 960w" sizes="(max-width: 760px) 30vw, 18vw" alt="Encre de Chine Noire #1" width="960" height="1358" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="visuellement-cache">Encre de Chine Noire #1, </span><span class="b-etiquette">360 €</span></a>
+      </li><li class="b-v-piece" style="--l:89">
+        <a class="b-v-lien" href="#piece-beyond-blue"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:720/925">
+  <picture>
+    <img src="/assets/images/oeuvres/beyond-blue-720.webp" srcset="/assets/images/oeuvres/beyond-blue-480.webp 480w, /assets/images/oeuvres/beyond-blue-720.webp 720w" sizes="(max-width: 760px) 30vw, 18vw" alt="BEYOND BLUE" width="720" height="925" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="visuellement-cache">BEYOND BLUE, </span><span class="b-etiquette">3 400 €</span></a>
+      </li><li class="b-v-piece" style="--l:28">
+        <a class="b-v-lien" href="#piece-ncv-3"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:918/1140">
+  <picture>
+    <img src="/assets/images/oeuvres/ncv-3-918.webp" srcset="/assets/images/oeuvres/ncv-3-480.webp 480w, /assets/images/oeuvres/ncv-3-918.webp 918w" sizes="(max-width: 760px) 30vw, 18vw" alt="Noir, calme et volupté #3" width="918" height="1140" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="visuellement-cache">Noir, calme et volupté #3, </span><span class="b-etiquette">400 €</span></a>
+      </li><li class="b-v-piece" style="--l:52">
+        <a class="b-v-lien" href="#piece-ncv-1"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:793/1181">
+  <picture>
+    <img src="/assets/images/oeuvres/ncv-1-793.webp" srcset="/assets/images/oeuvres/ncv-1-480.webp 480w, /assets/images/oeuvres/ncv-1-793.webp 793w" sizes="(max-width: 760px) 30vw, 18vw" alt="Noir, calme et volupté #1" width="793" height="1181" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="visuellement-cache">Noir, calme et volupté #1, </span><span class="b-etiquette">500 €</span></a>
+      </li><li class="b-v-piece" style="--l:29.7">
+        <a class="b-v-lien" href="#piece-encre-6"><figure class="media oeuvre-media" style="--cadrage:50% 50%;aspect-ratio:1414/2000">
+  <picture>
+    <img src="/assets/images/oeuvres/encre-6-960.webp" srcset="/assets/images/oeuvres/encre-6-480.webp 480w, /assets/images/oeuvres/encre-6-960.webp 960w" sizes="(max-width: 760px) 30vw, 18vw" alt="Encre de Chine Noire #6" width="960" height="1358" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="visuellement-cache">Encre de Chine Noire #6, </span><span class="b-etiquette">360 €</span></a>
+      </li>
+    </ul>
+    <p class="b-echelle"><span class="b-metre" aria-hidden="true"></span> 1 m · La vitrine, accrochée à l&#39;échelle</p>
   </div>
 </section>
 <section class="b-catalogue" id="catalogue">
@@ -340,9 +383,23 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p><button type="button" class="bouton" data-mur-ajouter>Ajouter au panier</button></p>
     </div>
     <div class="b-salon" data-mur-salon data-couleur="blanc" aria-hidden="true">
-      <div class="b-salon-oeuvre" data-mur-oeuvre style="--lo:18.75%"><img alt="" data-mur-img src="/assets/images/oeuvres/cosmose-4-827.webp" width="827" height="1125"></div>
-      <div class="b-canape"><span>canapé · 2 m</span></div>
-      <div class="b-regle" data-regle><span></span></div>
+      <div class="b-regle" data-regle><span>4 m</span></div>
+      <svg class="b-plante" viewBox="0 0 60 120" preserveAspectRatio="xMidYMax meet" data-visuel><g fill="#5F7A6B"><path d="M30 82 C 18 60, 6 52, 2 30 C 16 40, 26 56, 30 82Z"/><path d="M30 82 C 24 50, 26 24, 34 2 C 40 30, 36 56, 30 82Z" fill="#6E8B79"/><path d="M30 82 C 40 60, 52 50, 58 26 C 46 36, 34 56, 30 82Z"/><path d="M30 82 C 22 66, 10 66, 4 58 C 16 60, 26 70, 30 82Z" fill="#53695C"/><path d="M30 82 C 38 68, 50 70, 56 62 C 46 62, 34 70, 30 82Z" fill="#53695C"/></g><path d="M12 82 H48 L44 120 H16Z" fill="#2B3047"/><path d="M12 82 H48 V86 H12Z" fill="#3A4060"/></svg>
+      <div class="b-salon-oeuvre" data-mur-oeuvre style="--lo:18.75%"><img alt="" data-mur-img src="/assets/images/oeuvres/cosmose-4-827.webp" width="827" height="1125">
+        <span class="b-cote b-cote--l"><span data-cote-l>75 cm</span></span>
+        <span class="b-cote b-cote--h"><span data-cote-h>102 cm</span></span>
+      </div>
+      <svg class="b-canape" viewBox="0 0 200 85" preserveAspectRatio="none" data-visuel>
+        <rect x="14" y="76" width="6" height="9" rx="1" fill="#2E323C"/><rect x="180" y="76" width="6" height="9" rx="1" fill="#2E323C"/>
+        <rect x="8" y="6" width="184" height="50" rx="9" class="cn-fonce"/>
+        <rect x="0" y="46" width="200" height="32" rx="5" class="cn-fonce"/>
+        <rect x="20" y="13" width="79" height="38" rx="10" class="cn-clair"/><rect x="101" y="13" width="79" height="38" rx="10" class="cn-clair"/>
+        <rect x="17" y="47" width="83" height="17" rx="6" class="cn-moyen"/><rect x="100" y="47" width="83" height="17" rx="6" class="cn-moyen"/>
+        <rect x="0" y="30" width="20" height="48" rx="9" class="cn-moyen"/><rect x="180" y="30" width="20" height="48" rx="9" class="cn-moyen"/>
+        <rect x="26" y="28" width="24" height="21" rx="6" fill="#2B3BD1" transform="rotate(-9 38 38)"/>
+      </svg>
+      <svg class="b-lampe" viewBox="0 0 50 165" preserveAspectRatio="xMidYMax meet" data-visuel><path d="M25 26 V64 M25 64 L7 165 M25 64 L43 165 M25 64 V165" stroke="#2E323C" stroke-width="1.6" fill="none"/><path d="M10 0 H40 L46 27 H4Z" fill="#EDE6D6"/><path d="M4 27 H46" stroke="#D2C7AF" stroke-width="1.2"/></svg>
+      <div class="b-canape-cote"><span>canapé · 2 m</span></div>
     </div>
   </div>
 </section>

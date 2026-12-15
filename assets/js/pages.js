@@ -1,6 +1,6 @@
 /* Effets des pages intérieures : œuvres (salle, cartels, filtres, visionneuse et loupe), boutique (compte des jours, filtres,
    panier simulé, envol, voir au mur à l'échelle), artiste (frise), actualités (en ce moment, filtres), contact (trait). */
-import { boucle, suivre, lacher, quand } from './socle/index.js?v=2';
+import { boucle, suivre, lacher, quand } from './socle/index.js?v=3';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -47,13 +47,34 @@ function fenetre(el, { fermer }) {
 }
 
 /* ================= ŒUVRES ================= */
+/* Longueur des fils : du haut de chaque toile jusqu'à la cimaise (mesurée sans les transformations en cours). */
+export function fils(mur, sel) {
+  const cimaise = $('.o-cimaise, .s-cimaise, .b-cimaise', mur);
+  if (!cimaise) return;
+  const mesurer = () => $$(sel, mur).forEach((t) => {
+    let y = 0, n = t;
+    while (n && n !== mur) { y += n.offsetTop; n = n.offsetParent; }
+    t.style.setProperty('--fil', `${Math.max(0, y - cimaise.offsetTop - cimaise.offsetHeight)}px`);
+  });
+  mesurer();
+  new ResizeObserver(mesurer).observe(mur);
+}
+export function balancer(sel) {
+  $$(sel).forEach((t) => {
+    t.addEventListener('pointerdown', () => { t.classList.remove('balance'); void t.offsetWidth; t.classList.add('balance'); });
+    t.addEventListener('animationend', () => t.classList.remove('balance'));
+  });
+}
 function pageOeuvres() {
   if (!$('.o-ouverture')) return;
-  /* Ouverture : les trois toiles s'accrochent l'une après l'autre. */
+  /* Ouverture : les trois toiles s'accrochent l'une après l'autre ; touchée, une toile se balance sur son fil. */
+  fils($('.o-mur'), '.o-toile');
+  balancer('.o-toile');
   window.__pageIntro = (tl, t0) => { tl.fromTo('.o-toile', { rotate: (i) => [2.5, -2, 2][i], y: -16 }, { rotate: 0, y: 0, duration: 1, ease: 'elastic.out(1, 0.4)', stagger: 0.12 }, t0); };
   window.__pageArrivee = () => { gsap && gsap.fromTo('.o-toile', { rotate: (i) => [2.5, -2, 2][i], y: -16 }, { rotate: 0, y: 0, duration: 1, ease: 'elastic.out(1, 0.4)', stagger: 0.12, delay: 0.1 }); };
   if (gsap && ST()) {
-    gsap.fromTo('.o-toile', { y: 0 }, { y: (i) => [-30, -12, -40][i], ease: 'none', immediateRender: false, scrollTrigger: { trigger: '.o-ouverture', start: 'top top', end: 'bottom top', scrub: true } });
+    /* La cimaise et ses toiles remontent ensemble, un peu moins vite que la page. */
+    gsap.fromTo('.o-mur > *', { y: 0 }, { y: -36, ease: 'none', immediateRender: false, scrollTrigger: { trigger: '.o-ouverture', start: 'top top', end: 'bottom top', scrub: true } });
     /* Cartels : le filet d'outremer se trace quand l'œuvre entre. */
     $$('.o-serie').forEach((sec) => {
       const cartels = $$('[data-effet="cartel"]', sec);
@@ -86,9 +107,22 @@ function pageOeuvres() {
   const assurer = () => { if (!img) { img = document.createElement('img'); img.alt = ''; zone.prepend(img); } return img; };
   let liste = [], i = 0;
   const f = fenetre(V, { fermer: () => fermer() });
-  const montrer = (k) => {
+  const reduit = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const montrer = (k, sens = 0) => {
     i = (k + liste.length) % liste.length;
     const bouton = liste[i], id = bouton.dataset.voir, o = D.find((x) => x.id === id) || {};
+    /* Coup de pinceau : l'ancienne toile reste dessous le temps que la nouvelle se peigne par-dessus. */
+    if (sens && img && img.src && !reduit && !V.hidden) {
+      $$('.v-ancienne', zone).forEach((n) => n.remove());
+      const ancienne = img.cloneNode(); ancienne.className = 'v-ancienne'; ancienne.alt = '';
+      const r = img.getBoundingClientRect(); ancienne.style.width = `${r.width}px`; ancienne.style.height = `${r.height}px`;
+      zone.prepend(ancienne);
+      img.classList.remove('coup', 'retour'); void img.offsetWidth;
+      img.classList.add('coup'); if (sens < 0) img.classList.add('retour');
+      const fin = () => { ancienne.remove(); img.classList.remove('coup', 'retour'); img.removeEventListener('animationend', fin); };
+      img.addEventListener('animationend', fin);
+      setTimeout(fin, 1400);
+    }
     assurer(); img.src = plusGrande($('img', bouton)); img.alt = o.titre || '';
     $('[data-v-serie]', V).textContent = o.serie || '';
     $('[data-v-titre]', V).textContent = o.titre || '';
@@ -106,12 +140,12 @@ function pageOeuvres() {
   const fermer = () => { zone.classList.remove('loupe-active'); f.fermer(); history.replaceState(history.state, '', location.pathname + location.search); };
   $$('.o-ouvrir').forEach((b) => b.addEventListener('click', () => ouvrir(b)));
   $('[data-v-fermer]', V).addEventListener('click', fermer);
-  $('[data-v-prec]', V).addEventListener('click', () => montrer(i - 1));
-  $('[data-v-suiv]', V).addEventListener('click', () => montrer(i + 1));
-  V.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') montrer(i - 1); if (e.key === 'ArrowRight') montrer(i + 1); });
+  $('[data-v-prec]', V).addEventListener('click', () => montrer(i - 1, -1));
+  $('[data-v-suiv]', V).addEventListener('click', () => montrer(i + 1, 1));
+  V.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') montrer(i - 1, -1); if (e.key === 'ArrowRight') montrer(i + 1, 1); });
   let x0 = null;
   V.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
-  V.addEventListener('touchend', (e) => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 60 && !zone.classList.contains('loupe-active')) montrer(i + (dx < 0 ? 1 : -1)); x0 = null; });
+  V.addEventListener('touchend', (e) => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 60 && !zone.classList.contains('loupe-active')) montrer(i + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1); x0 = null; });
   const placer = (cx, cy) => {
     if (!img) return;
     const r = img.getBoundingClientRect(), zr = zone.getBoundingClientRect();
@@ -141,8 +175,19 @@ function pageBoutique() {
   const nb = $('.b-affiche [data-jours]');
   const cible = nb ? +nb.textContent : 0;
   const compter = (d = 0) => { if (!gsap || !nb) return; const o = { v: Math.min(99, cible + 40) }; gsap.to(o, { v: cible, duration: 1.4, delay: d, ease: 'power3.out', onUpdate: () => { nb.textContent = String(Math.round(o.v)); } }); };
-  window.__pageIntro = (tl, t0) => { tl.call(() => compter(0), null, t0); };
-  window.__pageArrivee = () => compter(0.15);
+  /* La vitrine : les pièces s'accrochent l'une après l'autre, puis se balancent quand on les survole ou les touche. */
+  const vitrine = $('.b-vitrine');
+  if (vitrine) {
+    fils(vitrine, '.b-v-piece'); balancer('.b-v-piece');
+    /* Au défilement, la cimaise et ses pièces remontent ensemble, un peu moins vite que la page. */
+    if (gsap && ST()) gsap.fromTo($$('.b-vitrine > *'), { y: 0 }, { y: -40, ease: 'none', immediateRender: false, scrollTrigger: { trigger: '.b-ouverture', start: 'top top', end: 'bottom top', scrub: true } });
+  }
+  const accrocher = { rotate: (i) => [2.2, -1.8, 1.4, -2.4, 1.8, -1.5][i % 6], y: -14 };
+  window.__pageIntro = (tl, t0) => {
+    tl.call(() => compter(0), null, t0);
+    if (gsap) tl.fromTo('.b-v-piece', accrocher, { rotate: 0, y: 0, duration: 1, ease: 'elastic.out(1, 0.4)', stagger: 0.08 }, t0 + 0.1);
+  };
+  window.__pageArrivee = () => { compter(0.15); gsap && gsap.fromTo('.b-v-piece', accrocher, { rotate: 0, y: 0, duration: 1, ease: 'elastic.out(1, 0.4)', stagger: 0.08, delay: 0.1 }); };
   if (gsap && ST()) gsap.fromTo('.b-date', { y: 0 }, { y: -36, ease: 'none', immediateRender: false, scrollTrigger: { trigger: '.b-ouverture', start: 'top top', end: 'bottom top', scrub: true } });
 
   /* Filtres. */
@@ -216,9 +261,11 @@ function pageBoutique() {
     oeuvre.style.setProperty('--lo', `${(o.l / MUR) * 100}%`);
     $('[data-mur-titre]').textContent = o.titre;
     $('[data-mur-dims]').textContent = o.dims;
+    const cm = (v) => `${new Intl.NumberFormat('fr-FR').format(v)} cm`;
+    $('[data-cote-l]').textContent = cm(o.l); $('[data-cote-h]').textContent = cm(o.h);
     $('[data-mur-prix]').textContent = fmt(o.prix);
     $('[data-mur-ajouter]').dataset.id = o.id;
-    if (anime && gsap) gsap.fromTo(oeuvre, { opacity: 0, y: -14 }, { opacity: 1, y: 0, duration: 0.5, ease: 'power3.out' });
+    if (anime && gsap) gsap.fromTo(mimg, { opacity: 0, y: -14 }, { opacity: 1, y: 0, duration: 0.5, ease: 'power3.out' });
   };
   choix.addEventListener('change', () => poser(choix.value));
   $$('input[name="couleur-mur"]').forEach((r) => r.addEventListener('change', () => { salon.dataset.couleur = r.value; }));
@@ -237,6 +284,48 @@ function pageBoutique() {
 }
 
 /* ================= L'ARTISTE ================= */
+/* Expositions : survoler (ou toucher) une ville marquée d'un point montre la photo de l'accrochage. */
+function apercuVilles() {
+  const liste = $('[data-villes-apercu]');
+  if (!liste) return;
+  const sec = liste.closest('section'), ap = $('.a-apercu', sec), photos = $$('.a-apercu-photo', ap), villes = $$('.a-ville', liste);
+  if (!ap || !photos.length) return;
+  const reduit = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let x = 0, y = 0, cx = 0, cy = 0, vx = 0, suit = false;
+  const placer = (px, py) => { const r = sec.getBoundingClientRect(); x = px - r.left + 24; y = py - r.top - ap.offsetWidth * 0.6; };
+  const montrer = (k) => {
+    photos.forEach((p) => p.classList.toggle('active', p.dataset.k === String(k)));
+    const actif = photos.find((p) => p.dataset.k === String(k));
+    if (actif) ap.style.height = `${actif.offsetHeight}px`;
+    ap.classList.add('visible');
+  };
+  const cacher = () => { ap.classList.remove('visible'); villes.forEach((v) => v.setAttribute('aria-pressed', 'false')); };
+  /* Près de la ville : à sa droite s'il y a la place, sinon juste en dessous (téléphone). */
+  const pres = (v) => {
+    const r = v.getBoundingClientRect(), s = sec.getBoundingClientRect(), w = ap.offsetWidth;
+    if (r.right + 12 + w < s.right - 16) { placer(r.right - 12, r.top + r.height / 2); return; }
+    x = Math.min(Math.max(16, r.left - s.left + r.width / 2 - w / 2), s.width - w - 16);
+    y = r.bottom - s.top + 10;
+  };
+  boucle(ap, () => {
+    const k = reduit ? 1 : 0.16;
+    const dx = (x - cx) * k; cx += dx; cy += (y - cy) * k; vx = vx * 0.85 + dx * 0.15;
+    ap.style.transform = `translate(${cx.toFixed(1)}px, ${cy.toFixed(1)}px) rotate(${Math.max(-8, Math.min(8, vx * 0.6)).toFixed(2)}deg)`;
+  });
+  villes.forEach((v) => {
+    v.addEventListener('pointerenter', (e) => { if (e.pointerType !== 'mouse') return; placer(e.clientX, e.clientY); if (!suit) { cx = x; cy = y; } suit = true; montrer(v.dataset.apercu); });
+    v.addEventListener('pointermove', (e) => { if (e.pointerType === 'mouse') placer(e.clientX, e.clientY); });
+    v.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') { suit = false; cacher(); } });
+    v.addEventListener('focus', () => { pres(v); cx = x; cy = y; montrer(v.dataset.apercu); });
+    v.addEventListener('blur', cacher);
+    v.addEventListener('click', () => {
+      const deja = v.getAttribute('aria-pressed') === 'true';
+      cacher();
+      if (!deja) { v.setAttribute('aria-pressed', 'true'); pres(v); cx = x; cy = y; montrer(v.dataset.apercu); }
+    });
+  });
+  addEventListener('scroll', () => { if (!suit) cacher(); }, { passive: true });
+}
 function pageArtiste() {
   const frise = $('[data-effet="frise"]');
   if (!frise || !gsap || !ST()) return;
@@ -250,6 +339,22 @@ function pageArtiste() {
 
 /* ================= ACTUALITÉS ================= */
 function pageActualites() {
+  /* Éventail : les tirages sont empilés, puis s'ouvrent à l'arrivée sur la page ; un tirage touché passe devant. */
+  const ev = $('[data-effet="eventail"]');
+  if (ev) {
+    ev.classList.add('ferme');
+    const ouvrir = () => ev.classList.remove('ferme');
+    window.__pageIntro = (tl, t0) => { tl.call(ouvrir, null, t0 + 0.15); };
+    window.__pageArrivee = () => setTimeout(ouvrir, 150);
+    window.__pageFinal = ouvrir;
+    /* Au défilement, l'éventail s'ouvre un peu plus et remonte. */
+    if (gsap && ST()) gsap.fromTo(ev, { '--ecart': 0 }, { '--ecart': 1, ease: 'none', scrollTrigger: { trigger: '.n-ouverture', start: 'top top', end: 'bottom top', scrub: true } });
+    $$('.n-pola', ev).forEach((p) => p.addEventListener('click', () => {
+      const deja = p.classList.contains('devant');
+      $$('.n-pola', ev).forEach((q) => q.classList.remove('devant'));
+      if (!deja) p.classList.add('devant');
+    }));
+  }
   const m = $('[data-effet="maintenant"]');
   if (m) $$('.n-pouls', m).forEach((p, k) => boucle(p, (dt, t) => {
     const s = (Math.sin(t * 2.4 + k) + 1) / 2;
@@ -285,6 +390,7 @@ export function initPages() {
   try { pageOeuvres(); } catch (e) { console.error('[pages] œuvres', e); }
   try { pageBoutique(); } catch (e) { console.error('[pages] boutique', e); }
   try { pageArtiste(); } catch (e) { console.error('[pages] artiste', e); }
+  try { apercuVilles(); } catch (e) { console.error('[pages] aperçu des villes', e); }
   try { pageActualites(); } catch (e) { console.error('[pages] actualités', e); }
   try { pageContact(); } catch (e) { console.error('[pages] contact', e); }
 }

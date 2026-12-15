@@ -1,11 +1,11 @@
-# Géraldine Auret · maquette v1
+# Géraldine Auret · maquette v2
 
 Maquette du nouveau site de Géraldine Auret, peintre abstraite installée à Montpellier. Site actuel : www.geraldine-auret.fr (Wix).
 Adresse de la maquette : https://geraldine-auret-maquette.vercel.app
 
 Direction « Le trait d'outremer » : fond blanc bleuté de galerie, noir d'encre, accent bleu outremer ; titres en Jost (capitales espacées), texte en Albert Sans.
 Pages : accueil, œuvres, boutique, l'artiste, actualités, contact, page introuvable.
-Moment de l'accueil : un trait d'encre outremer relie, au défilement, les lieux où les toiles ont été montrées (Montpellier, Elne, Marseille, Mougins, Lille, New York), avec la distance depuis l'atelier.
+Moment de l'accueil : un trait d'encre outremer relie, au défilement, les lieux où les toiles ont été montrées (Montpellier, Marseille, Elne, Mougins, Lille, New York, du plus proche au plus lointain), avec la distance depuis l'atelier ; la carte suit le trait.
 
 ## Ce que la cliente doit fournir
 
@@ -19,7 +19,7 @@ Moment de l'accueil : un trait d'encre outremer relie, au défilement, les lieux
 ### À confirmer
 - L'e-mail : la boutique du site actuel donne contact@auret.fr, alors que le domaine est geraldine-auret.fr. La maquette affiche contact@auret.fr.
 - La Boutique de Noël : « livraison offerte en France métropolitaine pour certaines œuvres jusqu'au 10 janvier 27 ». La maquette lit 10 janvier 2027 et ne dit pas quelles œuvres : préciser lesquelles.
-- Hauteur et largeur des œuvres : la maquette lit les dimensions comme « hauteur × largeur » (102 × 73 cm = 102 cm de haut) d'après les photos. L'outil « Voir au mur » s'en sert.
+- Hauteur et largeur des œuvres : la maquette lit les dimensions comme « hauteur × largeur » (102 × 73 cm = 102 cm de haut) d'après les photos. L'outil « Voir au mur » et la vitrine à l'échelle de la boutique s'en servent.
 - Disponibilité : aucune pièce n'est marquée vendue sur le site actuel ; la maquette les présente toutes comme disponibles.
 
 ### Retiré ou remplacé faute d'information
